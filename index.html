@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Daily Pulse — X 平台熱門 AI 消息日報</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span>AI</span>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1>AI Daily Pulse</h1>
+            <span class="live-badge">DAILY 08:00 TST</span>
+          </div>
+          <p id="brandSub" class="brand-sub">每日熱門 AI 消息彙整</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button id="savedToggleBtn" class="icon-btn" type="button" title="檢視已收藏消息">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span>已收藏</span>
+          <span id="savedCount" class="pill-count">0</span>
+        </button>
+
+        <div class="view-switch" role="group" aria-label="檢視模式">
+          <button id="viewGridBtn" class="view-btn active" type="button" title="卡片檢視">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </button>
+          <button id="viewListBtn" class="view-btn" type="button" title="精簡清單">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          </button>
+        </div>
+
+        <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="切換深淺色主題" title="切換深淺色主題">
+          <svg id="sunIcon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="edition-bar" aria-label="期數選擇">
+      <div class="edition-bar-header">
+        <span class="section-label">期數檔案 ARCHIVE</span>
+        <span id="editionMeta" class="edition-meta">載入中...</span>
+      </div>
+      <div id="editionTabs" class="edition-tabs" role="tablist"></div>
+    </section>
+
+    <section class="controls-panel" aria-label="搜尋與篩選">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="searchInput" type="search" placeholder="搜尋關鍵字、模型、公司或技術名詞（例如：Gemini 4、Anthropic、NVIDIA、MCP、Agent）..." autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="清除搜尋">✕</button>
+        </div>
+        <div class="stats-summary" id="resultsSummary"></div>
+      </div>
+
+      <div class="filter-rows">
+        <div class="filter-group">
+          <span class="filter-label">主題</span>
+          <div id="categoryFilters" class="chip-row"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">焦點</span>
+          <div id="entityFilters" class="chip-row"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="editionBanner" class="edition-banner"></section>
+    <section id="newsFeed" class="news-feed" aria-live="polite"></section>
+
+    <section id="emptyState" class="empty-state hidden">
+      <div class="empty-icon">🔍</div>
+      <h3>找不到符合條件的消息</h3>
+      <p>試試調整關鍵字、切換為「全部期數」，或清除目前的分類與焦點篩選。</p>
+      <button id="resetFiltersBtn" class="primary-btn" type="button">重設所有篩選</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-note">
+        <strong>資料來源說明：</strong>因 x.com 無法直接透過自動化網頁工具檢索即時互動數據（Likes／Reposts），本日報係交叉整理追蹤 X 平台 AI 意見領袖動向之 AI Weekly、explainx.ai、inscraper，以及各 AI 實驗室與主流科技媒體之第一手公告。
+      </div>
+      <div class="footer-meta">AI Daily Pulse · 2026</div>
+    </div>
+  </footer>
+
+  <script src="data-nov.js"></script>
+  <script src="data-dec.js"></script>
+  <script src="data-daily.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
