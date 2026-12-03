@@ -1,0 +1,11 @@
+.git
+.git/
+.git/**
+.wrangler
+.wrangler/
+.wrangler/**
+.gitignore
+.assetsignore
+.nojekyll
+.DS_Store
+wrangler.jsonc

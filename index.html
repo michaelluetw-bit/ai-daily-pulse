@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Daily Pulse — X 平台熱門 AI 消息日報</title>
+  <title>AI Daily Pulse — 全球科技、地緣與總經每日深度脈動</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,7 +18,7 @@
             <h1>AI Daily Pulse</h1>
             <span class="live-badge">DAILY 08:00 TST</span>
           </div>
-          <p id="brandSub" class="brand-sub">每日熱門 AI 消息彙整</p>
+          <p id="brandSub" class="brand-sub">每日全球科技、半導體、地緣政治、總經與氣候能源深度脈動</p>
         </div>
       </div>
 
@@ -59,7 +59,7 @@
       <div class="search-row">
         <div class="search-box">
           <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input id="searchInput" type="search" placeholder="搜尋關鍵字、模型、公司或技術名詞（例如：Gemini 4、Anthropic、NVIDIA、MCP、Agent）..." autocomplete="off" />
+          <input id="searchInput" type="search" placeholder="搜尋關鍵字、企業、政策或指標（例如：NVIDIA、Fed、荷姆茲、Tesla、核電、ASML）..." autocomplete="off" />
           <button id="clearSearchBtn" class="clear-btn hidden" type="button" aria-label="清除搜尋">✕</button>
         </div>
         <div class="stats-summary" id="resultsSummary"></div>
@@ -67,7 +67,7 @@
 
       <div class="filter-rows">
         <div class="filter-group">
-          <span class="filter-label">主題</span>
+          <span class="filter-label">領域</span>
           <div id="categoryFilters" class="chip-row"></div>
         </div>
         <div class="filter-group">
@@ -78,6 +78,19 @@
     </section>
 
     <section id="editionBanner" class="edition-banner"></section>
+    <section id="overviewSection" class="overview-section hidden" aria-label="重點概覽"></section>
+
+    <div id="feedSectionHeader" class="feed-section-header hidden">
+      <div class="feed-section-title-group">
+        <span class="section-label">焦點新聞與深度分析</span>
+        <h3 id="feedSectionTitle">今日焦點與多重視角剖析</h3>
+      </div>
+      <button id="toggleAllAnalysisBtn" class="icon-btn hidden" type="button" aria-expanded="false">
+        <span class="toggle-expand-label">展開全部深度分析</span>
+        <span class="toggle-collapse-label">收合全部深度分析</span>
+      </button>
+    </div>
+
     <section id="newsFeed" class="news-feed" aria-live="polite"></section>
 
     <section id="emptyState" class="empty-state hidden">
@@ -91,7 +104,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-note">
-        <strong>資料來源說明：</strong>因 x.com 無法直接透過自動化網頁工具檢索即時互動數據（Likes／Reposts），本日報係交叉整理追蹤 X 平台 AI 意見領袖動向之 AI Weekly、explainx.ai、inscraper，以及各 AI 實驗室與主流科技媒體之第一手公告。
+        <strong>資料來源說明：</strong>每日 08:00（台北時間）跨 Exa、Parallel、AnySearch 與主流財經科技媒體（Reuters、Bloomberg、Nikkei Asia、Al Jazeera、Axios、OilPrice）交叉檢索過去 24 小時一手資訊並附可點擊原始來源連結；歷史期數同步保留過往 AI 日報檔案。
       </div>
       <div class="footer-meta">AI Daily Pulse · 2026</div>
     </div>
