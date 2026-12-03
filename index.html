@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="text-scale" content="scale" />
   <title>AI Daily Pulse — 全球科技、地緣與總經每日深度脈動</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -23,6 +24,12 @@
       </div>
 
       <div class="header-actions">
+        <div class="font-scale-switch" role="group" aria-label="字體大小">
+          <button class="font-scale-btn active" type="button" data-font-scale="md" aria-pressed="true" title="標準舒適字體">標準</button>
+          <button class="font-scale-btn" type="button" data-font-scale="lg" aria-pressed="false" title="放大字體">大</button>
+          <button class="font-scale-btn" type="button" data-font-scale="xl" aria-pressed="false" title="特大閱讀字體">特大</button>
+        </div>
+
         <button id="savedToggleBtn" class="icon-btn" type="button" title="檢視已收藏消息">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
           <span>已收藏</span>

@@ -48,6 +48,7 @@
     savedOnly: false,
     view: localStorage.getItem("ai_pulse_view") || "grid",
     theme: localStorage.getItem("ai_pulse_theme") || "light",
+    fontScale: localStorage.getItem("ai_pulse_font_scale") || "md",
     savedIds: new Set(JSON.parse(localStorage.getItem("ai_pulse_saved") || "[]"))
   };
 
@@ -74,7 +75,8 @@
     viewListBtn: document.getElementById("viewListBtn"),
     themeToggleBtn: document.getElementById("themeToggleBtn"),
     sunIcon: document.getElementById("sunIcon"),
-    moonIcon: document.getElementById("moonIcon")
+    moonIcon: document.getElementById("moonIcon"),
+    fontScaleBtns: document.querySelectorAll("[data-font-scale]")
   };
 
   const oldestDate = EDITIONS[EDITIONS.length - 1]?.date?.replace(/-/g, "/") || "";
@@ -88,6 +90,20 @@
     els.sunIcon.classList.toggle("hidden", state.theme !== "dark");
     els.moonIcon.classList.toggle("hidden", state.theme === "dark");
     localStorage.setItem("ai_pulse_theme", state.theme);
+  }
+
+  function applyFontScale() {
+    const allowed = ["md", "lg", "xl"];
+    if (!allowed.includes(state.fontScale)) {
+      state.fontScale = "md";
+    }
+    document.body.dataset.fontScale = state.fontScale;
+    els.fontScaleBtns.forEach((btn) => {
+      const isActive = btn.dataset.fontScale === state.fontScale;
+      btn.classList.toggle("active", isActive);
+      btn.setAttribute("aria-pressed", String(isActive));
+    });
+    localStorage.setItem("ai_pulse_font_scale", state.fontScale);
   }
 
   function applyView() {
@@ -569,6 +585,13 @@
     applyTheme();
   });
 
+  els.fontScaleBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.fontScale = btn.dataset.fontScale;
+      applyFontScale();
+    });
+  });
+
   els.resetFiltersBtn.addEventListener("click", () => {
     state.category = "all";
     state.entity = "全部";
@@ -583,6 +606,7 @@
   });
 
   applyTheme();
+  applyFontScale();
   applyView();
   persistSaved();
   renderEditionTabs();
