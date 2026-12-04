@@ -3,6 +3,142 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-04",
+    weekday: "週五",
+    window: "12/03 – 12/04（過去 24 小時）",
+    format: "deep-brief",
+    headline: "AI 破密警報引爆比特幣重挫與網安股狂飆；Meta 洽租 Google TPU 改寫算力版圖，史上最強聖嬰推升均溫首破 +2°C。",
+    overview: {
+      summary: "過去 24 小時全球科技與政經震盪交織於「AI 能力外溢至國安與金融基建 → 算力供應鏈多極化重組 → 氣候極端值突破閾值」三條主線。Anthropic 揭露 Claude 對格點加密的數學突破後，美國國安局（NSA）急促國家安全系統加速切換至後量子密碼（PQC），八大科技巨頭罕見聯署力挺，引發比特幣單日崩跌逾 12%、網安股狂漲 13%–14%。硬體與監管端同步劇變：Meta 傳將向 Alphabet／Blackstone 合資企業租賃 375 MW Google TPU 挑戰 NVIDIA 壟斷，而黃仁勳在參議院銀行委員會公聽會坦承搭載其晶片之電腦遭走私入中。總經與氣候端則由 IMF 與中國人行聯手警示「舉債式 AI 投資」風險，以及世界氣象組織（WMO）通報 11 月均溫首度跨越《巴黎協定》+2°C 門檻。",
+      keyMetrics: [
+        { label: "比特幣單日跌幅", value: "-12%（$52,124）", note: "盤中最低觸 $50,910；24 小時爆倉逾 $20 億美元" },
+        { label: "Meta 洽租 Google TPU", value: "375 MW / 5 年", note: "與 Crux AI 談判中；TPU7x 推論成本低 GB300 逾半" },
+        { label: "美國 10 年債殖利率", value: "5.09%", note: "美元指數觸 105（21 個月新高）；布蘭特油回落 $92.94" },
+        { label: "11 月全球均溫異常", value: "+2.05°C", note: "哥白尼初步數據首破 +2°C；WMO 估聖嬰均值將達 +3.7°C" }
+      ],
+      crossLinks: [
+        "前瞻 AI 數學推理突破（Anthropic 格點加密研究）→ 迫使 NSA 提前啟動 PQC 遷移，資金同日撤離加密貨幣並湧入資安與量子防禦標的。",
+        "AI 算力成本與供應壓力 → 一方面推動 Meta 轉向 Google TPU 尋求每百萬 token $0.013 低價算力，另一方面引發 IMF 與人行警告「循環融資」與高槓桿風險。",
+        "地緣衝突與極端氣候並行 → 伊朗威脅將美 AI 資料中心列入報復目標，而最強聖嬰現象與中國光電新規令全球太陽能裝機迎來近十年首見衰退（556 GW）。"
+      ]
+    },
+    digests: [
+      { label: "CNBC 比特幣與 PQC 警報", url: "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" },
+      { label: "Bloomberg / DCD Meta 洽租 TPU", url: "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/" },
+      { label: "CNBC 黃仁勳參院聽證會", url: "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html" },
+      { label: "IMF 總裁上海峰會演說", url: "https://www.imf.org/en/news/articles/2026/12/03/sp120326-ai-and-its-implications-for-monetary-policy-and-financial-stability" },
+      { label: "WMO 聖嬰現象官方通報", url: "https://wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "AI 破密威脅引發資安與幣圈劇震：NSA 急促遷移後量子密碼（PQC），八大科技巨頭罕見聯署、比特幣重挫逾 12%",
+        summary: "Anthropic 揭露未公開 Claude 模型在格點加密（lattice cryptography）數學問題取得進展後，美國國安局（NSA）、CISA 與國家網路總監辦公室（ONCD）聯手警示前瞻 AI 公司已通報「影響現行部分加密系統安全性」的新發現，NSA 更要求國家安全系統「立即加速」切換至 NIST 後量子密碼（PQC）標準。亞馬遜、Anthropic、蘋果、Cloudflare、Google、微軟、OpenAI 與 Oracle 隨即發表聯合聲明力挺，引發加密資產急殺與網安類股噴出。",
+        category: "ai_semi",
+        entities: ["Anthropic", "NSA / CISA", "OpenAI / Google", "Bitcoin", "Cloudflare / CrowdStrike"],
+        analysis: {
+          longTermImpact: "「先竊取、後解密（harvest now, decrypt later）」的風險時間表正因前瞻 AI 推理能力躍升而被壓縮，資安架構升級從過去的 2030 年長期合規計畫轉為當下資本支出剛需。對金融機構、雲端基礎設施與公鏈（如比特幣、以太坊現行依賴的橢圓曲線加密）而言，能否提出可信的 PQC 遷移路徑，將成為決定長期信任溢價的核心門檻。",
+          perspectives: {
+            industry: "八大雲端與 AI 巨頭罕見同台背書政府指引，承諾協助企業與網路服務加速導入 NIST PQC 標準；然而多數實驗細節尚未公開，部分資安專家與交易員指出現行加密系統尚未被實際攻破，市場恐慌已超前技術實況，Anthropic 亦強調該研究目前對現實安全系統尚無直接破壞力。",
+            policy: "NSA 原先給予各聯邦機構至 2030 年汰換舊加密系統（並自 2027 年起要求新採購須符合 CNSA 2.0 標準），如今突改口要求「立即加速」，並點名清除未獲政府核准的網頁加密與簽章演算法（僅建議無法立即升級者暫以 3,072-bit RSA 過渡），顯示 AI 數學能力已開始直接改寫國安標準時程。",
+            market: "比特幣 12 月 3 日盤中一度跌至 $50,910.18（2024 年 8 月以來新低），終場重挫約 12% 至 $52,124，過去 24 小時全網爆倉逾 20 億美元；金融股美銀（-2%）與摩根大通（-1%）走弱，Meta 與微軟各跌近 3% 與 2%。資金大幅湧入資安板塊，Cloudflare 與 CrowdStrike 各漲 13%、Palo Alto Networks 飆漲 14%、HACK ETF 彈升近 10%。"
+          }
+        },
+        sources: [
+          { name: "CNBC（比特幣跌 12% 與網安股）", url: "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" },
+          { name: "Breaking Defense（NSA 促立即遷移）", url: "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/" },
+          { name: "The Record（NSA／CISA／ONCD 警告）", url: "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance" },
+          { name: "OpenAI（八大科技巨頭聯合聲明）", url: "https://openai.com/index/joint-statement-post-quantum-cryptography/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "算力版圖多極化：Meta 傳洽租 375 MW Google TPU 數百億美元大單；Google 發表 0.39 秒超低延遲 Gemini 4 Live",
+        summary: "Bloomberg 披露 Meta 正接近與 Alphabet 及 Blackstone 支持的 neocloud 新創 Crux AI 簽署 5 年期、價值數百億美元的 375 MW Google TPU 租賃協議（佔 Crux AI 明年規劃上線 500 MW 產能的 75%），並另與 Google Cloud 洽談同等規模合約。同日 Google 推出首音延遲僅 0.39 秒的即時語音模型 Gemini 4 Live 與 70 語種即時口譯模型；NVIDIA 則於 GTC Washington 祭出開源權重多模態模型 Nemotron 4 Super（2027 年推出）並聯手業界組建開放聯盟反制。",
+        category: "global_tech",
+        entities: ["Meta", "Google", "Crux AI / Blackstone", "NVIDIA", "Nemotron Coalition"],
+        analysis: {
+          longTermImpact: "超大規模雲端商正加速打破 NVIDIA 單一晶片定價與供應壟斷：當外部 neocloud（如獲 Blackstone 50 億美元股權注資、並尋求將銀行貸款自 220 億擴增至 290 億美元的 Crux AI）開始大規模輸出 Google TPU 產能，ASIC 生態正式走向跨巨頭商用化。同時，Google 將超低延遲語音與翻譯嵌入 Search、Meet 及 12 月 10 日上市的智慧眼鏡，而 NVIDIA 試圖靠 Nemotron 4 開放生態鎖住開發者與 CUDA 黏著度，競爭正全面轉向「全棧算力性價比＋終端入口」。",
+          perspectives: {
+            industry: "SemiAnalysis 數據指出 TPU7x 搭配 SGLang 在 Meta Muse Spark 816B 模型每百萬 token 推論成本僅 $0.013（321 tokens/s），遠低於 NVIDIA GB300 NVL72 的 $0.030（超大型雲端商持有成本分別約 $1.03 與 $2.31／晶片小時），成為 Meta 重金跨陣營租用主因。Meta 高層亦評估未來可能將剩餘算力轉租對外變現。Google 則藉由 Gemini 4 Live 搶佔即時語音代理與穿戴裝置入口。",
+            policy: "Crux AI 大量網羅前 Google 與 Meta 基礎設施高管（由前 Google 工程副總裁 Benjamin Treynor Sloss 領軍），反映美國 AI 算力建設已進入私募巨頭（Blackstone）深度結合資本密集型基建的新模式；另方面，Google Gemini 4 Live 與 Live Translate 在歐盟市場輸出亦須符合 12 月 2 日生效的《歐盟 AI 法案》浮水印規範。",
+            market: "資本市場正高度審視科技巨頭龐大 AI 資本支出的變現效率，Meta、微軟與亞馬遜股價 12 月 3 日在市場波動中均小幅收黑；不過整個半導體族群當日表現強勁，費城半導體指數（SOX）大漲 3.9%，AMD 與美光分別跳漲近 7% 與近 6%，Marvell 與 Intel 各漲 4%。"
+          }
+        },
+        sources: [
+          { name: "Bloomberg / Moneycontrol（Meta 租賃 TPU）", url: "https://www.moneycontrol.com/news/business/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture-14094459.html" },
+          { name: "Data Center Dynamics（Crux AI 375 MW 細節）", url: "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/" },
+          { name: "Google Official Blog（Gemini 4 Live）", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" },
+          { name: "Tom's Hardware（NVIDIA Nemotron 4 Super）", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "國會與波斯灣雙重壓力測試：黃仁勳參院聽證會坦承晶片遭走私入中；伊朗威脅打擊美 AI 資料中心、俄空襲波及德使館",
+        summary: "復職後的 NVIDIA 執行長黃仁勳 12 月 3 日在美國參議院銀行委員會接受約 3.5 小時兩黨聯合砲轟，公開坦承「遺憾地相信確實有搭載我們晶片的電腦被走私進入中國」，並承認未向董事會揭露與 Megaspeed 前主管 Alice Huang 之婚外情。中東戰火同步外溢至數位基建：伊朗自 11 月下半月起在荷姆茲海峽襲擊至少 15 艘商船，最高國安官員更放話將美國 AI 資料中心列為報復目標；俄軍同日空襲基輔造成至少 24 死並損及德國駐烏使館。",
+        category: "geopolitics",
+        entities: ["NVIDIA / 黃仁勳", "美國參議院", "伊朗 / 荷姆茲海峽", "俄羅斯 / 烏克蘭", "德國"],
+        analysis: {
+          longTermImpact: "美國國會對 AI 出口管制的問責已從企業法人延伸至執行長個人與內部治理紀錄，未來無論 KYC（認識你的客戶）審查或跨國轉運稽核都將更趨嚴苛，直接增加供應鏈合規摩擦與出貨延遲風險。同時，伊朗將「AI 資料中心與資本市場」納入不對稱軍事嚇阻言論，顯示高科技算力集群正正式成為地緣衝突中的戰略級高價值目標。",
+          perspectives: {
+            industry: "NVIDIA 法務長 Tim Teter 前一日閉門作證 9.5 小時後，眾院外交委員會主席指出雙方證詞存在矛盾（Teter 稱公司先前並無實質出口合規專責主管，並披露當年為取得中國批准 Mellanox 收購案曾做出不將關鍵技術移至美國的保密承諾）。為止血，黃仁勳宣布資安長將改為直接向其彙報；與此同時，中國業者轉而搶購合規工作站卡 RTX PRO 5500 逾 1,000 萬張，灰市 8 卡 B300 伺服器飆至 300 萬美元。",
+            policy: "聽證會上民主與共和兩黨罕見聯手發難：民主黨首席議員 Elizabeth Warren 揚言若涉違法應依法究辦，委員會主席 Tim Scott 要求 NVIDIA 保全所有紀錄並考慮傳喚董事與商務部長盧特尼克作證；不過司法部副部長 Todd Blanche 公開表示 NVIDIA 目前並非走私案調查目標。在中東，美軍日均攔截約 12 架伊朗無人機並已驅離 163 艘商船；德國則召見俄國大使抗議使館受損。",
+            market: "經歷 11 月黃仁勳短暫去職與復職期間股價重挫近 28% 後，市場對 12 月 3 日公聽會的衝擊反應已趨於消化，NVIDIA 當日早盤雖一度下跌近 3%，終場僅小跌 0.76% 收在 $150.57（週內低點 $146.10），顯示短期政治利空出盡，但中長期合規與接班計畫風險仍壓抑估值擴張。"
+          }
+        },
+        sources: [
+          { name: "CNBC（黃仁勳參院聽證會全程紀要）", url: "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html" },
+          { name: "The Hill（聽證會後股價與議員交鋒）", url: "https://thehill.com/newsletters/business-economy/6258279-nvidia-stock-holds-steady-as-huang-speaks-on-capitol-hill/" },
+          { name: "Semi Doped（Tim Teter 證詞與灰市數據）", url: "https://daily.semidoped.com/p/daily-update-december-3rd-2026" },
+          { name: "Democracy Now!（荷姆茲襲擊與基輔空襲）", url: "http://www.democracynow.org/2026/12/3/headlines" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "IMF 與中國人行上海峰會警示「舉債式 AI 投資」系統風險；美 10 年債殖利率攀至 5.09%、美元創 21 個月新高",
+        summary: "IMF 總裁喬治艾娃（Kristalina Georgieva）與中國人行行長潘功勝 12 月 3 日於上海聯合研討會警告，AI 資本支出正構成推升亞洲供應鏈經濟體成長與通膨的「正向需求衝擊」，但高槓桿借貸、晶片商與買家間「循環融資」、估值過高及 AI 交易代理「羊群效應」正放大金融脆弱性。市場端因關注週五非農數據與下週 Fed 升息，美 10 年債殖利率升至 5.09%、美元站上 105 新高，美日財長緊急線上會談穩住日圓；油價因美庫存與產量雙增回落至 $92.94。",
+        category: "macro",
+        entities: ["IMF", "中國人民銀行", "聯準會 / 美債", "日圓 / 美日財長", "布蘭特原油"],
+        analysis: {
+          longTermImpact: "AI 產業與總體金融穩定的交集正成為全球央行新課題：當部分西方 AI 基建高度依賴私募信貸與供應商循環融資，而美國無風險利率又因關稅與能源通膨重新站上 5% 以上時，一旦 AI 商業化回報不如預期，可能同時觸發信用市場緊縮與資產估值重估。各國央行過去仰賴的單一基準模型已不足以應對 AI 帶來的「先通膨、後未知生產力」雙面衝擊。",
+          perspectives: {
+            industry: "喬治艾娃與潘功勝皆點出「非銀行金融中介（NBFI）」與跨境數位網絡脆弱性，擔憂自動化 AI 交易代理在市場壓力下引發同步拋售的羊群行為。同時企業財報顯示軟體支出仍受壓抑，Salesforce 因第四季財測低於預期 12 月 3 日股價重挫近 5%。",
+            policy: "喬治艾娃呼籲全球央行轉向「多情境彈性規劃」並加強非銀金融監理資料蒐集；潘功勝則強調中國維持支持性貨幣立場同時防範跨境風險溢出。匯市方面，日圓貶破 161.5 觸發市場高度干預警戒，美國財長 Scott Bessent 與日本財務大臣片山五月（Satsuki Katayama）舉行線上會談後，美元兌日圓自高點回穩至 160.4–160.9 區間。",
+            market: "12 月 3 日美股收盤漲跌互見：S&P 500 漲 0.06% 收 7,405.98、那斯達克漲 0.34% 收 24,773.02、道瓊跌 0.20% 收 51,156.87（止步七連漲）。美 10 年債殖利率升至 5.09%、歐元貶至 1.0810（2025 年 4 月來新低）。能源市場方面，因美國商業原油庫存連四周增加且產量連六週創紀錄，布蘭特原油回落 2.5% 收 $92.94／桶、WTI 跌 3% 收 $84.36／桶。"
+          }
+        },
+        sources: [
+          { name: "IMF 官方演說全文（喬治艾娃上海峰會）", url: "https://www.imf.org/en/news/articles/2026/12/03/sp120326-ai-and-its-implications-for-monetary-policy-and-financial-stability" },
+          { name: "SCMP（IMF 與潘功勝談 AI 金融風險）", url: "https://www.scmp.com/economy/global-economy/article/3376723/pboc-chief-warns-global-financial-risks-debt-driven-ai-investment" },
+          { name: "CNBC（12/3 美股收盤數據）", url: "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" },
+          { name: "CNBC / Reuters（油價回落至 $92.94）", url: "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html" },
+          { name: "Anadolu Agency（美債 5.09%、美元 105 與美日會談）", url: "https://www.aa.com.tr/en/economy/global-markets-trade-mixed-amid-cautious-optimism-due-to-middle-east-tensions-stronger-dollar/4146343" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "最強聖嬰現象引爆 11 月全球均溫首破 +2°C 門檻、UN 啟動 COP 治理改革；中國新電價令全球太陽能裝機迎十年首見衰退",
+        summary: "世界氣象組織（WMO）12 月 3 日警告，2026/2027 聖嬰現象已創 1950 年以來最強紀錄，預計 12 月至明年 2 月 Niño 3.4 海溫異常平均值達 +3.7°C，且近 100% 延續至 3 月；歐洲哥白尼數據顯示 11 月全球均溫較工業化前高出 2.05°C，為史上首度單月破 2°C。同日聯合國氣候秘書處宣布 COP31 破局後的結構改革；彭博新能源財經（BNEF）最新報告則將 2026 全球太陽能裝機下修至 556 GW，寫下十年來首度年減。",
+        category: "climate_energy",
+        entities: ["WMO / 聯合國", "聖嬰現象（El Niño）", "UNFCCC / COP31", "BloombergNEF", "中國太陽能市場"],
+        analysis: {
+          longTermImpact: "極端氣候衝擊與綠能擴張降速形成危險剪刀差：+2°C 單月均溫雖不代表《巴黎協定》20 年長期目標正式失效，但配合 2027 年預期更熱的聖嬰「餘波」，將顯著放大全球乾旱、洪災、農業減產與電網尖峰用電危機。同時全球太陽能新增裝機因市場飽和與電價機制轉折出現十年首見收縮，迫使未來綠能投資重心從「單純搶建光電板」強制轉向「儲能配套、電網消納與核能／基載電力」。",
+          perspectives: {
+            industry: "BloombergNEF 指出 2026 全球太陽能裝機預估僅 556 GW（較 2025 年 655 GW 銳減約 100 GW），主因中國電力市場定價改革壓低發電收益，導致中國裝機暴減 37%（約 140 GW）至 243 GW；歐洲、印度與智利亦面臨棄光限電與負電價侵蝕案場報酬。儲能市場雖高速成長（如澳洲、智利），但短期尚無法彌補光電裝機缺口。反觀油氣與傳統電網投資加速，TotalEnergies 12 月 3 日亦出手收購德國破產太陽能商 Enerparc 2 GW 運轉資產與 5 GW 案場整合商機。",
+            policy: "在 11 月底土耳其安塔利亞 COP31 因化石燃料退場條文談判破裂後，UNFCCC 執行秘書 Simon Stiell 12 月 3 日宣布改革秘書處運作模式，擬加強對未來 COP 輪值主席國的策略指導、推動全年常態氣候外交並聚焦落實減排追蹤。另巴拿馬、辛巴威、斐濟與厄瓜多等國已相繼針對極端聖嬰提前發布國家緊急狀態或抗旱預算。",
+            market: "光電上游製造與組件價格持續受中國內需降溫及全球產能過剩壓抑，資金明顯偏好「電網升級＋儲能＋基載能源」資產；另一方面，聖嬰引發的農糧產區天候風險（乾旱與洪澇並存）及 2027 年夏季高溫預期，也為大宗農產品與電力公用事業帶來新一輪波動定價。"
+          }
+        },
+        sources: [
+          { name: "WMO（秘書長 Celeste Saulo 聖嬰聲明）", url: "https://wmo.int/secretariat/celeste-saulo/statement-el-nino-forecasts-impacts-and-preparedness" },
+          { name: "BBC News（11 月均溫首破 2.05°C）", url: "https://www.bbc.com/news/articles/cklyexwdev96o" },
+          { name: "UN News（最強聖嬰衝擊 2027 預警）", url: "https://news.un.org/en/story/2026/12/1168922" },
+          { name: "PV Tech / BloombergNEF（2026 太陽能十年首見衰退）", url: "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-03",
     weekday: "週四",
     window: "12/02 – 12/03（過去 24 小時）",
