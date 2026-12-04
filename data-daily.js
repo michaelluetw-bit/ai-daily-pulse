@@ -3,6 +3,125 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-04-AI",
+    weekday: "週五 (X/AI)",
+    window: "12/03 – 12/04",
+    headline: "Google 發表 0.39 秒延遲 Gemini 4 Live、八大巨頭聯署 PQC 警報、Meta 洽租 375 MW Google TPU。",
+    digests: [
+      { label: "explainx.ai 12/03", url: "https://explainx.ai/catch-up-on-ai/2026-12-03" },
+      { label: "AI News Digest 12/02", url: "https://aienews.org/digest/2026-12-02/" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Google 發布「Gemini 4 Live」與「Live Translate」：首音延遲降至 0.39 秒，下週登陸智慧眼鏡",
+        summary: "Google DeepMind 推出新一代即時語音模型 Gemini 4 Live 與支援逾 70 種語言的 Gemini 4 Live Translate：首音訊回應延遲較上一代 Gemini 3.8 Live 縮短逾 3 倍至 0.39 秒，在高思考層級下 Tau Voice v2 基準由 65.1% 升至 79.6%，並新增「Proactive Video（主動式視訊）」與 2,000+ 預設語音，將於 12 月 10 日隨智慧眼鏡在美國與南韓首波推出。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "Google Official Blog", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" },
+          { name: "Mashdigi", url: "https://mashdigi.com/intl/en/gemini-4-live-audio-model-launch/" },
+          { name: "自由財經", url: "https://ec.ltn.com.tw/amp/article/breakingnews/5661499" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "八大科技巨頭聯合背書 NSA／CISA 警告：AI 格密碼進展催促加速遷移後量子加密（PQC）",
+        summary: "在 NSA 與 CISA 警示前瞻 AI 實驗室通報影響現行加密安全的新發現後，OpenAI、Anthropic、Google、Amazon、Apple、Microsoft、Cloudflare 與 Oracle 罕見聯署聲明敦促各機構加速遷移至後量子密碼（PQC）；Cloudflare CEO Matthew Prince 於社群發文警告「切勿低估」，消息引發比特幣單日重挫逾 12%、網安股大漲 13%–14%。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic", "Google", "Microsoft", "Amazon / AWS"],
+        sources: [
+          { name: "OpenAI", url: "https://openai.com/index/joint-statement-post-quantum-cryptography/" },
+          { name: "The Washington Post", url: "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/" },
+          { name: "CNBC", url: "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "傳 Meta 洽租 375 MW Google TPU 算力，一口氣吃下 Crux AI 明年 75% 產能",
+        summary: "Bloomberg 披露 Meta 正接近與 Blackstone 及 Alphabet 支持的 neocloud 新創 Crux AI 簽署 5 年期、價值數百億美元的 375 MW Google TPU 租賃協議（佔 Crux AI 明年規劃出租 500 MW 產能的 75%），並另與 Google Cloud 洽談獨立算力合約，顯示超大型雲端商正加速採納 TPU 打破 NVIDIA 單一晶片依賴。",
+        category: "infra",
+        entities: ["Meta", "Google", "NVIDIA"],
+        sources: [
+          { name: "Data Center Dynamics", url: "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/" },
+          { name: "TechNews 科技新報", url: "https://technews.tw/2026/12/03/meta-rents-google-tpus/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "OpenAI 撤回切斷 SpaceX Grok Build 存取計畫，雙方簽署新協議擴大 Astra 權限",
+        summary: "OpenAI 更新先前公告並宣布與 SpaceX 達成新協議：維持 OpenAI 模型在 Grok Build（原 Cursor）中的供應，同時擴大對 Astra 系列模型的存取權限並強化使用防護機制，化解開發者社群對編碼工具模型斷供的疑慮。",
+        category: "agents",
+        entities: ["OpenAI", "SpaceX / xAI"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-03" },
+          { name: "Reuters / Investing", url: "https://www.investing.com/news/stock-market-news/openai-reverses-plan-to-cut-spacexowned-grok-build-access-to-its-models-5063024" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Intuit 與 OpenAI 聯合開源「NightFalcon」，以多代理追蹤跨服務商務邏輯漏洞",
+        summary: "Intuit 攜手 OpenAI 於 12 月 3 日開源安全審查框架 NightFalcon，透過編排 AI Agents 跨越多個微服務與程式碼庫追蹤權限與業務規則漏洞（如繞過金額審批上限）；Intuit 實戰部署顯示，其已結案通報中有 87% 獲確認為真實漏洞並完成修復。",
+        category: "agents",
+        entities: ["OpenAI", "Open Source"],
+        sources: [
+          { name: "Unite.AI", url: "https://www.unite.ai/intuit-open-sources-nightfalcon-for-cross-service-security-reviews/" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "JetBrains 與 Spring 合作推出「Spring AI Agent」，為 Java 與 Kotlin 帶來型別安全代理圖",
+        summary: "Spring 團隊與 JetBrains 聯手發布實驗性開源專案 spring-ai-agent，借鑑 JetBrains Koog 框架設計，讓開發者能以流暢的 Java／Kotlin DSL 定義明確、可測試的型別安全代理圖（GraphAgent），並計畫於 2027 年 5 月併入 Spring AI 3.0。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "JetBrains Kotlin Blog", url: "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "ServiceNow 評測「EVA-Multilingual」揭露：語音代理在非英語環境準確率平均暴跌 17 分",
+        summary: "ServiceNow AI 針對 6 款主流語音代理在 9 種語言、共 213 個場景進行測試，結果顯示非英語語境下的任務準確率平均較英語低 17 個百分點，且受測代理在全語言綜合測試中的通過率皆未超過 12%。",
+        category: "models",
+        entities: [],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-03" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "MiniMax 發表專為中國國產晶片最佳化之 AI 模型，避開美國算力封鎖",
+        summary: "據 Bloomberg 報導，MiniMax 於 12 月 3 日推出專為中國本土 AI 加速晶片最佳化的新模型，針對國產硬體的記憶體與核心行為調校，協助中國企業與政務買家在美國出口管制下維持模型訓練與推論供應鏈自主。",
+        category: "infra",
+        entities: [],
+        sources: [
+          { name: "Emergent", url: "https://emergent.sh/news/minimax-unveils-ai-model-built-chinese-chips" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "開源防禦與代理蒸餾受矚目：ThreatDefence 發布 50+ AI 攻擊偵測規則、skill-distill 讓小模型學會 Claude Code 技能",
+        summary: "ThreatDefence 釋出 MIT 授權的 Agentic Attack Detections 規則庫，涵蓋 ARTEX、Cairn、PentAGI 等逾 50 款攻擊性 AI 框架與 1,800 項指標；開發者社群亦熱議 skill-distill，可將成功的 Claude Code 或 Codex 工作階段蒸餾成標準化技能，反覆微調至開源權重小模型也能穩定執行。",
+        category: "policy",
+        entities: ["Open Source", "Anthropic", "OpenAI"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-03" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "AI 代理基礎設施與企業合資吸金：Ora 獲紅杉等投資 $7,500 萬美元、Jio 與 Accenture 成立 $4.8 億美元合資公司",
+        summary: "成立僅半年的新創 Ora 獲 Sequoia、Index 與 Bessemer 領投 $7,500 萬美元（估值達 $4.35 億美元），正與 Google、Anthropic 及 OpenAI 合作打造讓網頁更適合 AI Agent 讀取與操作的基礎設施；同日印度信實集團（Reliance Jio）與 Accenture 宣布合資 $4.8 億美元成立新公司，主攻美國企業自主 AI 代理市場。",
+        category: "biz",
+        entities: ["Google", "Anthropic", "OpenAI"],
+        sources: [
+          { name: "Second Talent / TechCrunch", url: "https://www.secondtalent.com/news/ai/" },
+          { name: "AI News Digest", url: "https://aienews.org/digest/2026-12-02/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-04",
     weekday: "週五",
     window: "12/03 – 12/04（過去 24 小時）",
