@@ -3,6 +3,144 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-05",
+    weekday: "週六",
+    window: "12/04 – 12/05（過去 24 小時）",
+    format: "deep-brief",
+    headline: "NVIDIA 延交財報認內控重大缺陷重挫近 8%，台積電宣布在美加碼千億美元；OpenAI 營收失速改以創收為北極星，美非農意外負成長。",
+    overview: {
+      summary: "過去 24 小時全球市場圍繞「AI 龍頭治理與變現考驗 → 晶片製造版圖重塑 → 美國就業意外轉負與能源務實轉向」三條主線劇烈重估。NVIDIA 自 2006 年以來首度未能如期提交 SEC 季度 10-Q 報告，並揭露財務報告內部控制存在重大缺陷；同日《華爾街日報》與彭博揭露 OpenAI 第四季年化營收低於內部目標近 20%，迫使總裁 Greg Brockman 下令團隊全面轉向「向錢看」，雙重利空引爆美日韓科技與晶片股抛售潮，比特幣亦兩年來首度跌破 5 萬美元。先進製造端則現結構對照：台積電在亞利桑那五期動工儀式宣布再加碼 1,000 億美元，英特爾率先量產 9 倍光罩封裝，MiniMax M4 適配國產晶片刺激港股飆漲逾 40%。總經與政策面上，美國 11 月非農就業意外減少 6,000 人牽動債市避險買盤；俄國機密核研中心爆炸釀 5 死、加薩多國維和部隊進入 60 天部署倒數；能源領域則見英國核准歐洲首座 12 機組先進核電、加拿大放棄 2030 減碳目標轉推投資激勵。",
+      keyMetrics: [
+        { label: "美 11 月非農就業", value: "-6,000 人", note: "遠遜預期 +8.6 萬；失業率反降至 4.0%、時薪年增 +3.0%" },
+        { label: "NVIDIA 股價 / 10-Q", value: "-7.8% / 逾期", note: "2006 年來首延交 10-Q、認內控重大缺陷；SOXX 跌 6%" },
+        { label: "台積電在美加碼投資", value: "+1,000 億美元", note: "鳳凰城五期動工宣布，累計對美承諾增至 3,650 億美元" },
+        { label: "比特幣 / 布蘭特原油", value: "$49,639 / $91.63", note: "BTC 兩年首破 $50K；油價連二跌，WTI 收 $83.15" }
+      ],
+      crossLinks: [
+        "AI 領頭羊「治理＋商業化」雙重承壓 → NVIDIA 內控重大缺陷與 OpenAI Q4 營收短缺 20% 同步發酵，引發那斯達克收跌 2.37%、KOSPI 暴跌 5.02%、軟銀重挫 7.04%。",
+        "美 11 月非農負成長（-6,000 人）＋密大通膨預期降溫 → 資金湧入美債避險壓低殖利率 7–10 bps，下週 Fed 仍料升息一碼，但市場開始下修 2027 年續升息次數。",
+        "地緣安全與能源務實主義並行 → 俄核研中心爆炸與盧比歐看淡俄烏和談推升歐洲防務焦慮；英國核准先進模組化核電、加拿大放棄 2030 減碳目標，顯示能源安全已壓倒單純減排議程。"
+      ]
+    },
+    digests: [
+      { label: "CNBC NVIDIA 延交 10-Q", url: "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" },
+      { label: "Reuters / Investing 台積電加碼", url: "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918" },
+      { label: "IT之家 OpenAI 營收北極星備忘錄", url: "https://www.ithome.com/1/037/328.htm" },
+      { label: "CNBC 美 11 月非農報告", url: "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" },
+      { label: "World Nuclear News 英國先進核電", url: "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "NVIDIA 自 2006 年首度延交 SEC 10-Q 並揭露內控「重大缺陷」，股價重挫近 8%；台積電宣布在美加碼千億美元、英特爾率先量產 9 倍光罩封裝",
+        summary: "NVIDIA 12 月 4 日向 SEC 申報無法如期提交截至 10 月 25 日之第三財季 Form 10-Q 報告（自 2006 年 9 月以來首次逾期），坦言財務報告內部控制存在「重大缺陷（material weakness）」，並擴大調查執行長黃仁勳與前 Megaspeed 高管 Alice Huang 及內部員工關係、前副總裁 Ajay Puri 與美超微前銷售主管（現任配偶 Cenly Chen）關係及是否違規出口。當日 NVIDIA 大跌近 8%、CoreWeave 崩跌 12%；同日台積電董事長魏哲家於亞利桑那州鳳凰城第五期動工儀式宣布在美追加投資 1,000 億美元，英特爾亦宣布完成三星、SK 海力士、美光 HBM 認證並率先量產 9 倍光罩（120×120 mm）AI 封裝。",
+        category: "ai_semi",
+        entities: ["NVIDIA / 黃仁勳", "台積電（TSMC）", "英特爾（Intel）", "美超微（Super Micro）", "川普"],
+        analysis: {
+          longTermImpact: "NVIDIA 的危機已從單純的「地緣政治出口審查」升級為「公司治理與財報內控信任危機」——管理層自承「未於高層樹立適當基調（failed to set an appropriate tone at the top）」且預告先前財報內控有效性結論不再可依賴，未來至少數季將面臨獨立董事會外部律師稽核與潛在集體訴訟風險。在供應鏈端，台積電把對美累計投資推升至 3,650 億美元，與英特爾靠 EMIB-T 9 倍光罩搶攻超大尺寸 AI 加速器封裝形成雙軌競賽，顯示無論華府對單一晶片商態度如何搖擺，美國本土高階製造與先進封裝主導權之爭已成不可逆長期戰略。",
+          perspectives: {
+            industry: "NVIDIA 在申報書強調延交 10-Q 預計於下週三前補交，且歷史財報數字暫無須重編，但獨立董事已聘請外部律師徹查治理與台灣出貨及國會聽證揭露事項。技術競爭上，台積電鳳凰城五期（南園區）估創逾 1 萬個直接職位，而英特爾資深副總裁李錫熙透露其 9 倍光罩 EMIB-T 封裝（現業界主流 CoWoS 約 4–5 倍、80 mm）良率已超越年底目標，正式在超大型 AI 封裝取得先發量產卡位。",
+            policy: "川普 12 月 4 日出發赴亞利桑那前公開護航黃仁勳，稱參院聽證「未見任何犯罪行為」，不願失去這位「晶片界的貝比魯斯（Babe Ruth）」，呼籲國會停止聽證讓他回去工作；但國會兩黨並不買單，參院銀行委員會已授權若商務部長盧特尼克 12 月 17 日缺席作證即發傳票，明年 1 月接掌參眾兩院的民主黨更預告擴大追查川普政府與 NVIDIA 間的潛在利益往來。",
+            market: "NVIDIA 12 月 4 日收盤重挫近 8%（盤後再跌約 1%），繼 11 月單月暴跌 25% 後再度承壓；預測市場 Kalshi 顯示交易員押注黃仁勳於 2027 年 3 月前再度離職機率由會前 20% 跳升至約 1/3、2028 年前離職機率近 48%（Polymarket 亦達 46%）。賣壓擴散至全體半導體鏈，Broadcom 與 AMD 均跌約 8%、美光跌 4%、SOXX 費半 ETF 挫 6%、台積電 ADR 收跌 4.69% 至 $358.41。"
+          }
+        },
+        sources: [
+          { name: "CNBC（NVIDIA 延交 10-Q 與內控缺陷）", url: "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" },
+          { name: "PBS NewsHour / AP（SEC 申報與高層調查）", url: "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs" },
+          { name: "CNBC（川普護航黃仁勳與國會傳票）", url: "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html" },
+          { name: "Reuters / Investing（台積電加碼千億美元）", url: "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918" },
+          { name: "IT之家 / Money Today（英特爾 9 倍光罩封裝）", url: "https://www.ithome.com/1/037/124.htm" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "OpenAI Q4 營收落後目標近 20% 急喊「向錢看」引爆亞太 AI 股抛售；比特幣兩年首破 5 萬美元，MiniMax M4 適配國產晶片港股飆逾 40%",
+        summary: "《華爾街日報》揭露 OpenAI 截至 11 月底年化營收停滯在約 500 億美元，較 Q4 內部目標低近 20%，主因 GPT-6.2 市場反響平淡；在 2026 年估計燒錢 450 億美元壓力下，總裁 Greg Brockman 發信要求全體員工改以「時間折現收入」取代用戶量作為 IPO 前「北極星」指標。消息震撼 12 月 4 日亞太股市，KOSPI 重挫 5.02%、軟銀跌超 7%、日經失守 6 萬點；同日比特幣受 PQC 恐慌餘波拖累跌破 $50,000（收近 $49,639），反觀中國 MiniMax 發布針對華為昇騰 950DT 最佳化的 M4 模型，港股盤中飆漲逾 40%。",
+        category: "global_tech",
+        entities: ["OpenAI", "軟銀 / 三星 / SK 海力士", "MiniMax / 華為昇騰", "比特幣（Bitcoin）", "那斯達克"],
+        analysis: {
+          longTermImpact: "全球 AI 產業正經歷從「規模敘事（Scaling & User Growth）」轉向「單位經濟與現金流驗證（Monetization & Cash Discipline）」的分水嶺：當估值 1.25 兆美元、年燒 450 億美元的 OpenAI 都必須在 IPO 前夕把短期變現拉成唯一北極星，資本市場對純基礎模型商的容錯率正急劇收窄。與此同時，中國模型商（MiniMax M4、DeepSeek DeepInfer、阿里 Qwen4）透過系統工程最佳化讓模型在次一級記憶體頻寬的國產晶片上跑出高吞吐（1,589 TPS），意味美國算力封鎖正意外催化出一套低成本、不依賴 NVIDIA 的平行軟體生態。",
+          perspectives: {
+            industry: "OpenAI 發言人緊急回應稱公司 Q3 企業端年化營收已翻倍，且廣告業務與網路安全新商業機會正高速擴張（目標 2027 年營收衝上 1,050 億美元、目前正以 1.25 兆美元估值募資至多 200 億美元）；但 Brockman 備忘錄明確要求「所有專案立項先算營收貢獻」，顯示內部資源配置已全面收緊。中國方面，MiniMax M4 具備 2.74 兆總參數（激活 66B）與 1M 上下文，技術報告顯示在華為昇騰 950DT 上即便 HBM 容量與頻寬僅為 GB300 一半，單卡推論仍達 1,589 TPS 且計畫開源權重。",
+            policy: "在 OpenAI 延後 IPO 至明年與 PQC 加密警報發酵之際，AI 基礎設施與金融系統的關聯性正受嚴審；針對市場流傳「OpenAI 掌握 P=BQP 證明」導致加密幣崩盤的傳聞，OpenAI 研究員 12 月 4 日公開出面闢謠否認。此外，美國收緊高階晶片出口持續推動中國企業加速將訓練與推論系統性遷移至昇騰與平頭哥晶片。",
+            market: "12 月 4 日亞洲市場率先遭血洗：南韓 KOSPI 指數由盤中漲近 3% 急轉收跌 5.02%（5,241.52 點），KOSDAQ 跌逾 5% 觸發側車機制熔斷 5 分鐘，三星電子跌 6.07%、SK 海力士跌 6.28%（野村亦雙雙下調兩家目標價）；日經 225 跌 2.70% 收 59,944.73 點、鎧俠跌 6.05%、軟銀集團重挫 7.04%。加密市場方面，Glassnode 統計 12 月 3 日創史上最大單日已實現虧損（40 億美元）、全網爆倉逾 27 億美元後，比特幣 12 月 4 日續跌約 5% 至 $49,639.30（兩年首破 $50K）。逆勢亮點則是 MiniMax 港股開高暴漲逾 40%。"
+          }
+        },
+        sources: [
+          { name: "IT之家 / Bloomberg / WSJ（OpenAI 北極星備忘錄）", url: "https://www.ithome.com/1/037/328.htm" },
+          { name: "金融界 / FX168（KOSPI 跌 5% 與軟銀重挫）", url: "https://stock.jrj.com.cn/2026/12/04153759383756.shtml" },
+          { name: "界面新聞（OpenAI 回應營收放緩）", url: "https://www.jiemian.com/article/15408798.html" },
+          { name: "CNBC（比特幣跌破 5 萬美元）", url: "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html" },
+          { name: "Global Times（MiniMax M4 適配昇騰與港股暴漲）", url: "https://www.globaltimes.cn/page/202612/1375619.shtml" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "美國 11 月非農就業意外減少 6,000 人！失業率反向降至 4.0%、美債避險買盤壓低殖利率，下週 Fed 升息決策與 2027 路徑添變數",
+        summary: "美國勞工統計局（BLS）12 月 4 日公布 11 月非農就業人數意外萎縮 6,000 人，遠遜於市場共識預估的增加 86,000–90,000 人，且 9 月與 10 月數據合計大幅下修 78,000 人；但因退休潮與移民執法導致勞動力供給收縮，失業率反而從 4.1% 降至 4.0%（2025 年 1 月來新低），平均時薪年增放緩至 3.0%（2021 年 5 月來最慢）。數據引發股市輪動與避險資金湧入美債，各天期公債殖利率下滑 7–10 bps。",
+        category: "macro",
+        entities: ["美國勞工部（BLS）", "聯準會（Fed）", "美債 / 美元指數", "日圓", "美股三大指數"],
+        analysis: {
+          longTermImpact: "美國勞動市場正呈現極罕見的「需求降溫＋供給萎縮」雙重結構：企業新增招募實質放緩（14 個主要產業僅 5 個擴張，休閒餐旅大減 3.1 萬人），但人口老化退休與收緊移民使失業率維持在 4% 低檔、薪資增速卻壓回 3% 溫和區間。這讓聯準會陷入微妙兩難——短期仍須面對關稅與能源帶來的通膨黏性，但一旦就業動能持續惡化，2027 年貨幣緊縮空間將受大幅限縮，並可能觸發資金從高估值成長股轉向防禦型與利率敏感型中小型資產的跨年度風格切換。",
+          perspectives: {
+            industry: "細項數據顯示實體經濟冷熱不均：私營教育與醫療服務（+2.4 萬）、專業商務服務（+1.7 萬）、製造業（+1.3 萬）與營建（+0.8 萬）仍維持正增長，但休閒餐旅（-3.1 萬）、運輸倉儲（-1.3 萬）、政府部門（-1.2 萬）與零售業（-0.6 萬）明顯裁員收縮。另外，密西根大學 12 月初消費者信心指數升至 55.7 且通膨預期降溫，稍稍舒緩零售端全面崩潰的憂慮。",
+            policy: "儘管非農爆冷，CME FedWatch 仍顯示市場定價聯準會下週三（12 月 9 日）升息 25 bps 機率逾 94%（升息 50 bps 機率已近乎消退），但債市對 2027 年路徑明顯轉鴿，預期明年在 12 月升息後可能僅再升息一次。匯市方面，日本財務大臣片山五月與美財長 Scott Bessent 確認密切協調外匯警戒，美元兌日圓徘徊 160.94 的東京干預紅線附近，而美元指數盤中觸及 105.16（21 個月新高、週線連六紅）後隨美債殖利率回落而吐回部分漲幅。",
+            market: "12 月 4 日美股在科技權值領跌下全線收黑：S&P 500 跌 1.47% 收 7,297.07、那斯達克跌 2.37% 收 24,186.78、道瓊跌 0.77%（-396.08 點）收 50,760.79；但受惠美債殖利率全線下滑 7–10 bps，羅素 2000 小型股指數逆勢收漲 0.2%（週漲 1.2% 領先大盤）。投資人同時大舉買進波動率避險工具防範下週 Fed 會議震盪。"
+          }
+        },
+        sources: [
+          { name: "CNBC（11 月非農就業報告數據）", url: "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" },
+          { name: "Interactive Brokers（非農明細與美債殖利率反應）", url: "https://www.interactivebrokers.com/campus/traders-insight/ibkr-economic-landscape/payrolls-miss-openai-revenue-softness-send-investors-rushing-to-treasuries/" },
+          { name: "CNBC（12/4 美股收盤與羅素 2000 表現）", url: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" },
+          { name: "CNBC（美元指數 105.16 與日圓 160.94 警戒）", url: "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "俄機密核研中心爆炸釀 5 死、盧比歐向北約示警俄無意停火；加薩國際維和部隊 60 天內進駐、黎巴嫩政壇切割真主黨",
+        summary: "俄羅斯下諾夫哥羅德州薩羅夫（Sarov）機密核武研發中心發生爆炸火災造成 5 人死亡，德國與西方要求俄方透明說明；同日俄軍空襲基輔購物中心致 4 死且有無人機迫近德國駐烏使館，美國務卿盧比歐私下向北約外長直言「俄羅斯並未認真看待烏克蘭和談」，與白宮先前樂觀說法矛盾。中東與東北亞亦生變：美方「和平委員會」宣布 60 天內派駐最多 500 名國際維和人員進入加薩，黎巴嫩國會議長公開與真主黨切割，南韓情報指北韓首艘核動力潛艦已進入最後建造階段。",
+        category: "geopolitics",
+        entities: ["俄羅斯 / 烏克蘭", "美國國務院 / 盧比歐", "北約 / 德國 / 波蘭", "加薩 / 以色列 / 黎巴嫩", "北韓"],
+        analysis: {
+          longTermImpact: "歐亞與中東多線衝突正同時呈現「戰略誤判風險升高」與「區域權力版圖重組」雙重特徵。在歐洲，華府對俄烏和談的內部口徑分裂，加上波蘭公開示警北約防空系統不足、俄方發射自家低軌衛星對抗 Starlink 並發生核研機構致命事故，將迫使歐洲盟國加速獨立建軍與防空採購（德國今年對以色列軍售也將大增近 5 倍至 10 億歐元）。在中東，若加薩維和部署與黎巴嫩內部切割真主黨得以推進，結合以色列反對派領袖 Eisenkot 擬終結納坦雅胡執政的政局變化，伊朗代理網絡在黎凡特地區的戰略縱深恐面臨實質萎縮。",
+          perspectives: {
+            industry: "戰場科技與防務商業化持續加速：俄方增發低軌軍用衛星複製 Starlink 戰場通訊能力，烏克蘭則設立遠程打擊統一指揮部持續夜襲俄工業基地；在以色列，美國國防科技獨角獸 Anduril Industries 宣布將於特拉維夫設立辦公室吸收當地防務技術，而沙烏地與烏俄前線的無人機與飛彈防禦消耗戰正讓歐美攔截彈庫存持續吃緊。",
+            policy: "外交緊張在 12 月 4 日全面浮上檯面：莫斯科針對一則英法均駁斥為「偽造」的領袖通話紀錄（聲稱英法密謀奪取加里寧格勒）召見英法大使，並威脅若波蘭擊落飛向北約領空的俄飛彈將採對等報復；德國則因基輔使館附近無人機事件召見俄大使抗議。加薩方面，美方將與埃及展開經審查的巴勒斯坦警察培訓計畫，並在 30–60 天內進駐首批國際維和人員；南韓國情院則高度警戒北韓核動力潛艦接近完工帶來的海底核威懾升級。",
+            market: "地緣多點摩擦持續支撐歐美軍工與防務科技長期訂單能見度，同時中東荷姆茲海峽航運襲擊（伊朗再稱有油輪觸雷）與美方對伊朗「經濟放逐行動（Operation Economic Outcast）」海上封鎖，使中國煉油與買家被迫調整波斯灣以外供應線，並讓全球能源與航運保險維持結構性風險溢價。"
+          }
+        },
+        sources: [
+          { name: "The Guardian（俄薩羅夫核研中心爆炸 5 死）", url: "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident" },
+          { name: "FDD Overnight Brief（12/4 俄烏、伊朗與加薩動態匯總）", url: "https://www.fdd.org/overnight-brief/december-4-2026/" },
+          { name: "China Daily（盧比歐示警烏戰外溢風險）", url: "https://www.chinadaily.com.cn/a/202612/04/WS6b121c43e4b03ebf851a0448.html" },
+          { name: "Reuters（北韓核潛艦進入最後建造階段）", url: "https://www.reuters.com/business/aerospace-defense/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says-2026-12-04/" },
+          { name: "Reuters（加薩國際維和部隊 60 天內進駐）", url: "https://www.reuters.com/world/europe/foreign-peacekeepers-deploy-gaza-within-60-days-commander-says-2026-12-03/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "能源政策務實大轉向：英國批準歐洲首座 12 機組先進核電（960 MWe）、加拿大放棄 2030 減碳目標，油價受美就業轉弱連兩日下探",
+        summary: "英國政府正式將 Centrica 與 X-energy 在哈特爾浦（Hartlepool）擬建的 12 座 Xe-100 高溫氣冷模組化反應爐（總容量 960 MWe，可供 150 萬戶用電）納入「先進核能管線」，有望成為歐洲首座商轉先進模組化核電廠；相對地，曾任聯合國氣候特使的加拿大總理馬克・卡尼公開承認加拿大確定無法達成 2030 年減碳目標，宣布放棄禁令管制路線、改推投資激勵並加速輸油管線審批。油市則因美國非農萎縮與 EIA 庫存走高，12 月 4 日布蘭特原油連兩日收跌至 $91.63／桶。",
+        category: "climate_energy",
+        entities: ["英國政府 / X-energy / Centrica", "加拿大 / 卡尼（Mark Carney）", "川普 / BAAJA 法案", "布蘭特 / WTI 原油"],
+        analysis: {
+          longTermImpact: "在 COP31 氣候峰會未達具約束力退煤退油協議、且 AI 算力與貿易戰推高電力與生活成本壓力後，西方主要經濟體的能源政策已從「純減碳指標導向」全面轉向「核能基載＋投資激勵＋能源主權優先」。英國引進可兼供工業高溫蒸汽與近距離廠區規劃（應急區僅 400 公尺）的 TRISO-X 氣冷反應爐，搭配加拿大與美國（川普簽署 BAAJA 簡化管線與電網審批）鬆綁基建審查，標誌未來十年零碳投資將更聚焦於可調度基載電力與實體輸配網，而非單邊碳稅或禁令。",
+          perspectives: {
+            industry: "英國哈特爾浦項目獲得英國國家財富基金（278 億英鎊規模）洽談融資框架的入場券，也是 X-energy 繼上月在美國德州 Dow 廠區獲 NRC 核發近 60 年來首張高溫氣冷堆建造許可後的又一重大商轉里程碑；英國亦同步推進數十年來首座新抽水蓄能長時儲能（LDES）計畫。加拿大方面，卡尼主張在美加貿易衝突下，須透過跨省油管與清潔能源補貼打造獨立「能源超級大國」。",
+            policy: "卡尼坦言「在世局最動盪之際，靠禁止燃油車與推升家庭帳單無法達成目標」，預估加拿大 2030 年僅能較 2005 年減排約 25%（遠低於原訂 40%–45% 巴黎協定承諾），引來綠色和平痛批為「加拿大史上最大環保倒退」並遭原住民領袖反對加速審批法案；美國川普正式簽署《BAAJA》生效亦引發環團抗議，而 COP31 破局後約 80 國另組自願電氣化聯盟，目標 2035 年將電力佔終端能源比重由 21% 推升至 35%。",
+            market: "原油市場短期仍受總經與供給基本面壓抑：儘管荷姆茲海峽 11 月油輪裝載量略降但仍維持戰前 80% 以上水準，美國煉油廠稼動率逼近 98% 且庫存連增，疊加 11 月非農負成長引發的需求放緩憂慮，布蘭特原油 12 月 4 日跌 1.4% 收 $91.63／桶（單週跌約 4%），WTI 原油跌 1.43% 收 $83.15／桶。"
+          }
+        },
+        sources: [
+          { name: "World Nuclear News（英國核准 12 座 Xe-100 計畫）", url: "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project" },
+          { name: "ABC News / AP（卡尼承認加拿大無法達 2030 減碳目標）", url: "https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593" },
+          { name: "CNBC（布蘭特原油跌至 $91.63／WTI $83.15）", url: "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html" },
+          { name: "The Guardian（川普簽署 BAAJA 能源審批法案）", url: "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-04-AI",
     weekday: "週五 (X/AI)",
     window: "12/03 – 12/04",
