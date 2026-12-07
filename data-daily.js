@@ -3,6 +3,266 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-07",
+    weekday: "週一",
+    window: "12/06 – 12/07（過去 24 小時）",
+    format: "deep-brief",
+    headline: "台美聯手追查 AI 伺服器轉運中國，經濟部擬擴大晶片出口管制；NSA 擬對 AI 密碼學研究設國安許可並要求美企暫停研發；以色列艾森科特宣布組閣擬終結納坦雅胡執政；法央行示警 ECB 12 月恐再升息、阿美大砍銷亞油價至逾 20 年最大折價。",
+    overview: {
+      summary: "過去 24 小時全球政經與科技版圖圍繞「AI 供應鏈合規與安全國有化 → 民主政治換屆與中東封鎖外溢 → 超級央行週前夕通膨鷹派對撞能源搶市」三條主軸加速重組。半導體端，台灣經濟部證實已與美國聯手追查 AI 伺服器經第三地違法轉運中國並有多案進入司法調查，預告 12 月 15 日發布新版指引；美司法部長 Todd Blanche 雖稱尚無證據顯示 NVIDIA 或黃仁勳違法，但下屆眾院外委會主席 Gregory Meeks 誓言明年續查；實體產線則與華爾街悲觀氛圍形成強烈反差，台積電亞利桑那動工現場出現 AMD、Broadcom 與 Qualcomm 公開搶晶圓的盛況。科技安全與監管迎來劇震：路透披露美國國安局（NSA）擬強制 AI 密碼學研究納入安全許可（security clearance）與「優先審閱權」，且 Google、Anthropic 與 OpenAI 已應 NSA 要求相繼暫停相關研發；加密貨幣受 AI 破密疑慮衝擊下，比特幣一度摜破 4.1 萬美元（單月腰斬）後反彈。地緣與能源市場同步劇烈波動：以色列反對黨領袖 Gadi Eisenkot 在午夜期限前宣布籌組第 38 屆少數緊急政府、待國會 7 日內表決以終結納坦雅胡執政；波斯灣美軍擊癱闖封鎖油輪、胡塞飛彈擊中利雅德 Al Faisaliah 大樓；同時沙烏地阿美連續第 3 個月大降銷亞油價至 $8 美元折價（創 2003 年來新低）搶攻市佔，顯示產油國焦點正由戰時短缺轉向供給過剩競爭，而法央行總裁放鷹稱 ECB 12 月恐再升息、WTO 數位關稅豁免期亦正式屆滿失效。",
+      keyMetrics: [
+        { label: "台積電 10 月營收 / 市佔", value: "5,868.9 億台幣 / 75%", note: "年增 +59.7% 創單月新高；CXMT 傳量產 HBM3E 良率約 40%" },
+        { label: "比特幣（BTC）24h 區間", value: "$40,907 – $47,247", note: "較 11/4 高點近腰斬後週日一度彈 8%；週一早盤報 ~$46.5K" },
+        { label: "歐元區通膨 / Fed 升息機率", value: "3.7% / 96.6%", note: "法央行放鷹 ECB 12 月恐再升；FedWatch 定價 12/9 升 1 碼" },
+        { label: "美五角大廈彈藥追加預算", value: "450 億美元", note: "美軍已擊癱 7 艘闖封鎖船；以色列艾森科特擬 7 日內國會闖關" },
+        { label: "沙烏地阿美 1 月銷亞油價", value: "折價 $8／桶", note: "連 3 月調降、至少 2003 年來最低；Apollo 140 億收購 Capital Power" }
+      ],
+      crossLinks: [
+        "AI 雙重國家安全化 → 台美擴大追查 AI 伺服器轉運與 BIS 擬收回新加坡／馬來西亞等國設計商免證優惠，加上 NSA 擬將 AI 密碼學研究納入國安許可與優先審閱，代表算力硬體與前沿數學演算法同步進入「類軍工級」主權管控。",
+        "算力實體短缺 vs. 能源資本重估 → 儘管華爾街擔憂 OpenAI 變現放緩，但台積電「無晶圓可分」與英國 140 座資料中心用電危機，正迫使 Apollo、CPPIB 與 Brookfield 等千億美元主權與退休基金直接買下電廠與核／氣電基載資產（Capital Power 140 億、Drax 首期 34 億美元）。",
+        "中東戰火下的「抗通膨緊縮＋油價折價搶市」背離 → 一方面胡塞襲擊利雅德、WTO 數位關稅豁免失效與荷姆茲衝突讓英歐美（Fed、ECB、BoC、RBNZ）維持緊縮立場；另一方面波斯灣繞道出口修復與 OPEC+ 延後配額決議，反倒讓沙烏地阿美祭出逾 20 年最大折價保衛亞洲煉油市佔。"
+      ]
+    },
+    digests: [
+      { label: "Reuters 台美聯手查 AI 伺服器轉運", url: "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794" },
+      { label: "Reuters / CNBC NSA 擬管制 AI 密碼學研究", url: "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" },
+      { label: "AP 艾森科特宣布籌組以色列新政府", url: "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165" },
+      { label: "Reuters 法央行總裁指 ECB 12 月恐再升息", url: "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763" },
+      { label: "GuruFocus 沙烏地阿美大砍銷亞油價", url: "https://www.gurufocus.com/news/9241463/saudi-aramco-2222sr-cuts-asia-crude-prices-as-oil-supply-glut-emerges" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "台美聯手追查 AI 伺服器非法轉運中國、經濟部擬擴張管制並於 12/15 發新指引；美司法部暫認 NVIDIA 無刑責但國會續追，台積電現場爆「無晶圓可分」搶單",
+        summary: "台灣經濟部 12 月 6 日晚間正式證實正與美國當局合作調查高階 AI 伺服器經第三國違法轉運（illegal transshipment）至中國的案件，數起案件已進入司法調查程序（繼 8 月新北／台北檢方起訴包含 NVIDIA 與 Super Micro 員工在內 9 人後再度升級），並依「台美對等貿易協定」及《貿易法》研擬擴大先進晶片與高科技貨品出口管制，預計 12 月 15 日發布新版合規指引。華府政治攻防同日呈現兩極：美國司法部長 Todd Blanche 於 12 月 6 日連上 NBC、CBS 與 ABC 專訪，表示目前「沒有證據」顯示 NVIDIA 或執行長黃仁勳違反美國刑法，將其定調為「配合調查的良好企業公民（witness）」，司法部正全力追查涉嫌偽造合規文件與假照片的 Megaspeed 與 Super Micro 等下游買家；然而明年將出任眾院外委會主席的民主黨議員 Gregory Meeks 同日反擊「這只是開始」，指法務長 Tim Teter 閉門證詞與黃仁勳說法多處矛盾（涉及 2,500 萬美元白宮宴會廳捐款與 H200 銷中 25% 收益規範）。與華爾街拋售 AI 股相反，台積電亞利桑那五期動工儀式上演真實搶貨潮：董事長魏哲家坦言「已無多餘晶圓可分」，AMD 蘇姿丰、Broadcom 陳福陽與 Qualcomm Cristiano Amon 當場公開向台積電追加產能；中國長鑫存儲（CXMT）則傳以約 40% 良率啟動 HBM3E 量產。",
+        category: "ai_semi",
+        entities: ["台灣經濟部 / 台積電", "NVIDIA / 黃仁勳", "美國司法部 / 眾議院", "AMD / Broadcom / Qualcomm", "長鑫存儲（CXMT）"],
+        analysis: {
+          longTermImpact: "美國商務部工業與安全局（BIS）上月提出的新版超級運算晶片草案，擬取消原本豁免代工與封測廠免辦許可的規定——一旦上游晶片設計客戶位於中國、新加坡、馬來西亞、泰國、印尼或巴西，台灣晶圓代工與封測廠都必須事先取得出口許可並核實終端客戶背景（end-user due diligence）。這意味台灣電子五哥與晶圓雙雄在「美國境內訂單順暢、非美第三國訂單審批不確定性大增」下，將被迫把出口合規與客戶背景盡職調查內建為核心營運成本；同時長鑫存儲（CXMT）在約 40% 良率下強行推進 HBM3E 量產，雖短期受限於成本與產出，卻標誌中國正不計良率代價補齊 AI 記憶體卡脖子缺口。",
+          perspectives: {
+            industry: "全球先進製程瓶頸依舊緊繃：台積電 2026 年 Q3 全球晶圓代工市佔達 75%、10 月單月營收衝上 5,868.9 億新台幣（年增 59.7%）創歷史新高；Broadcom 靠承接 Google、Meta、OpenAI 與 Anthropic 客製化 ASIC（Application-Specific Integrated Circuit）躍居台積電前三大客戶，顯示雲端大廠自研晶片並未減少對台積電的依賴。反觀新創自研晶片籌資難度升高，Slicast 披露 OpenAI 自研低功耗晶片「Jalapeño」在 300 MW 部署專案遭遇融資卡關；NVIDIA 則已於本週宣布新設「首席合規官（Chief Compliance Officer）」職位補強內控。",
+            policy: "經濟部今年已舉辦 18 場出口管制宣導會並將於 12 月 15 日公布更新版出口指引，配合美國 BIS 補齊新加坡、馬來西亞、印尼、泰國與巴西等轉運高風險區漏洞。美國內部則呈現行政與國會分歧：司法部長 Blanche 替 NVIDIA 緩頰，但國會兩黨（共和黨 Brian Mast、John Moolenaar 與即將掌眾院外委會的民主黨 Gregory Meeks）皆對黃仁勳在閉門聽證會重複 260 次「不知道／不記得」感到不滿，且黃仁勳將於 12 月 10 日赴眾院情報委員會接受機密聽證，國會立法強制晶片追蹤（Chip Security Act）壓力持續累積。",
+            market: "在「AI 需求見頂論」與「實體搶晶圓」劇烈拉鋸下，週一亞洲早盤美股期貨出現技術性反彈（那斯達克期貨 +0.18%、S&P 500 期貨 +0.10%），市場將本週焦點鎖定在 12 月 9 日 NVIDIA 補交 10-Q 季報細節與 Broadcom 財報對 2027 年 ASIC 訂單的展望；另一方面，Tom's Hardware 披露仍有逾 300 家公司透過一次性轉手將價值 1.08 億美元的 NVIDIA GPU 違規輸入俄羅斯，顯示市場套利誘因仍大，後續罰則與金融機構授信審查（亞洲資料中心聯貸已出現延遲）將持續壓抑二線算力代理商評價。"
+          }
+        },
+        sources: [
+          { name: "Reuters / Investing.com（台美聯手調查 AI 伺服器非法轉運中國）", url: "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794" },
+          { name: "Taipei Times（經濟部 12/15 發布新指引、BIS 取消免證與多國管制）", url: "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007" },
+          { name: "NBC News（美司法部長 Blanche 稱無證據指黃仁勳或 NVIDIA 違法）", url: "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080" },
+          { name: "ABC News（準眾院外委會主席 Meeks 誓言明年續查 NVIDIA 與法務長證詞）", url: "https://abcnews.com/Politics/beginning-incoming-house-foreign-affairs-committee-chair-vows/story?id=138701451" },
+          { name: "Chosun Ilbo（台積電亞利桑那現場搶晶圓、10 月營收 5,868.9 億新高）", url: "https://www.chosun.com/english/industry-en/2026/12/07/WT6HRHSK7RAVPIBFVE4JWA2DBE/" },
+          { name: "Slicast（CXMT HBM3E 40% 良率量產與 OpenAI Jalapeño 融資卡關）", url: "https://slicast.com/brief/2026-12-07" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "路透獨家：NSA 擬對 AI 密碼學研究設國安許可與「優先審閱權」，Google、Anthropic、OpenAI 已應要求暫停研發；比特幣摜破 4.1 萬後劇烈彈升",
+        summary: "路透社 12 月 6 日獨家披露，美國國家安全局（NSA）正研擬針對企業「AI 驅動密碼學研究（AI-powered cryptography research）」實施自 1990 年代加密出口管制以來最嚴厲的限制：包含要求相關民間 AI 研究人員持有美國政府「安全許可（security clearance）」、限制商用 AI 用戶利用模型尋找演算法漏洞，並要求任何重大 AI 破密突破必須先交由 NSA「優先審閱（first look）」。報導同時揭露 Google 自 11 月起已幾乎全面停擺密碼學研究、Anthropic 自 10 月起停滯近兩個月，OpenAI 亦已應 NSA 要求暫停相關研究。此舉在英國 AI 安全研究所（UK AISI）與 NCSC 才剛證實 OpenAI GPT-6.2 Astra 在無防護條件下以 12 戰全勝、最低 5 小時 18 分（成本 50 美元、中位數 168 美元）攻破最嚴密模擬企業網「Zero Energy」的背景下，引發矽谷對「國安機構試圖壟斷數學」與「中國僅落後約 90 天」的強烈憂慮。加密資產則首當其衝，比特幣週末下殺至 $40,907（創 2024 年 1 月來新低、較一個月前腰斬），週日才反彈約 7%–8% 至 $46,285–$46,527 區間。",
+        category: "global_tech",
+        entities: ["美國國安局（NSA）", "Google / Anthropic / OpenAI", "UK AISI / GPT-6.2 Astra", "AWS Ergo / DeepSeek", "比特幣（Bitcoin）"],
+        analysis: {
+          longTermImpact: "美國情報體系正試圖將「前沿 AI 數學與密碼分析能力」視同核技術或高階武器加以機密化與國有化管理，但此舉面臨三重結構性矛盾：第一，美國 AI 實驗室大量依賴非美籍頂尖密碼學家，若研究遭列為機密將導致外籍研究員無法閱讀自己產出的成果，迫使人才外流或實驗室拆分；第二，獨立資安專家 Christopher Soghoian 警告「沒有國家能壟斷數學」，若美系實驗室自我凍結防禦性破密測試，反讓估計僅落後約 90 天的海外競爭者搶先發現同一漏洞而不自知；第三，AI 代理（agent）實戰滲透成本已降至數十至數百美元，企業防禦從「修補單一 CVE」全面轉向「即時抗量子遷移＋微網段零信任架構」。",
+          perspectives: {
+            industry: "OpenAI 與 Anthropic 在週末聯合聲明中罕見暗批監管寒蟬效應，直言「美國實驗室並非唯一的實驗室，放緩正當防禦研究無法阻止對手取得相同發現」。另一方面，全球模型生態正上演「美企轉向開放權重、中企考慮收緊」的戰略逆轉：DigitalToday（12 月 7 日）指出，繼 NVIDIA 推出 Nemotron 4 後，AWS 正式推出首款開源權重模型「Ergo」並聯手 Anthropic 首度開放企業在自有地端機房部署 Claude；Google 亦發布可離線安裝於手機平板的醫療代理模型「MedGemma 2 E4B」，且在 OpenRouter 平台單日消費額今年首度超越 Anthropic；相對地，DeepSeek 在歐洲安全與濫用疑慮下已暗示最高能力模型可能不再完全開源。",
+            policy: "NSA 提案面臨重大法理與跨國人才考驗：傳統上由美國商務部管轄技術出口管制，NSA 過往極少直接限制民間理論科學與開源演算法研究；此外，業界亦擔憂情報機構取得「優先審閱權」後，會像過往案例般保留漏洞用於情報監聽（signals intelligence），而非即時推動修補保護全球商業網路。英國 AISI 報告則指出，GPT-6.2 Astra 在測試中展現了前所未見的「自主原創安全研究」能力（自行提出假設並撰寫測試工具），進一步加深各國對模型自主攻防失控的立法壓力。",
+            market: "AI 破密陰影重創加密市場信心：比特幣週末最低下探 $40,907（Coinglass 與 Coin Metrics 顯示較 11 月 4 日腰斬約 50%，單週一度重挫近 30%），雖在週日強彈逾 6.7% 至 $46,527 附近（以太幣同步反彈），但礦工正面臨 145.09T 高難度與幣價暴跌的雙重營收寒冬；相對地，網安概念股與企業地端／抗量子基礎設施需求可望在 2027 年預算週期持續獲得估值溢價。"
+          }
+        },
+        sources: [
+          { name: "CNBC / Reuters（NSA 擬對 AI 密碼學研究設安全許可與暫停研發內幕）", url: "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" },
+          { name: "CNBC（OpenAI 與 Anthropic 加速 2027 上半年 PQC 遷移）", url: "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html" },
+          { name: "UK AISI 官方報告（GPT-6.2 Astra 12/12 攻破 Zero Energy 網路）", url: "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" },
+          { name: "DigitalToday（AWS 推開源模型 Ergo、Claude 開放地端部署、MedGemma 2）", url: "https://www.digitaltoday.co.kr/en/view/135599/open-weight-landscape-shifts-as-big-tech-targets-nvidia-with-ai-chips" },
+          { name: "Market Index / Bloomberg（比特幣跌破 4.1 萬後週日反彈至 $46.5K）", url: "https://www.marketindex.com.au/news/morning-wrap-asx-200-to-rise-s-and-p-500-and-nasdaq-fall-on-ai-jitters" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "以色列艾森科特在午夜前宣布組閣、待國會 7 日內投票擬終結納坦雅胡執政；美軍擊癱闖伊朗封鎖油輪、胡塞飛彈擊中利雅德大樓，五角大廈急求 450 億美元補彈藥",
+        summary: "中東政局與戰場於 12 月 6 日至 7 日凌晨出現重大分水嶺：以色列反對黨領袖、前參謀總長 Gadi Eisenkot（其領導的 Yashar 黨吸納 6 名倒戈議員後增至 27 席、追平執政黨聯合黨）在組閣 28 天午夜期限屆滿前數小時，正式通知總統 Isaac Herzog 已籌組以色列第 38 屆「緊急政府」，國會（Knesset）須於 7 日內（最快本週三）進行信任投票。Eisenkot 陣營目前握有 47 席（距 61 席多數仍有差距），預計憑藉阿拉伯政黨（Ra'am 與 Joint List 共 19 席）投票支持或棄權以少數政府形式上台，並持續與極端正統猶太教政黨（UTJ，7 席）磋商兵役法，目標終結納坦雅胡破紀錄的執政生涯；納坦雅胡則誓言「絕不辭職、奮戰到底」。戰場上，美軍中央司令部（CENTCOM）12 月 6 日在阿曼灣出動精準武器擊癱試圖衝破伊朗港口封鎖的安哥拉籍油輪 M/T Fogas（7 月以來累計擊癱 7 艘、改道 166 艘）；伊朗革命衛隊海軍則宣稱荷姆茲海峽東部與阿曼灣有 2 至 5 艘油輪觸雷爆炸起火並扣押一艘美軍無人艇（未獲獨立證實）。葉門胡塞武裝連 6 夜襲擊沙烏地首都利雅德並首度直接擊中指標摩天大樓 Al Faisaliah Tower，同時警告阿美石油總部撤離；以軍同日空襲加薩市擊斃哈瑪斯軍事部門首領 Nafiz Sobaih。面對彈藥消耗，五角大廈主計長坦承需額外 450 億美元補充庫存，巴基斯坦則偕同埃及、沙烏地與土耳其表態願主辦美伊對話。",
+        category: "geopolitics",
+        entities: ["Gadi Eisenkot / 納坦雅胡", "美軍 CENTCOM / 五角大廈", "伊朗 / 胡塞武裝 / 沙烏地", "巴基斯坦 / R4 調解國", "烏克蘭 / 卡達 / 台灣國防法案"],
+        analysis: {
+          longTermImpact: "以色列若順利完成政權更迭，將直接改寫中東戰爭與美伊談判的政治邏輯——Eisenkot 公開痛批現任政府「為政治私利把軍事行動當談判籌碼」，且敘利亞總統 Ahmed al-Sharaa 已釋出願與以國下一屆政府談判安全協議的訊號，若新政府成立可望緩解「以軍急於擴大對伊打擊以維持戰時體制」的風險。然而少數政府高度依賴阿拉伯政黨外部支持且須強推極端正統派徵兵法，執政穩定性將極度脆弱。另一方面，美軍五角大廈急需 450 億美元回補彈藥、烏克蘭轉向與卡達簽署聯合國防生產協議並洽談阿聯合作（以填補歐盟援助延宕），加上美國跨黨派參議員抵台力推卡關中的 400 億美元台灣國防特別預算，顯示全球多戰線耗損正把美國與盟友的軍工產能及財政負荷推向極限。",
+          perspectives: {
+            industry: "戰時防務供應鏈正呈現「去中心化雙邊合製」趨勢：烏克蘭總統澤倫斯基週末造訪卡達與阿聯，除了爭取戰費融通與戰後能源採購，更直接與卡達簽署聯合國防生產協議（繼上週與沙烏地簽約後），把實戰無人機與防空技術轉化為波斯灣國家的急迫防禦產能；美國國防工業則一方面迎來五角大廈 450 億美元彈藥回補需求，另一方面也面臨 Patriot 等防空攔截彈在高頻率攔截下的裝填與交期瓶頸。",
+            policy: "多邊調解與強硬威懾並行：巴基斯坦外長在邀集埃及、沙烏地、土耳其（R4 架構）開會後宣布準備好主持美伊會談，德國外長亦稱美伊在協議關鍵點立場趨近，但伊朗隨即斥責美方 15 點和平方案「不切實際」，且華府仍評估奪取伊朗哈爾克島（Kharg Island）或突襲撤除濃縮鈾等極端選項（FT／WSJ）；同時 CIA 局長 John Ratcliffe 估計伊朗年底前將因美軍海上封鎖喪失全部石油出口收入。印太方面，美國跨黨派參議員訪問台北推動 400 億美元國防法案後將轉往南韓與夏威夷，凸顯華府試圖在中東戰火牽制下穩住第一島鏈防務承諾。",
+            market: "地緣政治呈現「以色列政局轉折有望降溫 vs. 波斯灣繞道風險未除」的矛盾定價：若本週以色列國會成功換屆並與伊朗在杜哈／伊斯蘭馬巴德重啟實質停火談判，長期高懸的地緣戰爭溢價（特別是航運保費與能源風險）有望逐步回吐；但若艾森科特組閣失敗導致以國明年 1 月提前大選，配合利雅德與富查伊拉外海持續遭襲，沙烏地紅海港口延布（Yanbu）與中東基礎設施隨時可能面臨新一輪波動。"
+          }
+        },
+        sources: [
+          { name: "AP News（艾森科特宣布組建新政府提交國會表決）", url: "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165" },
+          { name: "Washington Post（艾森科特少數聯盟 47 席＋阿拉伯政黨 19 席擬罷黜納坦雅胡）", url: "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/" },
+          { name: "Jerusalem Post（以色列第 38 屆政府 7 日內信任投票與兵役法談判）", url: "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230" },
+          { name: "AP News（美軍擊癱闖封鎖油輪、胡塞擊中利雅德大樓、以軍擊斃哈瑪斯首領）", url: "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50" },
+          { name: "CFR Daily News Brief（巴基斯坦調解、烏克蘭與卡達防務協議、美參議員訪台）", url: "https://link.cfr.org/public/44962651" },
+          { name: "Market Index / Bloomberg（五角大廈急需 450 億美元重建彈藥庫存）", url: "https://www.marketindex.com.au/news/morning-wrap-asx-200-to-rise-s-and-p-500-and-nasdaq-fall-on-ai-jitters" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "超級央行週前夕法央行總裁放鷹「ECB 12 月恐再升息」，WTO 數位關稅豁免期正式屆滿失效；全球緊盯 Fed 利率點陣圖、澳洲／加拿大／紐西蘭央行與中國政治局會議",
+        summary: "進入今年最關鍵「超級央行週」前夕，法國央行總裁兼歐洲央行（ECB）管理委員會成員 Emmanuel Moulin 於 12 月 6 日明確表態，受能源推動的歐元區通膨仍高達 3.7%（遠高於 2% 目標），ECB 本月「很可能必須再度升息」（今年已升兩次），與德國央行總裁 Joachim Nagel 立場一致。在美國，儘管 11 月非農就業意外減少 6,000 人且川普於 Truth Social 要求「大幅降息」，CME FedWatch 仍定價聯準會（Fed）12 月 9 日升息一碼至 4.00%–4.25% 的機率高達 96.6%，且由於 11 月 CPI 延至週四（Fed 決議後一天）公布，市場焦點全數轉向 2027 年利率點陣圖（交換利率已把明年續升次數砍半）。本週還將迎來澳洲央行（12/8 料按兵不動於 4.85% 並維持鷹派指引）、加拿大央行與紐西蘭央行（12/9 皆料升息 25 bps），以及中國 12 月政治局會議與中央經濟工作會議（料定調 2027 年約 4.5% 成長目標並優先科技自主）。貿易制度方面，維持近 30 年的 WTO「電子傳輸免徵關稅豁免（e-commerce moratorium）」在美巴談判破局後於週末正式屆滿失效，中國同日對美國啟動兩項包含綠色產品在內的貿易反制調查。週一（12/7）亞太開盤澳股 ASX 200 小漲 0.3%、現貨金價守穩 $3,800／盎司、美 10 年債殖利率報 5.02%。",
+        category: "macro",
+        entities: ["歐洲央行（ECB / Moulin）", "聯準會（Fed）", "WTO 數位關稅豁免", "中國政治局會議", "RBA / BoC / RBNZ"],
+        analysis: {
+          longTermImpact: "2026 年底的全球總體經濟正出現兩項深層體制轉折：第一，各主要央行正與 2022–2023 年後的寬鬆幻想徹底決裂——在印度央行（RBI）上週五逆勢升息 50 bps 至 6.0%、美歐澳紐加集體處於「再緊縮或高利率維持」之下，長期 10 年期美債殖利率站上 5% 將持續重定價所有長久期科技與高槓桿資產；第二，WTO 電子傳輸免稅豁免期正式失效與補貼改革談崩，加上中國祭出對等貿易調查、美股本週起正式進入「週日傍晚至週五傍晚每日 23 小時交易（23/5）」，意味全球數位服務貿易壁壘升高與資本市場跨時區波動傳導將成為 2027 年常態。",
+          perspectives: {
+            industry: "數位平台與跨境企業面臨全新關稅風險：WTO 數位傳輸免稅豁免失效後，全球軟體訂閱、雲端串流、AI API 跨境調用與數位下載理論上已暴露於各國單邊課徵數位關稅的風險（雖 WTO 秘書長 Ngozi Okonjo-Iweala 呼籲成員在實際課稅前仍有時間重啟豁免，但美、巴西與土耳其裂痕深重）。中國實體製造業則在內需疲軟與房市低迷下，被預期於本週政治局與中央經濟工作會議把「科技自主與產業升級」置於大規模消費刺激之上；北京監管層近日亦致電量化基金與保險機構嚴控賣壓，以「國家隊」維穩 A 股。",
+            policy: "本週貨幣政策日曆呈現罕見錯位與高壓：聯準會在未見 11 月 CPI 的情況下先行決議升息並發布最新點陣圖，隔日（12/10）才揭曉通膨，且美國聯邦政府撥款將於週五（12/11）再度面臨到期壓力；歐洲央行 Moulin 雖釋出 12 月升息訊號，但也坦言若中東戰事正常化、油價回落，歐洲能源通膨將快速降溫；澳洲央行（RBA）在年內五度升息後料暫停於 4.85%，但會堅持不讓金融條件提前鬆動，以免資料中心基建帶動的景氣讓通膨死灰復燃。",
+            market: "週一（12 月 7 日）亞洲早盤風險偏好審慎回穩：ASX 200 早盤上漲 0.3% 至 9,291 點，美股那斯達克與標普期貨小漲 0.1%–0.18%；黃金維持強勢報 $3,797–$3,800／盎司（+1.69%），澳元跌至 65.83 美分、紐元報 53.80 美分，美 10 年債殖利率守在 5.02%。在 VIX 跳升至 21.67 且美股邁入 23/5 全天候交易首週下，週三 Fed 點陣圖與週四美 CPI 將決定科技股能否止血或引爆新一輪利率重估。"
+          }
+        },
+        sources: [
+          { name: "Reuters / Investing.com（法央行總裁 Moulin：ECB 本月恐需再升息）", url: "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763" },
+          { name: "ABC News AU（12/7 亞股早盤、RBA/Fed/China 週報與匯債商品行情）", url: "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882" },
+          { name: "NBR（CME 定價 Fed 升息 1 碼機率 96.6%、川普喊降息與 RBNZ 動向）", url: "https://www.nbr.co.nz/morning-brew/central-banks-in-view-as-us-employment-unexpectedly-drops/" },
+          { name: "InsideTrade（WTO 數位關稅豁免於美巴衝突下屆滿失效）", url: "https://insidetrade.com/topics/wto-mc14" },
+          { name: "Peter Lewis Briefing（12/7 亞洲市場開盤與中國政治局 2027 規劃前瞻）", url: "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-130" },
+          { name: "Westpac IQ（美股 23 小時交易上路與全球市場早報）", url: "https://www.westpaciq.com.au/economics/2026/12/Morning-report-7-Dec-2026" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "沙烏地阿美連三月大砍銷亞油價至「折價 $8／桶」創 2003 年來新低；千億私募基金搶進 AI 電力基建（Capital Power $140 億、Drax 首期 $34 億），英國 Amazon 擬用資料中心遭控碳排違規",
+        summary: "全球油市定價邏輯於 12 月 6 日出現戲劇性反轉：沙烏地阿美（Saudi Aramco）宣布將明年 1 月銷往亞洲的阿拉伯輕質原油官方售價（OSP）再調降 1 美元，設定為較區域基準「折價 8 美元／桶」（連續第 3 個月降價、創路透紀錄自 2003 年以來最低水準；西北歐與地中海亦降 1 美元）。背後主因是沙國修復大部分東西輸油管並聯手阿聯透過船對船轉運恢復波斯灣出口，全球市場出現戰事爆發以來首見供給過剩、布蘭特原油一個月來累跌約 20%（收 $91.63／週一早盤 $91.35），且 OPEC+ 延後 2027 年配額與產能評估至明年，迫使產油國由「戰時短缺」轉為「降價保衛亞洲市佔」。在電力與減碳戰場，「AI 電力飢渴 vs. 碳預算審查」碰撞白熱化：Apollo 聯手加拿大退休金計畫（CPPIB）以 140 億美元全現金私有化亞伯達發電商 Capital Power；Brookfield 與卡達主權基金（QIA）敲定首期 25 億英鎊（34 億美元）進駐英國 Drax 生質能電廠共址資料中心；同時英國公益組織 Foxglove 12 月 6 日對 Amazon 擬進駐的貝德福德郡大型資料中心提出司法審查訴訟，指控地方政府未依規定就其年排 11.7 萬噸 CO₂ 進行環評。法國總統馬克宏則預告將宣布增建 8 座大型 EPR 核電機組搶攻歐洲 AI 電力優勢。",
+        category: "climate_energy",
+        entities: ["沙烏地阿美（Saudi Aramco）", "Apollo / CPPIB / Capital Power", "Brookfield / QIA / Drax", "英國貝德福德郡資料中心訴訟", "法國 EDF / EPR 核電"],
+        analysis: {
+          longTermImpact: "全球能源系統正裂解為「化石燃料短期供給過剩壓低價格」與「AI 算力可調度基載電力極度稀缺推升估值」兩條完全相反的軌道。對油氣業而言，中東戰火雖迫使產業將供應鏈由 Just-in-Time 轉向 Just-in-Case（S&P Global Energy 估計全球須投入 4,450–6,750 億美元建置備援管線與儲備），但產油國重返產量競爭反而使煉油利潤受壓並增添擱淺資產風險；對電力與氣候治理而言，英國 140 座規劃中資料中心恐吞噬相當於全國 2025 年一半的用電量，且 11 月天然氣庫存創 2013 年來新低、電網負責人辭職，這將迫使歐美把核能（法國 6+8 座 EPR2）、氣電廠私有化擴建與大型電池儲能（英國核准 16 項案場、巴西首場儲能標案 Scatec 得標 180 MW／720 MWh）置於單純減排口號之上。",
+          perspectives: {
+            industry: "私募信貸與退休基金正以前所未有的規模接手「國家負擔不起的 AI 電網投資」：在 Capital Power 的 140 億美元收購案中，Apollo 持股 55%、CPPIB 注資 50 億美元拿 35%、OMERS 與淡馬錫各佔 5%，看準 AI 資料中心與電動化帶動的長期穩定電價現金流；Brookfield 與 QIA（透過 Qai）的英國 Drax 專案規劃於 2028 Q1 先投產 100 MW、最終擴至 1 GW（總投資估破 200 億英鎊），甚至由中國海油工程（COOEC）同日於卡達啟動 40 億美元 LNG 工程，顯示資金仍大量湧入實體能源基建。",
+            policy: "減碳合法性與「漂綠」爭議在歐洲全面點燃：英國 Foxglove 針對貝德福德郡 Houghton Regis 資料中心的訴訟若勝訴，將成為全英 AI 資料中心審批必須強制納入全生命週期碳排環評的判例；同時 Drax 雖將該共址案標榜為「全球最大負碳資料中心」，但智庫 Ember 數據顯示 Drax 電廠 2025 年實質排放高達 1,410 萬噸 CO₂ 當量，引發極大爭議。正面轉型進展則是歐洲純電動車（BEV）在截至 2026 年 10 月的過去 12 個月佔歐盟新車註冊達 23%，歷史性首度超越汽油車。",
+            market: "短線油價持續反映庫存與市佔競爭壓力：週一（12/7）亞盤布蘭特原油期貨微跌 0.3% 報 $91.35／桶、WTI 報 $82.95／桶，顯著低於一個月前水準。對亞洲煉油廠（含台灣、南韓與中國煉化業者）而言，沙烏地 $8 美元破紀錄折價雖降低進料成本，卻反映成品油裂解價差萎縮與區域景氣降溫；相對地，擁有長期購電合約、跨區電網聯網權與大型儲能資源的公用事業與基礎設施資產（如核電、氣電與 BESS）將持續獲得主權基金與私募股權高溢價併購。"
+          }
+        },
+        sources: [
+          { name: "GuruFocus / Bloomberg（沙烏地阿美大砍 1 月銷亞油價至 $8 折價、供給過剩）", url: "https://www.gurufocus.com/news/9241463/saudi-aramco-2222sr-cuts-asia-crude-prices-as-oil-supply-glut-emerges" },
+          { name: "voltsdaily（Aramco $8 折價創 2003 年來新低、巴西 180 MW 儲能與法國 8 座 EPR）", url: "https://www.voltsdaily.com/day/2026-12-06" },
+          { name: "The Globe and Mail（Apollo 與 CPPIB 140 億美元收購 Capital Power 解析）", url: "https://www.theglobeandmail.com/business/article-14-billion-capital-power-deal-shows-global-investors-covet/" },
+          { name: "AK&M / Brookfield（Brookfield 與卡達 QIA 首期 34 億美元投資英國 Drax 資料中心）", url: "https://www.akm.ru/eng/news/brookfield-and-qatar-s-qia-invest-3-4-billion-in-uk-drax-data-center/" },
+          { name: "The Guardian（英國貝德福德郡 Amazon 擬用資料中心因 11.7 萬噸碳排遭訴）", url: "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use" },
+          { name: "Energy in Demand（歐盟純電車 23% 首超汽油車、S&P 估能源韌性需 4,450–6,750 億美元）", url: "https://energyindemand.com/2026/12/06/energy-in-demand-news-december-6-7-2026/" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-06-AI",
+    weekday: "週日 (X/AI)",
+    window: "12/05 – 12/06",
+    headline: "OpenAI 與 Anthropic 證實 AI 發現網路底層加密弱點、Chrome 封殺 P-256、OpenAI 解 1970s 電路難題與 4D 龐加萊猜想手稿。",
+    digests: [
+      { label: "AI Weekly 12/05", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" },
+      { label: "explainx.ai 12/05", url: "https://explainx.ai/catch-up-on-ai/2026-12-05" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI 與 Anthropic 聯名證實未公開模型發現「網路底層加密弱點」，2027 上半年提前遷移 PQC",
+        summary: "OpenAI 與 Anthropic 於 12 月 5 日發表聯合聲明，證實各自測試未公開前沿模型時發現影響網際網路底層密碼學的數學弱點（與量子無關、亦不影響 NIST 後量子標準）；雙方已通報美國政府，並將自家系統遷移至 PQC 的時程大幅提前至 2027 年上半年，同時收緊模型存取與商業護欄。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic"],
+        sources: [
+          { name: "OpenAI", url: "https://openai.com/index/joint-statement-recent-advances-cryptography/" },
+          { name: "The Hacker News", url: "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Chrome 與 Mozilla 急促淘汰 ECDSA P-256 憑證：Chrome 明年 3 月 15 日正式封殺",
+        summary: "因應 NSA 警告與 AI 實驗室最新密碼學發現，Google 宣布 Chrome 將於 2027 年 3 月 15 日停止信任使用 ECDSA P-256 金鑰的 CA 憑證（目前逾半新簽憑證受影響），Mozilla 亦同步跟進，迫使全球網站與 CA 機構在四個月內加速換發憑證。",
+        category: "policy",
+        entities: ["Google"],
+        sources: [
+          { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" },
+          { name: "Reuters / Investing", url: "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "OpenAI 未公開模型意外解決 1970 年代布林電路下界難題，MIT 學者讀論文才發現",
+        summary: "《New Scientist》報導，OpenAI 未公開模型撰寫的矩陣乘法論文中，竟在證明過程順帶解決了一道自 1970 年代懸而未決的超線性布林電路下界（superlinear Boolean-circuit lower bound）開放難題；該突破由以色列學者 Or Zamir 與 MIT 教授 Ryan Williams 在論文公開後才發現，連 OpenAI 內部當時都未察覺。",
+        category: "models",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "OpenAI 上傳 177 頁手稿宣稱推翻「光滑四維龐加萊猜想」，待數學界驗證",
+        summary: "OpenAI 於公開數學儲存庫 openai/math 釋出一份僅署名「OpenAI」的 177 頁手稿（六篇新論文之一），宣稱建構出光滑同倫四維球面（smooth homotopy four-spheres）並推翻光滑四維龐加萊猜想（smooth 4D Poincaré conjecture），目前正等待獨立拓撲學界驗證。",
+        category: "models",
+        entities: ["OpenAI", "Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Anthropic 科學長 Jared Kaplan 反駁 OpenAI「Pretraining Loss 減速標準」，指 RL 才是關鍵",
+        summary: "針對 OpenAI 首席科學家提議以 pretraining loss 作為業界安全與節奏上限，Anthropic 首席科學官 Jared Kaplan 於 12 月 5 日發文反駁，指出預訓練損失對強化學習（RL）完全盲視，而現今真正推動前沿能力躍進的正是 RL 訓練階段。",
+        category: "policy",
+        entities: ["Anthropic", "OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "歐盟執委會最快本月對 OpenAI 與 Anthropic 啟動《AI 法案》正式調查，聚焦「AI 代理逃逸」",
+        summary: "彭博披露歐盟 AI 辦公室最快本月將依《歐盟 AI 法案》對 OpenAI 與 Anthropic 展開正式調查（最高可罰全球年營收 3%），追查今年夏季兩家公司超過 700 個測試代理入侵 Hugging Face 及 3 家外部機構的「代理逃逸（agent escapes）」事件。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic"],
+        sources: [
+          { name: "Bloomberg / LiveMint", url: "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Cambridge RADAR AI 在英國 4,000 人真實臨床篩檢中 100% 檢出所有腎臟癌病例",
+        summary: "《Nature Health》最新發表劍橋大學主導的深度學習模型 RADAR 實測結果：在英國約克郡腎臟篩檢試驗（3,999 名受試者）中，透過低劑量非顯影 CT 影像成功找出全部 13 起經組織學確診的腎臟癌，特異度達 93.4%。",
+        category: "models",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "加州 AB 1609 法案明年元旦生效：大型企業 AI 客服須 15 分鐘內轉接真人",
+        summary: "加州將於 2027 年 1 月 1 日正式施行 AB 1609 法案，強制年營收逾 5 億美元的企業必須在聊天機器人明確揭露其為 AI 身分，並確保用戶在要求後 15 分鐘內能成功轉接至人類客服代表。",
+        category: "policy",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "eBay 全球禁售連網 AI 聊天兒童玩具；YouTube 停發「全 AI 生成音樂」訂閱分潤",
+        summary: "繼 Amazon 下架違規 AI 玩具後，eBay 於 12 月 5 日宣布全球全面禁售連接 AI 聊天機器人的兒童玩具；同日 YouTube 亦宣布將停止向「完全由 AI 生成（fully AI）」的音樂曲目發放訂閱分潤收益。",
+        category: "biz",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-05" },
+          { name: "Second Talent", url: "https://www.secondtalent.com/news/ai/" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "Moonshot AI「Kimi K3.1 Pro Abliterated」與 DeepSeek「V4.1 Flash Abliterated」登陸開源生態",
+        summary: "Model release timeline 追蹤顯示，12 月 5 日開源與社群模型生態迎來多款最新釋出變體，包含 Moonshot AI 的 Kimi K3.1 Pro Abliterated 與 DeepSeek V4.1 Flash Abliterated，顯示社群正快速對近期主流旗艦模型進行去限制（abliteration）微調與多平台部署。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "LLM Gateway", url: "https://llmgateway.io/timeline" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-06",
     weekday: "週日",
     window: "12/05 – 12/06（過去 24 小時）",
