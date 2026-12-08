@@ -3,6 +3,267 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-08",
+    weekday: "週二",
+    window: "12/07 – 12/08（過去 24 小時）",
+    format: "deep-brief",
+    headline: "台股重挫 5.1% 領跌亞太晶片鏈、NVIDIA Mellanox 密約再掀國會砲火，CoreWeave 籌資 30 億美金突圍；NVIDIA／OpenAI／微軟結盟推 AI 代理互通標準，Tesla 與 SpaceX 史上最大併購破局；荷姆茲 LNG 船起火且美撤銷伊朗出口豁免、中共首測軌道反導武器；中共政治局定調 2027 寬鬆貨幣與穩市機制；英國電網五度告急、布蘭特原油反轉跌破 90 美元。",
+    overview: {
+      summary: "過去 24 小時全球市場與地緣格局沿著「半導體合規衝擊與 AI 代理結盟重組 → 美伊海上與太空威懾雙線升級 → 中共政治局穩市擴表對撞歐美緊縮與能源瓶頸」三條主線展開。科技與算力端，台灣經濟部擴大晶片出口管制審查引發週一（12/7）台股重挫 5.1%、台積電大跌 5.3%；美股接棒走低，NVIDIA 再跌 5.7% 並因 2019 年收購 Mellanox 的對中「非公開協議」遭揭露而面臨副總統范斯與國會更強硬立法壓力；同時 Bloomberg Intelligence 下修未來四年新雲端資本支出預測約 40%，迫使 CoreWeave 一面遞交混合儲架註冊、一面以 25% 溢價完成 30 億美元股權私募與 43 億美元延遲提款貸款以鎖定 2027 年積壓訂單資金。軟體與平台端則現重磅結盟與併購撤退：NVIDIA、OpenAI、微軟與 Notion 宣布籌組 AI 代理互通聯盟，但 Tesla 與 SpaceX 因估值談不攏正式解散特別委員會、終止史上最大規模合併談判，拖累 Tesla 崩跌逾 10%。地緣政治風險急遽升溫：UKMTO 通報一艘 LNG 船於阿曼外海荷姆茲海峽遭不明砲彈擊中起火（週五以來累計 7 艘油輪遇襲），美軍兩棲艦隊抵達中東、美財長貝森特撤銷伊朗石油出口豁免並宣稱其油收年底歸零；以色列國會正式啟動艾森科特組閣 7 日表決倒數；美印太司令帕帕羅更首度公開證實中共 10 月完成「軌道太空武器攔截地面飛彈」測試，歐盟則擬祭出含「緊急煞車（kill switch）」條款的 DiversifyEU 抗中貿易防衛方案。總經與能源端，中共政治局拍板 2027 年實施「更積極有效財政」與「適度寬鬆貨幣」並首提「完善資本市場穩市機制」，帶動陸港地產股急彈；相對地，英國電網營運商 NESO 兩週內第五度發出供電吃緊警報、歐盟儲氣量降至 61.3%（2013 年以來同期新低），但布蘭特原油早盤衝高至 $92.99 後單日反轉逾 3 美元收跌破 $90（$89.79），顯示市場仍在「區域斷鏈」與「出口修復」間劇烈拉鋸。",
+      keyMetrics: [
+        { label: "台股加權 / NVIDIA / Tesla", value: "-5.1% / -5.7% / -10.4%", note: "台積電跌 5.3%；那斯達克跌 1.49% 至 23,826、VIX 跳升至 23.95" },
+        { label: "CoreWeave 股債新融資", value: "30 億股權 + 43 億貸款", note: "Jane Street $60 溢價 25% 承銷；累積預收款逾 105 億美元" },
+        { label: "荷姆茲遇襲 / 伊朗油收", value: "7 艘油輪 / 撤銷豁免", note: "12/7 LNG 船遭擊中起火；111 艘船隻滯留波斯灣週邊" },
+        { label: "歐盟儲氣 / 德國日前電價", value: "61.3% / €316.90", note: "低於 5 年均值 19.9 個百分點；英國 NESO 兩週五度發供電警報" },
+        { label: "布蘭特原油 / 美戰略儲油", value: "$89.79 / 2.671 億桶", note: "布蘭特盤中衝 $92.99 後回吐逾 $3；美 SPR 創歷史新低" }
+      ],
+      crossLinks: [
+        "硬體合規重估 vs. 軟體代理整合 → 台股與費半因 NVIDIA Mellanox 密約與 10-Q 內控爭議連二日承壓，但 NVIDIA 仍攜手 OpenAI、微軟推動跨代理互通標準，顯示底層算力融資（CoreWeave 73 億美元新資金）與應用層生態整合正頂著估值壓力強行推進。",
+        "太空與海洋同步進入硬威懾時代 → 中共首度驗證軌道攔截飛彈迫使美印太司令部將太空列為第一戰備需求，同時荷姆茲海峽 LNG 船遇襲與美方撤銷伊朗出口豁免，把全球航運與低軌安全拉入同一條供應鏈防線。",
+        "中美政策週期錯位與歐盟貿易築牆 → 中共政治局轉向「更積極財政＋適度寬鬆貨幣」與穩股市機制，恰逢聯準會與歐洲央行維持抗通膨緊縮定調、且歐盟擬推出 DiversifyEU 關稅與配額反制中國依賴，全球貿易與資本流向分化加劇。"
+      ]
+    },
+    digests: [
+      { label: "CNA 台股重挫與出口審查", url: "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616" },
+      { label: "TechCrunch NVIDIA Mellanox 密約", url: "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" },
+      { label: "Reuters AI 代理互通聯盟", url: "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503" },
+      { label: "AP News 荷姆茲與以國組閣倒數", url: "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91" },
+      { label: "Reuters 中共政治局 2027 定調", url: "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078" },
+      { label: "The Guardian 英國電網五度警報", url: "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "台股重挫 5.1% 領跌亞太半導體、NVIDIA 2019 年 Mellanox 對中密約再掀國會風暴；CoreWeave 鎖定 73 億美元新融資抗衡 Capex 下修，Lam Research 與高通布局矽光子及手機百億參數晶片",
+        summary: "台灣經濟部週日證實擴大高階晶片出口管制與轉運調查後，週一（12/7）台北股市重挫 5.1% 收 38,886.28 點，台積電大跌 5.3%、聯發科跌 3.3%。美股半導體賣壓接續發酵：TechCrunch 與 CBS News 揭露 NVIDIA 2019 年以 69 億美元收購以色列網路晶片廠 Mellanox 時，曾與北京反壟斷監管機構簽署「非公開協議」，承諾不將關鍵 InfiniBand 技術遷回美國，使 DeepSeek V3 得以在每節點配置 8 顆 400G InfiniBand CX7 網卡彌補 H800 頻寬限制、以不到 600 萬美元完成訓練；美副總統 JD Vance 週一表態稱黃仁勳證詞凸顯國會必須強化出口管制，拖累 NVIDIA 收跌 5.72% 至 $130.87（盤中一度重挫 8.8%、花旗將目標價由 $240 下修至 $190），費城半導體指數跌 3.9%、美光遭 Bernstein 降評跌 6.8%、Arm 亦因 Hunterbrook Media 指控其含約 8 億美元軟銀關聯方年化營收而跌達 4.7%。新雲端龍頭 CoreWeave 盤中雖因 Bloomberg Intelligence 將 2027–2030 年 neocloud 資本支出預測大砍約 40% 及遞交 Form S-3 混合儲架註冊而下跌逾 5%，但隨即於 12 月 7 日晚間宣布以每股 $60（較上週五收盤 $47.94 溢價 25%）由 Jane Street 承銷 30 億美元股權與認股權證，並完成 43 億美元延遲提款定期貸款（SOFR+300 bps），累計預收款逾 105 億美元，宣稱已滿足 2027 年前母公司層級資金需求。技術前沿方面，Lam Research 與新加坡 A*STAR 簽署次世代矽光子研究協議並擴建 VR 工程培訓中心；Qualcomm 執行長 Cristiano Amon 則預告於 MWC 2027 推出獨立手機高頻寬運算（HBC）AI 協同處理器，目標 2028 年在手機端運行 1,000 億參數模型。",
+        category: "ai_semi",
+        entities: ["台積電 / 台灣股市", "NVIDIA / Mellanox", "CoreWeave", "Arm / Micron", "Lam Research / Qualcomm"],
+        analysis: {
+          longTermImpact: "美國對 AI 硬體的管制重心正從單純「算力晶片（GPU）」延伸至「高速互連網路（InfiniBand / 矽光子）」與「跨國併購歷史條款」，未來跨國科技併購若曾向北京妥協技術留存或供貨義務，都可能被華府回溯檢視。同時，Bloomberg Intelligence 大砍新雲端長期資本支出預測與 CoreWeave 不得不依賴高折價權證及預收款鎖定資金，反映二線算力租賃商正進入「資本門檻篩選期」——擁有長約與機構承銷能力的龍頭得以過關，無現金流護城河的擴張案將加速退場；而在邊緣端，Qualcomm 獨立 HBC 協同處理器與矽光子量產化合作，預示 2027–2028 年 AI 算力瓶頸將從單純微縮製程轉向光互連與記憶體近存架構。",
+          perspectives: {
+            industry: "面對算力資本寒流疑慮，CoreWeave 重申 2026 全年營收 130–133 億美元與資本支出 370–390 億美元指引不變，並透過 43 億美元資產抵押貸款與客戶預付款維持擴建動能；Broadcom 則將焦點轉向 12 月 9 日財報，市場預計其 Q4 營收 348 億美元中 AI 晶片佔比高達 62%（217 億美元），並握有與 OpenAI 合作的 10 GW 客製化加速器（2026 下半年至 2029 年部署）長單，儘管傳出 Alphabet 將 2027 年 TPU 訂單由 500 萬顆微調至 400 萬顆。封裝與邊緣生態方面，Lam Research 聯手 A*STAR 聚焦低損耗波導、調變器與雷射以突破資料中心傳輸功耗牆，Qualcomm 則將手機端本地模型上限由 Snapdragon 8 Elite Extreme Gen 6 的 300 億參數推進至 2028 年 1,000 億參數。",
+            policy: "華府對 NVIDIA 的政治與國安審視已由個別經銷商走私擴大至企業治理與歷史交易結構：副總統 Vance 公開點名國會必須收緊晶片管制，國會議員更質疑 NVIDIA 2019 年為換取中國批準 Mellanox 併購而承諾「不將關鍵網路技術遷往美國」實質削弱了美國出口管制效力。台灣端，經濟部依據《貿易法》及台美對等貿易協定審查擴大先進晶片出口管制，意味台灣晶圓代工與伺服器組裝生態將與美方 BIS 稽核體系更緊密綁定。",
+            market: "半導體族群週一出現明顯多空分化：台北股市單日暴跌 5.1%，美股方面 NVIDIA（-5.72%）、Micron（-6.80%）、AMD（-4.9%）、SanDisk（-11.35%）與 Arm（-4.7%）集體回檔，反觀資金大舉輪動至現金流穩健的傳統科技巨頭（Meta +3.9%、Microsoft +1.9%、Apple +1.0%、Alphabet +0.8%）。市場短線將以 12 月 9 日 Broadcom 財報及 NVIDIA 補交 10-Q 報告作為檢驗 AI 硬體估值修正是否見底的關鍵試金石。"
+          }
+        },
+        sources: [
+          { name: "Channel NewsAsia / AFP（台股重挫 5.1%、台積電跌 5.3% 與經濟部審查）", url: "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616" },
+          { name: "TechCrunch（NVIDIA 2019 Mellanox 對中非公開協議與 DeepSeek InfiniBand）", url: "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" },
+          { name: "CoreWeave 官方新聞稿（30 億股權與 43 億 DDTL 融資定價）", url: "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027" },
+          { name: "TokenPost（Arm 跌 4.7% 與軟銀 8 億美元關聯營收審查）", url: "https://www.tokenpost.com/news/investing/70618" },
+          { name: "IT Brief Asia（Lam Research 與新加坡 A*STAR 矽光子研究合作）", url: "https://itbrief.asia/story/lam-research-a-star-team-up-on-silicon-photonics" },
+          { name: "India TV News（Qualcomm MWC 2027 手機獨立 HBC AI 協同處理器）", url: "https://www.indiatvnews.com/technology/news/qualcomm-to-launch-dedicated-ai-chip-for-smartphones-in-2027-how-it-will-be-different-2026-12-07-1061293" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "NVIDIA、OpenAI、微軟與 Notion 結盟推「AI 代理互通標準」；Tesla 與 SpaceX 史上最大併購案因估值談崩破局（Tesla 重挫逾 10%），Anthropic 執行長 Amodei 稱無中國參與不片面暫停 AI",
+        summary: "AI 產業生態於 12 月 7 日同時出現「標準結盟」與「資本退潮」兩極戲碼。據彭博與路透披露，NVIDIA、OpenAI、微軟與生產力新創 Notion 聯手成立新聯盟並發布公開信，承諾擴大支援跨平台 AI 代理（AI agents）資料與上下文交換標準及 API 互通介面（呼應 Anthropic 的 MCP 與 Google 的 Agent2Agent），同時明確保留各平台對話紀錄、記憶與個人化隱私不強制共享。同日，馬斯克旗下兩大旗艦公司 Tesla（市值約 1.62 兆美元）與 SpaceX（約 1.79 兆美元）同步向 SEC 申報並發聲明宣布，雙方特別委員會因「包括估值在內的條款無法達成共識」，正式終止籌備數月、原可望成為史上最大企業併購案的合併談判並解散委員會；消息衝擊 Tesla 週一收盤暴跌 10.36% 至 $368.12（SpaceX 下挫近 3%）。政策與治理立場方面，Anthropic 執行長 Dario Amodei 週日深夜於 X 發文表示，除非存在「涵蓋中國在內的可驗證全球同步放緩」，否則美國業界不應片面暫停 AI 研發——儘管他坦言中國配合的機率「非常低」，仍強調值得嘗試；Anthropic 上週甫宣布新模型用於訓練下一代前須等待 14 天，其股價週一下跌 8.19%。跨產業動態另見禮來（Eli Lilly）實驗性減重針劑 retatrutide 在 80 週頭對頭試驗以平均減重 25.7% 擊敗自家 Zepbound（20.3%），以及 LG 新能源遭網攻全球停產後已重啟 15 座工廠中的 7 座。",
+        category: "global_tech",
+        entities: ["NVIDIA / OpenAI / Microsoft", "Tesla / SpaceX", "Anthropic（Dario Amodei）", "Eli Lilly", "LG Energy Solution"],
+        analysis: {
+          longTermImpact: "AI 代理（Agentic AI）正走出單一模型廠商各自圈地的孤島階段，進入類似網路早期 HTTP/SMTP 的「跨系統上下文互通標準戰」；由算力（NVIDIA）、雲端作業系統（微軟）、模型（OpenAI）與工作區軟體（Notion）組成的聯盟，有望把 MCP 與 A2A 推進為企業 IT 採購的預設合規介面，大幅降低企業部署多代理的整合成本。另一方面，Tesla 與 SpaceX 合併破局證明，即便馬斯克試圖以 AI、機器人（Optimus）與 Terafab 晶圓廠敘事將兩大帝國整併，但獨立董事會在面對高達 400 倍遠期本益比的股權換股稀釋風險時仍具制衡效力，短中期兩家公司將維持「業務合作但資本獨立」的格局。",
+          perspectives: {
+            industry: "AI 代理互通聯盟試圖解決企業最頭痛的「情境斷裂」問題：讓微軟 Copilot、ChatGPT 代理與 Notion 工作區能安全傳遞結構化上下文，同時透過「記憶與個人化維持私有」的邊界設計，避免平台業者擔憂核心用戶黏著度流失。車用與航太方面，SpaceX（馬斯克握有逾 80% 投票權）與 Tesla（持股約 19%–20%）雖終止股權合併，但雙方共同在德州興建的 Terafab 半導體廠仍將持續推進，以確保 Optimus 人形機器人與自動駕駛所需的自主晶片產能。",
+            policy: "Anthropic 執行長 Amodei 的發言為白宮與國會的 AI 安全辯論定下新基調：與其在沒有地緣對手約束下進行美國單邊暫停，更現實的路徑是透過先進民主國家的「出口管制＋安全審查」拖慢對手速度（而北京自身也因擔憂 AI 威脅政權穩定而進行內部審查）。與此同時，LG 新能源全球電池廠遭網攻癱瘓及日本年度最大 IPO 因資安事件擱置，正迫使製造業與關鍵基礎設施把營運技術（OT）網路隔離提升至董事會優先事項。",
+            market: "Tesla 合併溢價（過去兩個月因併購預期推升近 10%）一日回吐，終場重挫逾 10%；Wedbush 分析師 Dan Ives 指出以 Tesla 當時股價計算，SpaceX 董事會難以接受超過每股 $475 的換股估值。軟體與模型股方面，Anthropic 跌 8.19%、Verizon 則宣布斥資約 80 億美元收購寬頻商 Fidium（65 億美元）與中頻段頻譜（15 億美元），顯示通訊與大型雲端巨頭在動盪市況下更獲防禦型資金青睞。"
+          }
+        },
+        sources: [
+          { name: "Bloomberg Law（NVIDIA、OpenAI、微軟與 Notion 組 AI 代理聯盟）", url: "https://news.bloomberglaw.com/artificial-intelligence/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" },
+          { name: "Reuters / Investing.com（AI 代理互通聯盟公開信與隱私邊界細節）", url: "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503" },
+          { name: "SEC Form 8-K（Tesla 正式終止 SpaceX 合併談判並解散特別委員會）", url: "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm" },
+          { name: "SpaceX 官方聲明（SpaceX 停止評估與 Tesla 合併）", url: "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/" },
+          { name: "Reuters / Investing.com（Tesla 重挫與馬斯克股權結構解析）", url: "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553" },
+          { name: "Bloomberg（Anthropic CEO Amodei：除非中國加入否則不應暫停 AI）", url: "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins?srnd=homepage-americas" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "荷姆茲海峽 LNG 船遭不明砲彈擊中起火、週五以來 7 艘油輪遇襲；美撤銷伊朗出口豁免並遣兩棲打擊群抵中東，以國國會啟動艾森科特組閣 7 日倒數，美司令證實中共首測「軌道太空攔截飛彈」",
+        summary: "中東海上衝突與大國戰略威懾於 12 月 7 日雙雙升級。英國海事貿易行動辦公室（UKMTO Warning 237-26）通報，格林威治時間 16:32 一艘出港的液化天然氣（LNG）運輸船於阿曼哈薩卜東北方 9 海里處遭不明砲彈擊中並引發火勢（船員安全、火勢尚未完全撲滅），加上同日 09:15 另一艘油輪遇襲，自上週五以來海峽週邊遇襲船隻已達 7 艘，另有約 111 艘船隻滯留波斯灣內外；伊朗革命衛隊與正規軍亦另宣稱 3 至 4 艘油輪觸水雷起火（未獲獨立證實）。華府隨即加碼施壓：美國財政部外國資產控制辦公室（OFAC）正式撤銷 6 月備忘錄下允許伊朗有限度出口石油的臨時制裁豁免，美軍兩棲戒備群與陸戰隊遠征部隊抵達中東；財長貝森特（Scott Bessent）週一放話伊朗將在 12 月底前喪失「47 年來首度歸零的全部石油收入」，但伊朗外長阿拉格齊提出「美方滿足 7 項條件即兩天內重開海峽」未獲川普政府理會。以色列政局進入決定性倒數：國會議長 Matan Kahana 週一正式通知國會 Gadi Eisenkot 已備妥組閣，依法須於 12 月 14 日前舉行信任投票（其政黨同日表態支持美以聯手對伊軍事行動）。印太與歐洲戰略防線亦傳重大進展：美太平洋司令部司令帕帕羅（Adm. Samuel Paparo）於雷根國防論壇公開證實，中共 10 月首度利用軌道太空武器攔截地面發射飛彈並企圖以地對空試射掩蓋；歐盟執委會則被彭博披露正擬定「DiversifyEU」方案，擬動用關稅、配額、最低限價、出口管制及「緊急煞車（kill switch）」條款擺脫對中國關鍵物資的依賴。",
+        category: "geopolitics",
+        entities: ["荷姆茲海峽 / UKMTO", "美國財政部 / 貝森特 / 伊朗", "以色列國會 / 艾森科特", "美太平洋司令部 / 中共太空武器", "歐盟 DiversifyEU"],
+        analysis: {
+          longTermImpact: "中東戰事已從陸地空襲演變為「長期消耗戰＋關鍵水道灰色封鎖」：即便華府撤銷出口豁免並動用海軍封鎖力圖將伊朗油收壓至零，只要荷姆茲海峽每日仍有船隻遇襲風險與水雷威脅，全球能源與海運保險成本就會維持結構性高檔。與此同時，中共首度實測軌道反導武器標誌大國軍事競爭正式跨入「在軌主動攻防時代」，而歐盟祭出對中貿易「緊急煞車」工具箱，則顯示西方陣營正把「海峽航運安全、低軌太空控制權與關鍵供應鏈去風險」綁定為不可分割的國家安全議程。",
+          perspectives: {
+            industry: "全球航運與遠洋能源物流正面臨 2026 年以來最嚴峻的安全測試：週五以來連環 7 起遇襲事件（涵蓋原油與 LNG 船）導致逾百艘商船滯留觀望，船東面臨戰爭險保費飆升與必須繞道紅海／管線的運力損耗。同時歐盟「DiversifyEU」若落地，歐洲汽車、綠能設備、稀土加工與醫療化工企業將面臨強制分散採購與進口配額合規重構。",
+            policy: "美以政策協調迎來關鍵一週：以色列國會若在 12 月 14 日前通過艾森科特少數政府，雖然有助重整國內與阿拉伯鄰國關係，但艾森科特陣營已明確表態支持美以對伊軍事合作，意味中東對伊強硬威懾未必因納坦雅胡下台而立刻軟化。太空戰略方面，美太平洋司令帕帕羅將「軌道控制權」定為印太戰區第一優先需求，並稱若獲 100 億美元額外預算將全數投入太空主導權，預示 2027 年美國防預算將大幅傾斜至天基感測與軌道攔截。",
+            market: "地緣威懾呈現「股市避險升溫、商品分化定價」：雖然海峽遇襲消息一度推高油價早盤，但避險情緒更直接反映在 CBOE VIX 波動率指數單日躍升 10.6% 至 23.95、金價小漲守在 $3,787.57／盎司，以及歐亞貿易依賴度高的工業與運輸股承壓。"
+          }
+        },
+        sources: [
+          { name: "UKMTO 官方警報（Warning 237-26：荷姆茲 LNG 船遭砲彈擊中起火）", url: "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf?rev=64e84d0b62fe4b3e91f70813a1b9e9f1" },
+          { name: "AP News（荷姆茲三油輪水雷爭議、以國會 7 日倒數與葉門空襲）", url: "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91" },
+          { name: "Indian Express / CNBC（貝森特稱伊朗油收將歸零、艾森科特對伊立場）", url: "https://indianexpress.com/article/world/us-iran-war-israel-coalition-eisenkot-netanyahu-live-updates-bessent-tehran-will-lose-oil-revenue-hormuz-shipping-india-crude-prices-10995942/" },
+          { name: "CNBC（美印太司令帕帕羅證實中共首度自軌道測試反導武器）", url: "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html" },
+          { name: "Bloomberg Law（歐盟擬推 DiversifyEU 關稅、配額與緊急煞車反制中國）", url: "https://news.bloomberglaw.com/international-trade/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence" },
+          { name: "gCaptain（週五以來荷姆茲 7 艘油輪遇襲統計）", url: "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "中共政治局會議拍板 2027 財政「更積極有效」＋貨幣「適度寬鬆」、首提「完善資本市場穩市機制」帶動陸港地產股急彈；美股連二黑靜待 Fed 升息與 2027 點陣圖，澳洲央行今日預期按兵不動",
+        summary: "中國國家主席習近平 12 月 7 日主持中共中央政治局會議，為即將召開的中央經濟工作會議與中共二十一大前夕的 2027 年經濟工作定調：會議重申實施「更加積極有效的財政政策」與「適度寬鬆的貨幣政策」，將「擴大內需」與「就業優先」擺在突出位置（全篇「穩」字出現 16 次、多於去年同期的 12 次），並明確要求「推動房地產發展新模式基礎制度平穩落地、努力穩住房地產市場」及「完善資本市場穩市機制」；消息刺激滬深 300 地產指數急漲 5%（萬科 +9%、珠海華發 +10%）、港股恆生指數收漲 0.36% 至 22,352 點，人行（PBOC）同步揭露 11 月連續第 25 個月增持黃金約 64 萬盎司。不過政治局同時強調「加快建設現代化產業體系、引領新一輪科技革命」，在美中貿易休戰將於 1 月 10 日到期且下週習川邁阿密峰會前夕，仍難消弭西方對中國逾 1 兆美元貿易順差與產能外溢的關稅警惕。美股方面，在美股五大交易所啟動「每週五天、每日 23 小時（23/5）」交易首日，科技與晶片股領跌大盤：那斯達克收跌 1.49% 至 23,826.04 點、標普 500 跌 1.02% 至 7,222.54 點、道瓊跌 0.67%（340.18 點）至 50,420.61 點、羅素 2000 跌 1.83%，10 年期美債殖利率持穩 5.004%、VIX 飆升 10.6% 至 23.95。超級央行週今起進入高潮：澳洲央行（RBA）將於今日（12/8）台北時間 11:30 公布利率決議，市場預期雖面對 10 月通膨 4.9% 壓力仍將按兵不動於 4.85%；聯準會（12/8–9）則幾乎篤定升息一碼至 4.00%–4.25%，即使川普公開要求「大幅降息」且前財長努欽呼籲暫停升息，市場聚焦主席 Warsh 對 2027 年利率路徑的新指引；德國央行總裁 Nagel 與下任歐洲央行總裁 de Cos 同日皆表態已做好下週採取緊縮行動準備，路透消息亦指日本央行（BoJ）準備 12 月升息、但明年 1 月料按兵不動。",
+        category: "macro",
+        entities: ["中共中央政治局 / 習近平", "聯準會（Fed / Warsh）", "澳洲央行（RBA）", "歐洲央行 / 日本央行", "美股 23/5 交易 / VIX"],
+        analysis: {
+          longTermImpact: "全球主要經濟體的政策週期正出現少見的「雙向撕裂」：中國在二十一大政治週期與美國關稅威脅雙重壓力下，選擇以「適度寬鬆貨幣＋政府舉債支撐產業升級與樓股托底」維持約 4.5% 成長底線，卻未推出扭轉家戶消費結構的強力財政移轉；相對地，美歐日澳央行因中東戰事推升的黏性通膨與高水位能源成本，仍被迫將基準利率維持在限制性區間（美 10 年債殖利率站穩 5%）。這代表 2027 年全球貿易順差失衡與匯率套利壓力不會因各國口頭協調而緩解，反而可能在下週邁阿密習川峰會與明年 1 月貿易休戰期滿後演變為新一輪關稅與產業補貼對撞。",
+          perspectives: {
+            industry: "中資房企與出口製造鏈呈現冰火兩重天：政治局承諾穩住房市與股市機制，短線緩解開發商信用急凍恐慌；但正如凱投宏觀（Capital Economics）與歐亞集團（Eurasia Group）分析指出，北京大部分舉債支出仍將流向高科技製造與進口替代（市場預估今日將公布的中國 11 月出口年增高達 30.5%、單月順差擴至 1,220 億美元），意味全球鋼鐵、電池與工業品價格競爭仍將高度白熱化。",
+            policy: "貨幣政策溝通正面臨劇烈政治噪音：在美國，總統川普要求聯準會大幅降息、前財長努欽呼籲按兵不動，但 96% 以上的市場機率仍押注 Fed 週三升息 25 個基點，迫使市場把所有賭注壓在 2027 年點陣圖是否鬆口放慢緊縮；在澳洲，RBA 今年已五度升息至 4.85%，儘管 10 月 CPI 升至 4.9%，但 10 月失業率回升至 4.9% 加上零售商反映消費降溫，給予 RBA 本月先觀望、保留 2027 年續緊縮選項的喘息空間。",
+            market: "美股 23/5 全天候交易首日並未帶來額外買盤，反而放大了跨時區避險賣壓：標普 11 大類股僅通訊服務（+1.68%）收紅，工業（-2.20%）、非必需消費（-2.07%）與資訊科技（-1.87%）全面走低；亞太週二早盤情緒分歧，澳洲 ASX 200 期貨逆勢上漲 0.56%，比特幣回穩反彈 2.54% 至 $47,673，黃金報 $3,778–$3,787／盎司，美元指數微跌 0.3% 至 104.68。"
+          }
+        },
+        sources: [
+          { name: "中國政府網／新華社（12/7 中共中央政治局會議公報全文）", url: "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm" },
+          { name: "Reuters / Investing.com（政治局定調產業升級與 1/10 美中貿易休戰倒數）", url: "https://www.investing.com/news/economy-news/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy-5070078" },
+          { name: "CNBC（12/7 美股收盤、那斯達克跌 1.49%、23/5 交易與 Fed 預期）", url: "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html" },
+          { name: "Market Index（12/8 晨報：VIX、美債、RBA/BoJ/ECB/PBOC 買金最新數據）", url: "https://www.marketindex.com.au/news/morning-wrap-asx-200-to-rise-s-and-p-500-falls-as-chipmakers-slide-rba" },
+          { name: "The National（前美財長努欽呼籲 Fed 暫停升息）", url: "https://www.thenationalnews.com/news/uae/2026/12/07/mnuchin-urges-fed-to-hold-fire-as-markets-bet-on-another-rate-rise" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "英國電網 NESO 兩週第五度發供電警報、歐盟儲氣量跌至 61.3%（2013 年來同期新低）致德國電價飆破 €316；布蘭特原油單日反轉逾 3 美元跌破 90 美元、美戰略儲油創新低，美通過能源審批改革法",
+        summary: "歐亞冬季能源韌性與全球油市定價於 12 月 7 日至 8 日展現高度反差。在歐陸遭遇低溫無風「暗無天日（Dunkelflaute）」天候之際，剛經歷執行長 Fintan Slye 閃辭風波的英國國家能源系統營運商（NESO）週一上午發布兩週內第 5 次供電裕度警報，指出早盤面臨 770 MW 備轉缺口（雖於 11:30 解除且未限電，但英國電力約 55%–60% 被迫依賴天然氣發電）。更嚴峻的是歐盟儲氣量截至 12 月 5 日已降至 61.3%（較 5 年同期均值 81.2% 大減 19.9 個百分點、過去 7 天大降 47.3 TWh），創 2013 年以來入冬新低；電力與天然氣現貨隨即緊繃，德國週二日前電價飆上 €316.90／MWh（較月期貨溢價約 €105）、匈牙利達 €364.66／MWh，瑞典南區（€260.43）與芬蘭（€4.82）更因跨區輸電瓶頸出現逾 50 倍價差，而亞洲 JKM LNG 現貨報 $26.81／MMBtu 與歐洲 TTF（€80.16／MWh、約 $25.6／MMBtu）價差縮至僅 $1.20，迫使歐洲與亞洲買家正面搶氣。然而原油市場卻上演戲劇性反轉：ICE 布蘭特原油週一早盤因荷姆茲油輪遇襲一度衝上 $92.99／桶，尾盤卻回吐逾 3 美元、收跌約 1% 至 $89.79／桶（WTI 收 $81.30／桶、跌 2.22%），即便美國戰略石油儲備（SPR）截至 12 月 4 日已降至 2.671 億桶歷史新低，交易員仍押注中東出口逐步修復。政策與電力投資面，美國正式簽署生效跨黨派《2026 年美國可負擔與就業法案》加快發電與輸電網審批，PPL 與 PSEG 亦陸續與資料中心簽訂長期供電合約（惟 GE Vernova 遭摩根大通降評大跌約 7%）；澳洲 AEMO 則將新南威爾斯與維多利亞省電力可靠度缺口預警提前一年至 2029 年冬季，雪佛龍西澳 Pilbara LNG 廠更遭揭露燃除（flaring）甲烷排放達環評預估的 6 倍。",
+        category: "climate_energy",
+        entities: ["英國 NESO / 歐盟儲氣庫", "布蘭特原油 / 美戰略儲油（SPR）", "PPL / PSEG / 美國審批法案", "澳洲 AEMO / 雪佛龍 WA", "Amazon / Gazprom"],
+        analysis: {
+          longTermImpact: "過去「靠單一天然氣價格或油價衡量能源危機」的時代已經結束，取而代之的是「燃料價格趨緩 vs. 電網傳輸與可調度基載極度稀缺」的結構分化。英國蘇格蘭風電過剩卻無法南送至英格蘭用電與資料中心重鎮、德國與北歐出現數十倍區域電價分裂，加上澳洲將缺電預警提前至 2029 年，都指向輸電網擴建滯後已成為 AI 算力與工業電氣化的真正硬上限。美國透過跨黨派立法鬆綁輸電審批、以及 Amazon 在印度簽下 434 MW 風光混合長約，顯示企業與政府正從單純追逐發電裝置量轉向搶奪「併網權與全天候穩定電力合約」。",
+          perspectives: {
+            industry: "電力公用事業與油氣巨頭在減碳合規與 AI 負載之間承受雙重擠壓：在美國，PPL、PSEG 靠資料中心長約鎖定電網投資回報，但電氣設備股 GE Vernova 在高估值下因獲利與利率壓力遭降評回檔；在亞太，資訊自由法（FOI）揭露雪佛龍西澳 LNG 廠燃除排氣高達原估 6 倍，使化石燃料出口商面臨更嚴苛的甲烷揭露與碳邊境審查；同時俄氣（Gazprom）宣布遠東對中 828 公里新管線（年輸 120 億立方公尺）取得進展，與中國省際綠電跨區單筆交易 62 億度（6.2B kWh）並列，反映各國正各闢獨立能源通道。",
+            policy: "英國能源部長 Michael Shanks 在國會罕見公開歸咎歷屆政府對電網投資失職，凸顯當資料中心擴建遇上高比例間歇性再生能源時，沒有相匹配的儲能與特高壓輸電網就會直接轉化為系統性停電風險。相對地，美國《2026 年美國可負擔與就業法案》正式成法，將為跨州輸電線與基載電廠縮短環評與併網審批週期，成為北美 AI 基建少數獲得跨黨派共識的政策紅利。",
+            market: "原油與天然氣市場已明顯拆分為兩套邏輯：油市對中東零星襲船出現「利空鈍化」，布蘭特失守 $90 美元關卡、WTI 跌至 $81.30 美元，反映市場認為沙烏地阿美大舉降價搶市與管線修復將壓抑油價上檔空間；相反地，歐洲天然氣與日前電力價格受制於 61.3% 的偏低庫存與寒冷無風天氣，短期只要氣溫進一步下探，TTF 與歐陸現貨電價仍具極高上衝彈性。"
+          }
+        },
+        sources: [
+          { name: "The Guardian（英國電網 NESO 兩週第 5 度發供電警報與輸電瓶頸）", url: "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain" },
+          { name: "EnergyReader（12/8 日報：布蘭特跌至 $89.79、德歐日前電價與美審批法案）", url: "https://energyreader.io/briefing" },
+          { name: "PES Pulse（12/7 歐洲能源早報：歐盟儲氣 61.3%、TTF 與英國發電結構）", url: "https://pespulse.com/" },
+          { name: "The Guardian（FOI 揭露雪佛龍西澳 LNG 廠燃除氣體達預期 6 倍）", url: "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher" },
+          { name: "AGP Energy Update（Amazon 印度 434 MW 綠電、中國跨區綠電與各國電網動態）", url: "https://www.energyindustryupdate.com/executive-report" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-07-AI",
+    weekday: "週一 (X/AI)",
+    window: "12/06 – 12/07",
+    headline: "NSA 擬對 AI 密碼學設國安許可、Meta 開源 Mini-Frontier-Lab、icm-architect 爆紅與 Tidal 清退 2,900 萬首 AI 音樂。",
+    digests: [
+      { label: "explainx.ai 12/06", url: "https://explainx.ai/news" },
+      { label: "Second Talent 12/06", url: "https://www.secondtalent.com/news/ai/" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "路透獨家：NSA 擬對 AI 密碼學研究設國安許可與「優先審閱權」，Google、Anthropic 與 OpenAI 已暫停相關研發",
+        summary: "路透披露美國國安局（NSA）研擬對民間「AI-powered cryptography research」實施自 1990 年代以來最嚴厲管制，包含要求研究員具備美國政府 security clearance 及任何破密突破須先交 NSA「first look」；Google、Anthropic 與 OpenAI 已應要求暫停相關研究，引發矽谷對「國安機構試圖壟斷數學」及海外競爭者超車的憂慮。",
+        category: "policy",
+        entities: ["Google", "Anthropic", "OpenAI"],
+        sources: [
+          { name: "CNBC / Reuters", url: "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Meta Research 開源「Mini-Frontier-Lab」：專為 AI Agent 設計的 29 項 LLM 訓練基準",
+        summary: "facebookresearch 團隊於 GitHub 以 MIT 授權釋出 Mini-Frontier-Lab，將 AI 實驗室日常研發轉化為 29 項涵蓋預訓練至 763B 模型部署的代理任務（多數於 8×H100/H200 運行），並包含從隨機權重在五個代理回合內完成助手訓練的「full loop」挑戰；作者群集結 Matei Zaharia、Tri Dao 與 Luke Zettlemoyer 等學者。",
+        category: "agents",
+        entities: ["Meta", "Open Source"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/blog/mini-frontier-lab-meta-facebookresearch-29-llm-training-tasks-agents-recursive-self-improvement-benchmark-december-2026" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "開源代理技能「icm-architect」暴衝 +2,810 Stars：用資料夾結構取代多代理編排程式碼",
+        summary: "基於 Interpretable Context Methodology 論文的 MIT 授權技能 RinDig/icm-architect 在技術社群迅速累積逾 2,810 顆星，主張以編號資料夾與 Markdown 合約（contracts）作為可檢查、可重複執行的 Agent 工作區架構，取代複雜的 multi-agent orchestration code。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/news" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "「PreTrainBench」基準公布：Gemini 4 Neon 以 35.6 分微幅領先 GPT-6.2 Astra 的 34.7 分",
+        summary: "12 月 6 日最新公開的 PreTrainBench 評測結果顯示，Google 的 Gemini 4 Neon 在模型預訓練相關任務取得 35.6 分，以些微差距領先 OpenAI GPT-6.2 Astra 的 34.7 分，展現兩大前沿模型在底層研究與工程推理上的白熱化競爭。",
+        category: "models",
+        entities: ["Google", "OpenAI"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/news" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "資安警示：GitHub「MIT Institute of AI 免費 API」專案吸 1,300 星卻暗藏可疑 PowerShell 安裝腳本",
+        summary: "explainx.ai 揭露 GitHub 上一個假借「MIT Institute of AI」名義提供免費 AI API 的專案已吸引逾 1,300 stars，實際驗證卻發現其誘導開發者執行未經驗證的 PowerShell 安裝程式，成為 AI 開發者生態最新供應鏈釣魚警訊。",
+        category: "policy",
+        entities: ["Open Source"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/blog/fake-mit-free-ai-api-github-aimitlab-powershell-installer-claimed-vs-verified-2026" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "台美聯手追查 AI 伺服器非法轉運中國，經濟部預告 12/15 發布新版出口合規指引",
+        summary: "台灣經濟部證實正與美國合作調查高階 AI 伺服器經第三國違法轉運中國案件並已有多案進入司法程序，預計 12 月 15 日發布新版指引；同時美司法部長 Todd Blanche 公開表示尚無證據顯示 NVIDIA 或黃仁勳違法。",
+        category: "infra",
+        entities: ["NVIDIA"],
+        sources: [
+          { name: "Reuters / Investing", url: "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794" },
+          { name: "Taipei Times", url: "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "開源與閉源差距縮至 64 天！美國科技巨頭進軍開源權重反制中企",
+        summary: "Sebastian Raschka 最新追蹤分析指出，開源權重模型與閉源前沿模型的差距已從兩年前的 71 天縮窄至約 64 天；隨著 NVIDIA 推 Nemotron 4、AWS 釋出 1T 參數 Ergo 並開放 Claude 地端部署，美國大廠正全面進軍開源權重生態，而 DeepSeek 則暗示最強模型未來可能轉向閉源。",
+        category: "models",
+        entities: ["NVIDIA", "Amazon / AWS", "Anthropic", "Open Source"],
+        sources: [
+          { name: "MindStudio", url: "https://www.mindstudio.ai/blog/open-source-vs-closed-source-ai-gap" },
+          { name: "DigitalToday", url: "https://www.digitaltoday.co.kr/en/view/135599/open-weight-landscape-shifts-as-big-tech-targets-nvidia-with-ai-chips" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Tidal 宣布 12 月 9 日起全面下架 2,900 萬首「全 AI 生成音樂」並永久禁止上傳",
+        summary: "繼 YouTube 切斷全 AI 音樂分潤後，音樂串流平台 Tidal 宣布自 12 月 9 日起全面刪除平台上約 2,900 萬首 100% AI 生成的曲目並封殺未來上傳，主打人工策展以區隔 AI slop 內容。",
+        category: "biz",
+        entities: [],
+        sources: [
+          { name: "Winzheng / WIRED", url: "https://www.winzheng.com/en/article/tidal-ai-music-purge" },
+          { name: "Second Talent", url: "https://www.secondtalent.com/news/ai/" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Hugging Face CEO Clement Delangue 上 CBS 節目談 AI 破密警報，呼籲公開更多安全資訊",
+        summary: "正在被 NVIDIA 收購的 Hugging Face 執行長 Clement Delangue 於 12 月 6 日接受 CBS《Face the Nation》專訪，針對 OpenAI 與 Anthropic 的加密弱點聲明直言令人擔憂，並呼籲前沿實驗室提高研究透明度，讓資安社群能共同評估風險。",
+        category: "policy",
+        entities: ["NVIDIA", "OpenAI", "Anthropic", "Open Source"],
+        sources: [
+          { name: "CBS News", url: "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "Pangram AI 偵測器 CEO 坦承工具「非萬無一失」、FBI 警示 ARTEX 代理加速網攻",
+        summary: "AI 內容偵測新創 Pangram 執行長 Max Spero 公開提醒外界勿將任何 AI 偵測器視為「infallible（零誤判）」；同日美國聯邦調查局（FBI）亦發布警報，指出駭客正利用 AI 代理工具（包含 ARTEX）以超越人類防禦反應的速度自動化探測並竊取美國網路資料。",
+        category: "policy",
+        entities: [],
+        sources: [
+          { name: "Second Talent", url: "https://www.secondtalent.com/news/ai/" },
+          { name: "Briefs Finance", url: "https://www.briefs.co/news/anthropic-and-openai-speed-up-switch-to-post-quantum-encrypt/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-07",
     weekday: "週一",
     window: "12/06 – 12/07（過去 24 小時）",
