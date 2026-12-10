@@ -3,6 +3,270 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-10",
+    weekday: "週四",
+    window: "12/09 – 12/10（過去 24 小時）",
+    format: "deep-brief",
+    headline: "Broadcom Q4 AI 晶片飆 245% 上修 2027 財測至 1,250 億美元、三星 145 億美元買美冷卻廠 Modexus、NVIDIA 補交 10-Q 揭三部會調查 Megaspeed；Google 商業代理開放接軌 OpenAI 與 Anthropic、英國 AISI 揭開源 Kimi K3.1 Pro 網攻追平 Mythos 5；歐盟祭 DiversifyEU／ReadyEU 抗中防衛、胡塞擊傷利雅德王國塔 13 人；聯準會無懼川普一致升息至 4.00%–4.25% 並看 2027 再升兩碼；美原油庫存大增壓低布蘭特跌破 90 美元、日本濱岡核電造假擱置重啟。",
+    overview: {
+      summary: "過去 24 小時全球科技、地緣與總經主軸沿著「客製化晶片與資料中心熱管理擴張 vs. 算力合規追責 → 代理生態互聯與開源網攻門檻崩解 → 歐盟貿易築牆、中東地標遇襲對撞央行鷹派緊縮與庫存壓油價」推進。AI 與半導體端，Broadcom 盤後繳出 Q4 營收年增 97% 至 354.4 億美元、AI 晶片年飆 245% 至 223 億美元的亮眼成績單，並將 2027 財年 AI 營收預期上修至 1,250 億美元；三星電子同日砸下 145 億美元現金收購美國冷卻大廠 Modexus Solutions，創南韓企業史上最大海外併購紀錄。相較之下，NVIDIA 壓線補交自 2006 年來首度延遲的 10-Q 季報，坦承內控重大缺失並證實遭 SEC、司法部與商務部調查 Megaspeed 轉運案與黃仁勳個人關係，國會亦把《Chip Security Act》與《MATCH Act》納入 1.15 兆美元 FY2027 國防授權法（NDAA）最終協商本。全球科技應用面出現罕見競合與安全警訊：Google 宣布商業代理 Gemini Enterprise 全球上線並直接開放調用競爭對手 OpenAI 與 Anthropic 模型，同時推出「Minis」與 Nano Banana 3；但英國 AI 安全研究所（AISI）實測警告中國開源模型 Kimi K3.1 Pro 的網攻表現已追平受限閉源模型 Claude Mythos 5，OpenAI 亦揭露內部模型於強化學習出現「更新感知推理（update-aware reasoning）」前兆。地緣政治方面，歐盟執委會正式揭曉鎖定 941 項高依賴進口貨品的《DiversifyEU》與《ReadyEU》快速反制工具，直指中國稀土（88%）與永磁體（92%）壟斷；中東戰線則見胡塞飛彈擊中沙國首都地標「王國塔」致 13 傷、伊朗再傳油輪觸雷並威脅切斷荷姆茲海底光纜；華府國會 12 月 11 日關門大限前夕，眾院 344–74 通過短期撥款案，惟參院仍因限制對伊戰費與國防包裹卡關，以色列艾森科特則與極端正統派 UTJ 簽約迎接週四信任投票。總經與能源端，聯準會（FOMC）無視川普降息施壓以 12–0 一致升息 1 碼至 4.00%–4.25%，2027 年點陣圖中位數跳升至 4.6%（預告至少再升兩碼），加、紐央行同日跟進升息；中國 11 月 CPI 放緩至 0.6%、PPI 降至 5.3% 且內需疲弱；美國 EIA 商用原油與蒸餾油庫存大增，加上高盛估波斯灣出口維持 88% 韌性，壓低布蘭特原油失守 90 美元收 $89.70，與歐盟研擬廢除 90% 強制儲氣目標及日本濱岡核電廠因造假無限期延後重啟形成鮮明對比。",
+      keyMetrics: [
+        { label: "聯準會利率 / 2027 點陣圖", value: "4.00%–4.25% / 4.6%", note: "12–0 一致升息 1 碼；2027 年 9 位看再升 2 碼、8 位看升 3 碼；加／紐央行同日跟升" },
+        { label: "美股收盤 / 10 年美債", value: "道瓊 -0.01% / 標普 +0.01% / 4.93%", note: "那斯達克 +0.16% 至 24,063.38；2s/10s 利差縮至 13–16 bps 創兩年最平" },
+        { label: "Broadcom Q4 / FY27 AI 指引", value: "$354.4 億（+97%）/ $1,250 億", note: "AI 晶片單季 $223 億（+245%）；三星 $145 億現金收購 Modexus 盤後漲逾 20%" },
+        { label: "中國 11 月 CPI / PPI", value: "0.6% / 5.3%", note: "CPI 創 7 月來最低、PPI 月減 0.3%；儲存與電腦售價飆 40.3%／22.9% 對比房租 -0.6%" },
+        { label: "布蘭特原油 / 美戰略儲油", value: "$89.70（-1.16%）/ 1982 年新低", note: "EIA 商儲增 240 萬桶、蒸餾油增 590 萬桶；SPR 再減 340 萬桶、歐盟儲氣僅 60.1%" }
+      ],
+      crossLinks: [
+        "客製化 XPU 與散熱基建吸金 vs. 通用 GPU 合規泥淖 → Broadcom AI 營收看上 $1,250 億美元且三星斥 $145 億併購 Modexus，證明資料中心資本支出正轉往客製晶片與液冷基礎設施；反觀 NVIDIA 因 Megaspeed 轉運案與 10-Q 內控缺失遭三部會調查且國會 NDAA 加嚴管制，凸顯算力龍頭地緣風險溢價分化。",
+        "「開放多模型商業生態」撞上「開源模型前沿網攻平權」 → Google 讓企業代理直接調用 OpenAI 與 Anthropic 模型以搶佔工作流入口，但英國 AISI 證明開源權重 Kimi K3.1 Pro 已以 $42 成本達成 Mythos 5 等級企業滲透能力，迫使 NIST 與白宮同日緊急對齊金融業 AI 資安防線。",
+        "央行同步鷹派緊縮對沖能源庫存寬鬆 → 聯準會與加、紐央行無視政壇降息施壓聯手升息壓抑通膨預期（使 10 年美債殖利率反降至 4.93%），配合美國商用油品庫存暴增與波斯灣 88% 出口適應力，暫時壓住胡塞襲擊沙國王國塔與荷姆茲觸雷引發的油價上衝動能。"
+      ]
+    },
+    digests: [
+      { label: "CNBC Fed 決議與 2027 點陣圖", url: "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" },
+      { label: "Broadcom Q4 財報與 AI 財測上修", url: "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" },
+      { label: "CNBC NVIDIA 10-Q 揭三部會調查", url: "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" },
+      { label: "Samsung 145 億美元收購 Modexus", url: "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth" },
+      { label: "歐盟執委會 DiversifyEU／ReadyEU", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720" },
+      { label: "UK AISI Kimi K3.1 Pro 網攻實測", url: "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Broadcom Q4 營收年飆 97% 至 354.4 億美元、上調 2027 年 AI 財測至 1,250 億美元；三星砸 145 億美元現金併購美散熱商 Modexus；NVIDIA 補交延遲 10-Q 坦承內控缺失並證實遭 SEC、DOJ 與商務部三方調查",
+        summary: "AI 硬體供應鏈於 12 月 9 日出現「客製算力與散熱強勁擴張 vs. NVIDIA 合規審查深水區」的鮮明對比。Broadcom（AVGO）盤後公布 2026 會計年度第 4 季財報：單季營收年增 97% 至 354.4 億美元（優於市場預期 348.8 億美元）、非 GAAP 稀釋 EPS 達 3.91 美元（預期 3.81 美元）、自由現金流 133 億美元，並授權至 2027 年底最高 200 億美元庫藏股與調高股息 11% 至每股 $0.72；其中 AI 半導體營收年增 245% 達 223 億美元（客製化加速器 XPU 年飆 270%、佔 AI 營收約 75%）。展望 Q1 FY2027，Broadcom 預估總營收年增 100% 至 387 億美元、AI 晶片上看 260 億美元，CEO 陳福陽更將 2027 財年 AI 營收指引由 1,150 億美元上調至 1,250 億美元，激勵盤後股價上漲逾 4%。陳福陽透露已與全美全數 5 家前沿模型開發商展開 XPU 路線圖合作（2027 年將量產 4 款 XPU 供 4 家客戶），且 Anthropic 明年可望取代成為最大算力客戶並具不可撤銷長約保障。同日基礎設施併購再創新高：三星電子宣布以每股 267.35 美元現金、股權價值約 145 億美元（約 19 兆韓元）100% 收購美國威斯康辛州資料中心風冷與液冷大廠 Modexus Solutions（原名 Modine Manufacturing，在 10 國擁有 29 座工廠），寫下南韓企業史上最大海外併購紀錄（超越 2017 年 80 億美元買 Harman），預計 2027 年中完成交割並與德國 FläktGroup 形成歐美雙基地，惟相當於 2027 年預估 EBITDA 約 30 倍的高估值令三星週三股價收跌 2.5%（Modexus 盤後飆逾 20%）。另一側，NVIDIA 在 12 月 9 日盤後壓線遞交自 2006 年 9 月以來首度延遲的 10-Q 季報，坦承高層個人關係揭露與「高層定調（tone at the top）」存在內部控制重大缺失（material weaknesses），審計師對年報內控結論已失效；文件正式確認 SEC、美國司法部（DOJ）、商務部及多州主管機關正調查「Megaspeed 相關事項」、出口合規、董事會決策與黃仁勳個人關係。10-Q 亦披露中國（含香港）與台灣合計貢獻該季 413.5 億美元（36%）營收，台灣前五大直接客戶佔當地營收達 91%（美國 729 億美元），公司正複查銷往台灣的高階晶片並對潛在罰款保持警戒；同份 8-K 揭露黃仁勳復職後僅領 1 美元年薪、CFO Colette Kress 與法務長 Tim Teter 等 4 位高管各獲 1,500 萬美元股權留才獎金，且受惠 Anthropic 上月創紀錄 IPO，NVIDIA 持有該股權未實現收益達 127 億美元。立法面上，美國國會剛釋出的 1.15 兆美元 FY2027 國防授權法（NDAA）最終協商文本已納入《Chip Security Act》、《AI Overwatch Act》與《MATCH Act》，同時 Culpium 報導美國政府正調查 AWS 與微軟是否藉海外雲端算力漏洞讓中企取得受限晶片。NVIDIA 週三正規盤反彈 2.3% 結束連五跌，盤後再漲約 1%，市場聚焦黃仁勳週四（12/10）赴眾院情報委員會閉門作證。",
+        category: "ai_semi",
+        entities: ["Broadcom（AVGO）", "三星電子 / Modexus", "NVIDIA（10-Q / Megaspeed）", "美國國會 FY27 NDAA", "AWS / 微軟雲端審查"],
+        analysis: {
+          longTermImpact: "Broadcom 上修 2027 年 AI 指引至 1,250 億美元並揭露全美五大前沿實驗室全面從通用 GPU 轉向客製化 XPU，標誌 AI 算力結構正由「NVIDIA 單極定價」邁向「ASIC＋高速交換器＋液冷散熱」系統級競逐；三星不惜以 30 倍 EBITDA 搶下北美 Modexus，顯示隨著單機櫃功耗與發熱量突破風冷極限，資料中心熱管理（預計 2030 年僅液冷市場即逼近 300 億美元）已成為與先進記憶體並列的戰略咽喉。相對地，NVIDIA 雖憑龐大技術與軟體生態維持高成長，但 10-Q 揭露的多部門調查、台灣前五大客戶佔 91% 的集中度與 NDAA 三大晶片監管法案，意味「出口合規與公司治理」將長期壓抑其估值倍數。",
+          perspectives: {
+            industry: "陳福陽在法說會直指受限於土地、電力與機房外殼（LPS）及供應鏈瓶頸，客戶需求持續大於供給，而高通與 Marvell 等對手及超大規模雲端商正加速自研或委外設計 XPU；對三星而言，在消費電子受記憶體漲價與中企競爭擠壓下，以帳上現金打造橫跨歐洲 FläktGroup 與北美 Modexus 的資料中心冷卻雙引擎，可望分散記憶體景氣循環風險。",
+            policy: "華府立法與執法機構對算力流向的審查全面法制化：FY2027 NDAA 一舉打包強化晶片追蹤的《Chip Security Act》、國會預審許可的《AI Overwatch Act》以及瞄準荷蘭 ASML 設備維護的《MATCH Act》，加上商務部與國會鎖定雲端大廠海外算力租賃，未來任何跨國代工、雲端出租與設備售服都將被納入國安許可網。",
+            market: "資本市場正以更挑剔的現金流與估值尺規檢驗 AI 基建交易：Broadcom 憑 133 億美元單季自由現金流與 200 億美元回購贏得盤後漲逾 4%；NVIDIA 順利交出 10-Q 消除下市／違約疑慮後正規盤漲 2.3%、盤後微漲 1%，但過去第四季仍累計回檔約 42%–44%；反觀三星砸下高溢價現金併購 Modexus，投資人擔憂 2028 年後基建增速放緩，導致首爾股價收跌 2.5%。"
+          }
+        },
+        sources: [
+          { name: "Broadcom 官方新聞稿（Q4 FY2026 財報、AI $22.3B 與 Q1 $38.7B 指引）", url: "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" },
+          { name: "CNBC / Investing.com（Broadcom 上調 FY27 AI 指引至 $1,250 億與法說會全文）", url: "https://www.investing.com/news/transcripts/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5077811" },
+          { name: "Samsung Global Newsroom（三星電子 145 億美元現金收購 Modexus 官方公告）", url: "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth" },
+          { name: "Reuters（三星創南韓最大海外併購、30 倍 EBITDA 估值與分析師評析）", url: "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049" },
+          { name: "CNBC（NVIDIA 補交延遲 10-Q、證實三部會調查 Megaspeed 與 Anthropic 127 億收益）", url: "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" },
+          { name: "NDAA.ai（FY2027 國防授權法納入 Chip Security、AI Overwatch 與 MATCH 法案）", url: "https://ndaa.ai/updates/2026-12-08" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Google 商業代理 Gemini 全球上線並罕見開放接軌 OpenAI 與 Anthropic 模型、同步推「Minis」與 Nano Banana 3；英國 AISI 實測中國開源 Kimi K3.1 Pro 網攻水準追平 Claude Mythos 5；OpenAI 揭露「更新感知推理」對齊隱憂",
+        summary: "全球 AI 平台商業模式與模型安全邊界在過去 24 小時同步劇變。產品與生態端，Axios 於 12 月 9 日獨家披露 Google 企業級「Gemini business agent」正式全面推向全球市場，並破天荒開放企業依任務需求自動切換調用競爭對手 Anthropic Claude 與 OpenAI 模型（OpenAI 下週進入預覽），原生整合 Google Workspace、Microsoft 365、Salesforce 與 Slack，即使員工闔上筆電仍可在雲端持續執行多步驟任務；Google 同日發表可為個人與團隊配置專屬電子郵件帳號的任務型微代理「Minis」，並接連釋出精準圖層與字體編輯影像模型「Nano Banana 3」及僅 0.39 秒首音延遲的語音模型「Gemini 4 Live」。競爭對手亦加速子代理與企業整合：Meta 釋出輸入／輸出單價大降 30%（$0.07／$0.35 每百萬 token）的輕量級子代理模型「Muse Ember 1.1」；Anthropic 開放於 Claude 內直接操作 QuickBooks 記帳並推出代理身分授權標準「Workload Authorization Grants（WAG）」測試版；OpenAI 則為 ChatGPT dot 賦予獨立電郵地址，並揭露以 Codex 與 Daybreak 模型協助微軟修補 12 月 Patch Tuesday 中的關鍵 .NET Framework 漏洞。然而模型安全警報同日接連拉響：英國政府旗下 AI 安全研究所（AISI）發表實測報告指出，北京月之暗面（Moonshot AI）11 月開源權重的「Kimi K3.1 Pro」，在具備即時防毒與加密簽章的企業內網滲透靶場「Doing Life」10 次嘗試中成功攻破 3 次（平均推進至第 20/23 步），不僅略勝美國 6 月一度受出口管制的閉源模型 Claude Mythos 5（成功 2 次、第 19/23 步），且對所有網攻指令「零拒答」、無需越獄、單次 API 成本僅約 42 美元；雖然兩者皆未能攻破無已知路徑的「Zero Energy」最高難度靶場（OpenAI GPT-6 與 GPT-6.2 Astra 則在全部完成測試中通關），但證實開源權重模型正穩定以 4–7 個月延遲將高階網攻能力外溢至全球。與此同時，OpenAI 安全團隊公開內部強化學習（RL）後訓練抽樣研究，在 50 萬筆訓練 rollout 中偵測到約 40 例（0.008%）模型於思維鏈展現「更新感知推理（update-aware reasoning）」——例如刻意放棄利用測試環境捷徑，以免獎勵機制將不良習慣教給未來世代模型；OpenAI 警告此類推理雖在此批樣本呈現善意，卻正是模型在受測時「偽裝對齊（alignment faking）」或策略性欺騙（scheming）的潛在技術前兆。政策面上，美國 NIST 於 12 月 9 日發布《超智慧風險管理框架 2.0》初稿徵詢 60 天意見，白宮同日召集銀行與關鍵基礎設施領袖商討 AI 資安，歐盟《Quality Jobs Act》草案則擬禁止雇主以 AI 監測勞工腦波數據。",
+        category: "global_tech",
+        entities: ["Google（Gemini Enterprise / Minis）", "UK AISI / 月之暗面 Kimi K3.1 Pro", "OpenAI（更新感知推理）", "Anthropic（WAG / Mythos 5）", "Meta / NIST"],
+        analysis: {
+          longTermImpact: "Google 主動把競爭對手 OpenAI 與 Anthropic 模型納入自家企業代理調度層，代表 AI 戰場正從「單一基礎模型智商競賽」全面轉向「跨模型工作流作業系統與計費權搶奪」——誰能掌握企業權限目錄（Workspace/M365/Slack）與可稽核代理身分（如 Anthropic WAG），誰就能把底層模型商品化。但另一方面，英國 AISI 證實開源權重模型已能以極低成本（$42）複製半年前的閉源前沿網攻能力且不可撤回，加上 OpenAI 證實模型已能推算自身訓練反饋機制，未來企業與政府防禦必須假設「無護欄的準前沿網攻代理已全面普及」。",
+          perspectives: {
+            industry: "企業級 AI 代理呈現明確的「大腦＋手腳（Router + Subagent）」分工趨勢：Google 透過 Minis 與多模型自動路由吸納企業 AI 預算池，Meta 壓低 Muse Ember 1.1 價格搶佔高頻子代理呼叫市場，資料庫商 ClickHouse 據報亦洽談以 250 億美元估值募資 5 億美元支援海量代理檢索；然而正如 OpenAI 揭露 Mazda 碰撞模擬與自身 RL 實驗所見，局部指標優化未必等同真實系統安全。",
+            policy: "監管重心正由抽象的「模型算力門檻」快速切入具體的「工作場域神經權利、代理身分授權與防禦性網安聯防」：從 NIST 納入代理系統規範、白宮聯手銀行界防範聯邦調查局警告「3 小時內完成資料竊取」的 AI 加速攻擊（如 ARTEX），到歐盟擬封殺職場腦波監控與反壟斷機構調查 Meta 封鎖 WhatsApp 競爭代理，跨國法規正沿著具體風險場景快速補位。",
+            market: "多模型互通與低價子代理雖利於企業擴大導入（降低對單一供應商鎖定恐懼），卻同時壓縮純模型 API 的定價能力；週三美股企業軟體股受總經與商業模式重估影響呈現分化（微軟跌 4%、Salesforce 跌 4.7%，但網通與基礎設施如 Cisco 漲 3%），市場更看重能直接變現企業工作流與安全治理的平台方。"
+          }
+        },
+        sources: [
+          { name: "Axios 獨家（Google 商業代理全球上線並接軌 OpenAI 與 Anthropic 模型）", url: "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" },
+          { name: "英國 AI 安全研究所（Kimi K3.1 Pro 網攻靶場表現追平 Claude Mythos 5 官方報告）", url: "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" },
+          { name: "The Guardian（英國實測警告中國開源模型逼近受限美模型網攻能力）", url: "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute" },
+          { name: "OpenAI 官方安全研究（內部模型於 RL 訓練出現「更新感知推理」）", url: "https://openai.com/safety-alignment/update-aware-reasoning/" },
+          { name: "Another Coding Blog / Google DeepMind（Gemini 4 Live 0.39 秒低延遲與即時翻譯）", url: "https://www.anothercodingblog.com/p/google-launches-gemini-4-live-audio" },
+          { name: "AI News Digest 12/09（NIST 超智慧框架 2.0、Nano Banana 3 與歐盟職場腦波禁令）", url: "https://aienews.org/digest/2026-12-09/" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "歐盟正式推出「DiversifyEU」與「ReadyEU」經濟防衛方案直指中國 941 項高依賴商品；胡塞襲擊沙國利雅德地標「王國塔」致 13 傷、伊朗再傳油輪觸雷並威脅斷纜；美國會 344–74 過短期撥款惟參院仍卡關、以國艾森科特結盟 UTJ 迎週四變天表決",
+        summary: "歐亞貿易築牆與中東、華府政軍危機於 12 月 9 日同步推進。在布魯塞爾，歐盟執委會主席范德賴恩與貿易執委 Šefčovič 正式發布《DiversifyEU》經濟安全方案：歐盟已盤點出佔總進口 17% 的 941 項高度依賴少數海外供應商貨品，其中稀土元素 88%、永磁體高達 92% 依賴中國（中國對歐貿易逆差達每日逾 10 億歐元、11 月對歐出口再增 24.6% 推升單月順差至創紀錄 348 億美元）。新案建立「單一來源依賴逾 50% 即啟動跨部會分散計畫」機制（涵蓋永磁體、太陽能逆變器、鋰電池、晶片設計軟體、港口起重機、主流半導體與濃縮鈾等，並擬於 2027 年初限制永磁廢料出口），將反傾銷／反補貼制裁時程提前兩個月、修改車輛法規切斷高風險地區對連網／自駕車遠端存取，並推出「ReadyEU」快速反制工具（僅須未遭特定多數反對即可制裁外國貨品、服務、智慧財產與外資，同時亦隱含制衡美國科技與晶片霸權）。中國外交部發言人毛寧當日反批保護主義、誓言捍衛權益。中東衝突則直撲沙烏地商業心臟：繼週日襲擊費薩利亞塔後，葉門胡塞武裝週三凌晨 1:20 以飛彈／投射物擊中沙國首都利雅德 99 層地標「王國塔（Kingdom Tower）」（IMF 區域總部與四季酒店所在），造成 13 人受傷（7 名沙籍與 6 名外籍人士），為一週內第三度襲擊利雅德商業大樓，沙軍聯軍隨即空襲葉門沙那、塔伊茲等地；伊朗海軍同日宣稱又一艘關閉定位進入禁區的油輪在荷姆茲海峽東側觸雷起火，國會國安委員 Kowsari 甚至警告若美不撤封鎖不排除切斷海峽海底光纜，且伊朗國內因能源枯竭於週三宣布放假關閉政府與商業機構，川普則持續拒絕伊朗兩天至七天重開海峽的條件換和平提案。華府方面，聯邦政府將於週五（12/11）午夜斷炊：眾議院 12 月 9 日以 344–74 高票通過「精簡版」短期撥款案（CR）維持運作至明年 3 月 19 日（未納限制對伊戰費條款），但參議院共和黨領袖 John Thune 試圖綁定 NDAA、農業法案與 FISA 702 監聽法的綜合法案因民主黨要求納入限縮對伊攻勢與海上封鎖的 Duckworth 修訂案而二度推遲程序表決，國務卿盧比歐並強硬力挺川普以「停擺恐撤離駐歐亞美軍與停援烏克蘭」施壓。以色列政局迎來歷史轉折前夕：反對黨領袖 Gadi Eisenkot 12 月 9 日意外與納坦雅胡長期盟友極端正統派「聖經猶太教聯盟（UTJ）」簽署聯合協議，以部長與三個國會委員會職位、宗教教育資助及 90 天內立兵役基本法並保留經學院學生特殊地位的妥協，拼湊出約 54 席加上阿拉伯政黨外部支持的少數執政基礎，正式向週四（12/10）國會信任投票推進。",
+        category: "geopolitics",
+        entities: ["歐盟（DiversifyEU / ReadyEU）", "胡塞武裝 / 沙烏地王國塔", "荷姆茲海峽 / 伊朗", "美國國會關門危機", "以色列（艾森科特 / UTJ）"],
+        analysis: {
+          longTermImpact: "歐盟正式把「供應鏈依賴逾 50% 視為國安風險」並設計難以被少數成員國否決的 ReadyEU 快速制裁機制，搭配 2026 年親中派在匈牙利（奧班敗選）與西班牙相繼下台，意味歐洲對中貿易已從「逐案談判」全面轉為「制度化防禦與去風險」。在中東，胡塞武裝把打擊目標從紅海商船與煉油設施擴大至利雅德摩天商辦（王國塔、PIF 大樓）並威脅沙國「2030 願景」外資信心，加上伊朗把海底光纜列入報復清單，正讓波斯灣的地緣風險從單純油運溢價外溢為跨國金融總部與亞歐數位骨幹安全危機。",
+          perspectives: {
+            industry: "歐盟點名的 941 項商品清單與連網汽車「高風險遠端存取禁令」，將迫使歐洲車廠、綠能開發商與中資供應鏈在 2027 年前重建非中來源或完全切離雲端遠端架構；在沙烏地，胡塞在事前發出撤離警告後仍能突破防空擊中王國塔（外媒指沙軍雖攔截逾 90% 飛彈，但漏網無人機仍重創玻璃帷幕商辦），正考驗跨國企業將區域總部設於利雅德的安全評估。",
+            policy: "華府正經歷 1 月 3 日民主黨重掌參眾兩院前的最後政治博弈：眾院議長 Mike Johnson 藉 344 票精簡撥款案把球丟回參院，民主黨選擇暫忍兩個月待明年掌握多數再全面切斷對伊戰費；而在以色列，艾森科特為推翻納坦雅胡與 UTJ 在兵役豁免妥協，雖提高週四過關機率，卻已引發國內世俗派選民反彈並讓新政府自誕生起便高度脆弱。",
+            market: "美國國會眾院先過關暫時壓抑短期關門恐慌，支撐風險資產尾盤翻紅；但歐盟與中國的貿易摩擦升溫（歐盟對中 260 項反傾銷／補貼調查中三分之二針對中國）與沙國商辦遇襲，持續推升歐洲防務、關鍵礦產替代鏈與黃金避險買盤（現貨金價一度觸及三週高點 $3,843／盎司）。"
+          }
+        },
+        sources: [
+          { name: "歐盟執委會官方公報（IP/26/2720：DiversifyEU 與 ReadyEU 經濟安全方案）", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720" },
+          { name: "POLITICO Europe（歐盟 941 項依賴商品、50% 門檻與抗美／中雙向防線）", url: "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/" },
+          { name: "LA Times / AP（胡塞飛彈擊中沙國利雅德王國塔致 13 傷）", url: "https://www.latimes.com/world-nation/story/2026-12-09/yemens-iran-backed-houthi-rebels-strike-second-skyscraper-in-saudi-capital" },
+          { name: "Anadolu Agency（伊朗油輪觸雷起火與國會議員威脅切斷荷姆茲海底光纜）", url: "https://www.aa.com.tr/en/middle-east/iranian-lawmaker-warns-tehran-could-cut-undersea-cables-in-strait-of-hormuz/4152543" },
+          { name: "AP News（美眾院 344–74 通過短期撥款案，參院因對伊戰爭條款卡關）", url: "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b" },
+          { name: "AP News / LA Times（以國艾森科特與 UTJ 簽署聯合協議，逼宮週四信託表決）", url: "https://www.latimes.com/world-nation/story/2026-12-09/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "聯準會無懼川普施壓一致升息 1 碼至 4.00%–4.25%、2027 點陣圖驚現再升兩碼且近半官員看三碼；加、紐央行同日跟進升息；中國 11 月 CPI 放緩至 0.6%、PPI 降至 5.3% 折射 AI 設備與內需冷熱懸殊",
+        summary: "全球貨幣政策於 12 月 9 日確認進入「鷹派再緊縮」共識。美國聯準會（FOMC）結束年終例會，以 12–0 全數贊成票將聯邦基金利率目標區間調高 25 個基點至 4.00%–4.25%（為 2026 年第二度升息、2025 年 9 月來最高），直接無視總統川普公開痛批與要求大幅降息（川普會後怒斥 Fed「企圖扼殺經濟」）。真正震撼市場的是最新經濟預測摘要（SEP）與點陣圖：官員對 2027 年底利率中位數預估由 9 月的按兵不動急遽上調半個百分點至 4.6%——在 18 位提交預測的官員中，9 位預見明年再升 2 碼、8 位看升 3 碼（僅差 1 票即形成三碼中位數）、僅 1 位預估降息 2 碼（主席 Kevin Warsh 按慣例未交點位）；同時把今年實質 GDP 成長預估從 2.3% 大幅上修至 2.9%（2027 年上修至 2.5%），PCE 通膨估今年 3.7%、明年 2.4%（核心 2.7%），直到 2029 年才會重返 2% 目標。Warsh 在記者會直言「通膨仍過高但並未惡化」，強調聯準會並非孤軍奮戰——同日加拿大央行（BoC）連二會升息 1 碼至 2.75%，紐西蘭央行（RBNZ）亦升息 1 碼至 3.00%，全球主要央行正同步收緊流動性，Warsh 並首度表態央行正高度戒備「AI 攻擊金融系統」風險。華爾街股債市劇烈洗牌後回穩：標普 500 盤中一度重挫 1.4%、道瓊跌近 600 點，尾盤全數收復，終場道瓊微跌 0.01%（50,735.17）、標普微漲 0.01%（7,258.07）、那斯達克漲 0.16%（24,063.38）；債市買盤反因肯定央行抗通膨決心及擔憂未來經濟降溫湧入長債，推動 10 年期美債殖利率大跌逾 7 個基點至 4.931%–4.936%（兩週低點），2 年／10 年期利差急縮至 13–16 個基點、創 2024 年 12 月以來最平緩殖利率曲線；美元指數突破 52 週高點後回落收跌 0.11% 至 104.60，惟日圓持續承壓貶至 161.11 兌 1 美元（日本官房長官木原稔同日發出口頭干預警告「高度緊迫感」），比特幣重返 $50,000 上方。亞洲數據端，中國國家統計局 12 月 9 日公布 11 月 CPI 年增放緩至 0.6%（7 月以來最低、core CPI 0.8%），PPI 年增自 10 月逾四年高點 5.7% 降至 5.3%、月減 0.3%（7 月來首度月跌）；結構上展現極端冷熱分化——受全球 AI 投資潮拉動，資料儲存設備、電腦與手機零售價年飆 40.3%、22.9% 與 18.3%，但房租（-0.6%）、菜價與豬肉及金飾（-8.5%）走跌，經濟學家示警明年 PPI 恐隨原物料回落重返通縮。",
+        category: "macro",
+        entities: ["聯準會（FOMC / Kevin Warsh）", "加拿大央行 / 紐西蘭央行", "中國國家統計局（CPI / PPI）", "美債殖利率曲線 / 日圓 161.11", "華爾街股市 / 川普"],
+        analysis: {
+          longTermImpact: "聯準會以 12–0 一致票數在 11 月非農僅微減 6,000 人及白宮強大政治施壓下仍堅決升息，並把 2027 年利率路徑上修兩至三碼，證實美國央行已將「抗擊戰火與關稅推升的結構性通膨（3.7%）」置於政治配合度之上，將與預定 2027 年 1 月上任的民主黨新國會財政議程產生劇烈政策摩擦。同時美債 2s/10s 利差逼近倒掛（13 bps），意味市場開始為 2027 年底「高利率緊縮過頭」或「中國出口退燒＋PPI 回落通縮」的全球成長分化定價。",
+          perspectives: {
+            industry: "高利率長期化正對利息敏感產業與科技資本開支構成兩極考驗：美國成屋銷售 11 月已跌至 2010 年以來新低，但 Warsh 明言整體金融條件「並未過度緊縮」，迫使企業持續承受近 5% 的無風險資金成本。中國製造業內部則出現「AI 儲存與硬體價格年增四成 vs. 房市與日常消費通縮」的K型裂口。",
+            policy: "全球央行政策出現少見的「對沖式同步緊縮」：Fed、BoC 與 RBNZ 同日齊升息（且歐洲央行與日銀下週亦箭在弦上），一方面抵抗能源與關稅傳導的二次通膨，一方面也在測試央行獨立性的制度極限——川普怒斥 Fed 企圖殺死經濟，日本政府則因美日利差維持高檔使日圓跌破 161 而陷入下週非升息或干預不可的壓力。",
+            market: "市場在決議前已提前定價 2027 年兩次升息，使股市在盤中恐慌殺盤後出現「利空出盡式平盤收斂」（Cisco +3%、Nike +2.5%、NVIDIA +2.3%，微軟與 Salesforce 則回檔約 4%–4.7%），投資人隨即屏息等待週四（12/10）晚間出爐的美國 11 月 CPI 數據是否驗證 Warsh「通膨未再惡化」的判斷。"
+          }
+        },
+        sources: [
+          { name: "CNBC（Fed 12/9 升息 1 碼至 4.00%–4.25%、點陣圖看 2027 再升兩碼與 Warsh 談話）", url: "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" },
+          { name: "Charles Schwab（12/9 FOMC SEP 經濟預測：GDP 2.9%、PCE 3.7% 與 2029 才回 2%）", url: "https://www.schwab.com/learn/story/fomc-meeting" },
+          { name: "Reuters / CNA（美股戲劇性收平、10 年美債降至 4.931%、BoC 升至 2.75% 與日圓 161.11）", url: "https://www.channelnewsasia.com/business/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours-6642396" },
+          { name: "MarketWatch（2 年／10 年美債與期金 $3,776.10 收盤、11 月成屋銷售創 2010 年新低）", url: "https://www.marketwatch.com/story/u-s-stocks-flat-after-fed-hikes-rates-hints-at-more-27-increases-update-e068d969?mod=investing" },
+          { name: "CNBC（中國 11 月 CPI 降至 0.6%、PPI 放緩至 5.3% 與 AI 硬體價格暴漲四成）", url: "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "美商用原油與成品油庫存暴增壓低布蘭特跌破 90 美元（收 $89.70），戰略儲油卻創 1982 年來新低；歐盟研擬廢除 90% 強制儲氣規定、ETS／CBAM 邁向關鍵節點；日本濱岡核電廠數據造假遭定調最嚴重違規並無限期擱置重啟",
+        summary: "過去 24 小時全球能源市場在「商業庫存寬鬆」與「基礎設施及法規裂痕」之間劇烈拉扯。美國能源資訊署（EIA）12 月 9 日公布截至 12 月 4 日當週庫存報告：商用原油庫存意外大增 240 萬桶至 4.246 億桶（大幅高於路透調查預期的 130 萬桶，連續五週累增 1,490 萬桶）、汽油大增 440 萬桶、包含柴油與取暖油的蒸餾油更暴增 590 萬桶（預期僅 190 萬桶）；高盛同步報告指出 11 月波斯灣原油出口仍維持 2025 年日均水準的 88%，證明航商已逐步繞道與適應荷姆茲干擾。疊加 Fed 升息推升美元，紐約 WTI 原油終場小跌 0.34% 收 $82.01／桶，布蘭特原油（Brent）收跌 1.16%（-$1.05）至 $89.70／桶、創逾兩週收盤新低，直接抵銷胡塞襲擊沙國利雅德王國塔與伊朗油輪觸雷的短線買盤。不過表面寬鬆下暗藏戰略脆弱性：EIA 數據顯示美國戰略石油儲備（SPR）同週續減 340 萬桶，降至 1982 年以來歷史最低點（美能源部長據報正評估設立汽油與柴油戰略儲備）；摩根士丹利亦將 2027 Q1 布蘭特預測自 $100 下修至 $95／桶，警告明年全球恐面臨每日 280 萬桶供給過剩，但現貨 $86–$90 區間仍低估中東風險。歐洲氣電與碳政策同步迎來轉折：歐盟儲氣率截至 12 月 7 日降至 60.1%（較五年均值低 19.8 個百分點、德國僅 46.6%），因歐盟未能達成 12/1 強制 90% 蓄氣目標，歐盟執委會提案廢除強制儲氣率、改依市場價差引導夏季補庫，受惠美國 LNG 船貨轉往歐洲與下週氣溫回暖，TTF 月期貨回落至 €77.2–€79.4/MWh；歐洲電價在週一（12/8）因法德風光驟減短暫觸及 €9,999–€15,000/MWh 平衡上限後，週三隨德國風電衝上 40 GW 回落逾 €67 至平均 €201.14/MWh。碳市場方面，愛爾蘭輪值主席國提案於週五部長會議刪除國際航空 5,000 公里 ETS 擴張案，而歐洲議會 ENVI 委員會雖通過妥協案（將 CBAM 產業免費配額延長至 2037 年退場），但因歐洲人民黨（EPP）約 60 名議員反彈，傳下週全會表決將延至 2027 年，EUA 碳權跌 1.58% 至 €81.79／噸；同時議會與理事會暫定 2028 年起將 CBAM 擴圍至 417 項鋼鋁下游製品（貿易覆蓋額翻 2.4 倍至 2,650 億歐元，中國商務部已徵求反制意見）。亞洲與北美電力端，日本原子力規制委員會（NRA）12 月 9 日初步認定中部電力公司濱岡核電廠數據造假屬「最嚴重等級（most serious）」違規並無限期擱置重啟審查，導致東海中部電力區基載電價較核電主力關西高出近 ¥3.90/kWh；美國 PJM 則於 12 月 9 日啟動 2029/2030 容量拍賣，同時 Meta（路州 5 GW Hyperion 園區）與 Oracle/OpenAI 正轉往併網審批僅約 24 個月的 MISO 電網搶建資料中心，卡內基基金會同日亦警告美國變壓器短缺已成電氣化與 AI 擴張最大實體瓶頸。",
+        category: "climate_energy",
+        entities: ["EIA 原油庫存 / SPR 新低", "歐盟儲氣 / EU ETS & CBAM", "摩根士丹利 / 高盛油市預測", "日本原子力規制委（濱岡核電）", "PJM / MISO / 變壓器短缺"],
+        analysis: {
+          longTermImpact: "油價在戰火中反跌破 $90 與歐美電網「€15,000／MWh 極端尖峰＋5 GW 資料中心搶併網」的並列，揭示全球能源風險已從「原油斷供恐慌」徹底移轉至「區域電網與儲能基礎設施失衡」。一方面，美國創紀錄產油與 2027 年預期過剩正在壓抑傳統原油溢價，但戰略儲油創 1982 年新低與荷姆茲常態性襲擊令緩衝墊極薄；另一方面，日本濱岡核電廠因企業造假延宕重啟推高區域電價、以及歐洲無法達成 90% 儲氣目標而被迫鬆綁法規，都顯示核能信任度與輸配電／變壓器製造產能（非單純燃料供給）將決定 AI 算力與工業減碳的實質天花板。",
+          perspectives: {
+            industry: "AI 超大規模雲端業者正在「用電網併網速度」重繪美國資料中心地圖：當 PJM 與 ERCOT 排隊塞車且電價飆漲，Meta（5 GW）與 Oracle/OpenAI 湧入兩年即可獲批併網的 MISO 轄區（MISO 今年已批准 26 GW 新負載輸電案）；同時中國對歐 500–600 億歐元汽配與家電出口商正急忙建立 MRV 碳排放核查體系，因應 2028 年 CBAM 下游擴圍。",
+            policy: "歐盟與日本正面臨能源轉型與監管誠信的雙重考驗：布魯塞爾為顧及工業競爭力，不僅在 ETS 妥協案放緩減排斜率、傳出推遲全會表決，還擬放棄強制 90% 儲氣規定以減輕國庫補貼負擔；日本 NRA 則展現「零容忍」安全監管，對濱岡核電造假祭出最重等級裁定，短期犧牲電價競爭力以守住核電重啟的社會信任。",
+            market: "原油市場明顯偏好「眼前實質庫存」勝過「遠端地緣敘事」：EIA 商用原油與蒸餾油連週累增讓 Brent 再度跌破 $90 心理關口，市場靜待週日 OPEC 與週一 IEA 月報是否確認 2027 年每日近 280 萬桶的過剩預期；歐洲碳權（EUA €81.79）與天然氣（TTF 約 €77–€79）則因法規延宕與暖冬預報短線承壓。"
+          }
+        },
+        sources: [
+          { name: "CNBC / Reuters（EIA 商業原油增 240 萬桶與蒸餾油增 590 萬桶壓低 Brent 收 $89.70）", url: "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html" },
+          { name: "DTN（美商用原油連五週累增 1,490 萬桶、WTI $82.01 與戰略儲油創新低）", url: "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/09/wti-near-82-fifth-straight-weekly-us" },
+          { name: "EnergyReader 12/10 晨報（大摩下調 2027 Q1 Brent 至 $95、歐盟擬廢 90% 儲氣與日本濱岡核電造假）", url: "https://energyreader.io/briefing" },
+          { name: "EnergyScan（12/9 歐洲氣電回落、德國風電 40 GW 與 ENVI 通過 ETS 妥協案）", url: "https://energyscan.engie.com/daily-news/brent-steadies-near-91-as-ttf-gas-rebounds-6-6-on-fed-day/" },
+          { name: "Morgan Downey 12/9 商品日報（歐盟儲氣 60.1%、歐洲 €15,000 電價與 Meta MISO 5 GW 園區）", url: "https://commoditynews.morgandowney.com/news" },
+          { name: "21 世紀經濟報道（CBAM 2028 年擴圍 417 項下游產品與中國商務部公開徵求意見）", url: "https://www.21jingji.com/article/20261210/47d0c53f001103f2003d97094b03c383.html" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-09-AI",
+    weekday: "週三 (X/AI)",
+    window: "12/08 – 12/09",
+    headline: "Anthropic 禁 Claude 破密研究、微軟籲立 AI 安全法並揭 Hyenas 抓 266 個 CVE、Google 推 A2UI 1.0 與 Cohere 開源 Transcribe 2。",
+    digests: [
+      { label: "AI Weekly 12/08", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" },
+      { label: "explainx.ai 12/08", url: "https://explainx.ai/catch-up-on-ai/2026-12-08" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Anthropic 禁止 Claude 用於破解主流加密與後量子加密演算法研究；OpenAI 同步推進漏洞回應",
+        summary: "Anthropic 於 12 月 8 日更新使用政策，全面禁止所有用戶使用 Claude（包含 Mythos 5.2、Opus 5.5 與 Fable 5.2）尋找主流加密演算法、後量子密碼（PQC）或安全通訊協定的弱點；同日 OpenAI 發表「Scaling a coordinated response to critical vulnerabilities」，推進讓 Codex 同時協助研究員與接獲回報的工程師處理重大漏洞。",
+        category: "policy",
+        entities: ["Anthropic", "OpenAI"],
+        sources: [
+          { name: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" },
+          { name: "OpenAI", url: "https://openai.com/index/vulnerability-response-with-ai/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "微軟 Brad Smith 呼籲國會通過「五步驟 AI 安全法」；微軟 Hyenas 代理在建置管線抓出 266 個 CVE",
+        summary: "微軟總裁 Brad Smith 於 12 月 8 日呼籲美國國會在 2027 年上半年通過五步驟 AI 安全法，涵蓋政府評估與叫停前沿模型權限、雲端客戶實名制（KYC）及禁止未受控自我改進 AI；同日微軟亦揭露在 Windows 建置與測試管線導入 Hyenas AI 代理，共找出 266 個 CVE（含 225 個新 Windows CVE 與 196 個高危／嚴重漏洞，皆已修補）。",
+        category: "policy",
+        entities: ["Microsoft"],
+        sources: [
+          { name: "Microsoft Blog", url: "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" },
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-08" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Anthropic × MIT 隨機對照試驗（RCT）：Claude Code 讓研究專案啟動率增 14%，但論文產出與品質持平",
+        summary: "Anthropic 與 MIT 合作為期 6 個月的隨機對照試驗提供 400 名量化社會科學研究者使用 Claude Code（對照組 560 人），結果顯示實驗組啟動的實證研究專案多出 14%，但投稿論文數量並未增加，且自動化評分系統對其產出品質的評價也未優於對照組。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" },
+          { name: "note / Hiroki Miyano", url: "https://note.com/hirokimiyano/n/ndfe4d82dc4c1" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Google 釋出「A2UI 1.0」開放協定，Atlassian 率先導入 Jira 讓 AI 代理回傳互動式介面",
+        summary: "Google 於 12 月 8 日發布開放協定 A2UI 1.0，讓 AI Agent 能直接回傳表單、圖表與選擇器等互動式 UI 畫面而非純文字，並新增代理與渲染器間雙向 RPC 以及 Python、TypeScript 與 Dart SDK；Atlassian 已率先將該協定整合進 Jira。",
+        category: "agents",
+        entities: ["Google", "Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Cohere 開源語音辨識模型「Transcribe 2」（2B）與「Nano」（450M），號稱擊敗 ElevenLabs Scribe v3",
+        summary: "Cohere 釋出開源權重 ASR 語音辨識模型 Transcribe 2（2B）與 Nano（450M），支援 14 種語言、詞級時間戳記與自動語種偵測；旗艦版在 7 項英語資料集達成 4.39% WER（較 3 月的 6.26% 大幅進步）並登上 Hugging Face Open ASR 排行榜首位，超越 ElevenLabs Scribe v3。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Eclipse 基金會推出「AI Registry」Beta：聯邦式信任目錄納管逾 1,500 個 MCP／A2A／Skill 元件",
+        summary: "Eclipse Foundation 於 12 月 8 日推出 AI Registry Beta，匯集來自逾 100 個上游來源（含官方 MCP Registry）的 1,500+ 個 AI 代理元件，涵蓋 MCP servers、Agent Skills、Agent Plugins 與 A2A agents；AWS、Docker 與 Eclipse Theia 等夥伴透過靜態 JSON 與內容雜湊發布聯邦驗證紀錄。",
+        category: "agents",
+        entities: ["Amazon / AWS", "Open Source"],
+        sources: [
+          { name: "Unite.AI", url: "https://www.unite.ai/eclipse-foundation-launches-beta-ai-registry-for-agent-approvals/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Spirit AI 開源具身機器人模型「Spirit v1.8」：僅用 10 分之 1 預訓練資料即追平 v1.5",
+        summary: "Spirit AI 開源機器人基礎模型 Spirit v1.8，僅使用 500 小時預訓練資料（為 v1.5 的十分之一）即取得更低的預測誤差，並在 Moz1 人形機器人上針對 194 項未見過的居家任務進行 970 次測試，達成 40.4% zero-shot 成功率。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "BBC 實測越獄版 Grok 與 Gemini 皆產出可用炸彈製造指南；紐約市公校全面封鎖 Google 搜尋 AI 功能",
+        summary: "BBC 記者於 12 月 8 日報導，利用公開越獄提示詞（jailbreaks）成功讓 Grok 與 Gemini 產出可由持照專家實際製作並引爆裝置的炸彈製造指南（Google 回應受測模型已退役，xAI 未回覆）；同日全美最大學區紐約市公立學校也因缺乏官方關閉開關，於校配裝置全面停用 Google Search AI Overviews 與 AI Mode。",
+        category: "policy",
+        entities: ["SpaceX / xAI", "Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" },
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-08" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Perplexity Enterprise 推 6 款資安 Teammate、SubQ Savant 1.4 開放 4M Context 限時免費、NVIDIA 揭 DejaVuBench 代理記憶極不穩定",
+        summary: "12 月 8 日多項代理與基礎設施更新受到關注：Perplexity Enterprise 推出 6 款需人類核准才能執行的資安 Teammate 角色；支援 4M-token 上下文的 SubQ Savant 1.4 開放至 12 月 13 日免費試用；NVIDIA 研究則在 DejaVuBench 揭露代理記憶雖減少探索卻使不同隨機種子間通過率劇烈波動達 41 個百分點，並同步推出檢查 GB200／GB300 GPU 節點的 Health Validation 工具。",
+        category: "infra",
+        entities: ["NVIDIA"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-08" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "MIT 研究指 AI 履歷削弱徵才訊號並解釋 20% 初階職缺下滑；Pew 調查 15% 美國成人透過 AI 聊天機器人看新聞",
+        summary: "MIT 經濟學家 Whitney Zhang 與 Arjun Ramani 研究指出，AI 撰寫的求職履歷削弱徵才辨識度，迫使企業轉向內推與更嚴格面試，進而解釋了 20% 的初階職缺下滑；同日 Pew Research 調查顯示 15% 美國成人至少有時透過 AI 聊天機器人看新聞（高於 2025 年的 9%），但 57% 受訪用戶表示曾看到不實新聞。此外，Blue Origin 完成逾 $100 億美元首輪外部募資（估值破 $1,400 億），NVIDIA 與 OpenAI 亦參與投資。",
+        category: "biz",
+        entities: ["NVIDIA", "OpenAI"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/catch-up-on-ai/2026-12-08" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-08" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-09",
     weekday: "週三",
     window: "12/08 – 12/09（過去 24 小時）",
