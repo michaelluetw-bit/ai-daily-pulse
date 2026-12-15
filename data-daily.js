@@ -3,6 +3,269 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-15",
+    weekday: "週二",
+    window: "12/14 – 12/15（過去 24 小時）",
+    format: "deep-brief",
+    headline: "SK 海力士傳進軍日本宮城建首座後段封測廠、荷蘭總理赴 G20 擋美《MATCH 法案》防 ASML 斷供且參議員促撤銷輝達許可、台灣三大 ASIC 廠 11 月營收齊創高；邁阿密 G20 首日歐俄交鋒、川普拋 12/24–26 聖誕停火與美中原油煉製協議並簽美越／美印貿易協定；AI 網攻襲擊 NASA 與美核武實驗室（波及約 80 機構）、英推「曼徹斯特公約」全球 AI 協定、逾 200 密碼學者批 NSA 秘鎖加密研究；日本參院 47 年首見翻案通過史上首次食品消費稅降稅（8%→1%）、美股翻黑且甲骨文 Q2 雲基建飆 146% 卻燒光 244 億美元自由現金流；荷姆茲油輪遭不明拋射物擊中、沙國 11 月減產逾一成仍難擋過剩壓力與葡萄牙 11 月綠電佔比衝 76.9%。",
+    overview: {
+      summary: "過去 24 小時全球科技、地緣外交與總經能源同時出現「算力與供應鏈聯盟重組、主權與網路戰線外溢、以及財政擴張撞上資本開支壓力測試」的三重轉折。AI 與半導體端，《日經》今晨揭露南韓 SK 海力士正與日韓政府協調於日本宮城縣興建韓廠史上首座日本半導體後段封測廠（投資達數千億日圓）；外交與監管端則迎來正面碰撞——荷蘭總理 Rob Jetten 將在邁阿密 G20 向川普遊說擋下美國會剛推進的《MATCH 法案》以保住 ASML 佔 20% 營收的中國業務，美國跨黨派參議員亦致函商務部長 Lutnick 要求立即撤銷輝達銷中與東南亞晶片許可；同時間台灣聯發科、世芯-KY 與創意 11 月營收在雲端客製化 ASIC 放量帶動下齊創歷史新高，OpenAI 則在傳出 11 月企業營收落後目標 42% 後火速推出 GPT-6.3 Astra 與快 17 倍的桌面語音操作功能 Skydive。地緣政治方面，川普於邁阿密揭幕的 G20 峰會恐創 2008 年以來首度無聯合宣言紀錄，會場上英德義法聯手痛批視訊出席的普丁，川普則宣布新增 12 月 24–26 日聖誕停火與 3,404 人換俘（獲澤倫斯基證實框架已定），並簽署美越、拍板逾 5,000 億美元美印貿易協定，更在週二晚間川習宴前拋出「美國原油輸陸煉製」構想。全球科技與資安領域，《路透》獨家揭露駭客利用微軟 IIS 漏洞與 AI 工具以高達 100 倍速度攻陷 NASA、美國能源部、專利局與橡樹嶺核武實驗室等約 80 個聯邦與州政府機構（潛在受害逾 300 家）；英國首相 Andy Burnham 指控俄國駭入英國電網並於 G20 力推 2027 年「曼徹斯特公約」全球 AI 安全協議，美國逾 200 名密碼學者則聯名砲轟 OpenAI 與 Anthropic 配合 NSA 秘鎖加密研究長達 6 週。總經與金融市場方面，日本參議院昨日下午以 126：117 創下 47 年來首見委員會否決後院會翻案，通過自 1989 年開徵消費稅以來首度食品減稅（8% 降至 1%，兩年耗資 10 兆日圓），在週五日銀幾乎鎖定升息至 1.50% 前夕把美元兌日圓推向 161.8 干預警戒線（DXY 創 21 個月新高 105.92）；美股週一開高殺低（S&P -1.15%），盤後甲骨文雖繳出雲基建暴增 146% 與營收 $22.1B 優於預期的成績，卻因提前趕工德州資料中心導致單季資本支出飆上 308 億美元、自由現金流大虧 244 億美元且 RPO 縮水 260 億美元，令市場將 AI 交易的檢驗標準從營收全面轉向融資與現金流耐力。氣候與能源面，英國 UKMTO 證實一艘油輪在阿曼外海離開荷姆茲海峽時遭不明拋射物擊中起火，OPEC 月報亦顯示沙烏地阿拉伯 11 月被迫減產逾 10%，但布蘭特原油仍平盤收 $84.77 美元；同時川普在 G20 宣布簡化審批以解鎖 2 兆美元基建與能源項目，對比葡萄牙 11 月再生能源發電佔比衝破 76.9% 與中國掌握全球逾 80% 清潔能源製造產能，顯示美歐亞的能源路線正加速分化。",
+      keyMetrics: [
+        { label: "台灣 ASIC 三雄 11 月營收 / IDC 2027 預測", value: "聯發科 NT$715.1 億 / 世芯 +521% / 創意 +119%", note: "三家齊創單月新高；IDC 預估 2027 年全球半導體營收暴增 65% 至 2.9 兆美元" },
+        { label: "日本食品消費稅減稅 / 美債與匯市", value: "參院 126:117 通過（8%→1%）/ USD/JPY 161.8", note: "1989 年來首降、兩年耗資 10 兆日圓；DXY 觸 105.92（21 月高）、美 10 年債 4.85%–4.90%" },
+        { label: "美股週一收盤 / 甲骨文 Q2 FY27 財報", value: "S&P 6,984.58 (-1.15%) / ORCL OCI +146%・FCF -$24.4B", note: "Nasdaq 23,308.75 (-1.18%)；甲骨文營收 $22.1B 勝預期但 RPO 季減 $26B 至 $638B" },
+        { label: "AI 網攻美國公部門 / 加密學者公開信", value: "約 80 機構遭攻陷（潛在 >300）/ >200 學者連署", note: "含 NASA、能源部、橡樹嶺與內華達核試場；AI 助攻加速 100 倍；NSA 曾延遲通報 6 週" },
+        { label: "原油結算 / 沙國減產 / 葡萄牙綠電", value: "布蘭特 $84.77（平盤）/ WTI $77.52 (+0.41%)", note: "UKMTO 證實阿曼外海油輪遭拋射物擊中；OPEC 指沙國 11 月減產 >10%；葡國 11 月綠電佔 76.9%" }
+      ],
+      crossLinks: [
+        "「出口圍堵外溢至盟國設備商與本土封測佈局」 → 美國參議員要求撤銷輝達中國與東南亞許可、國會推進擬鎖死 ASML 維修權的《MATCH 法案》（影響 ASML 20% 營收），同時逼使 SK 海力士評估繞開前段技術外洩紅線、首度赴日本宮城縣設後段封測廠就近綁定材料與設備商，半導體全球化正全面轉向「友岸安全聚落」。",
+        "「AI 資本支出融資耐力賽」撞上「財政寬鬆對決高利率」 → 甲骨文單季狂燒 308 億美元資本支出、自由現金流轉負 244 億美元且得靠 1,100 億美元客戶預付與供應商融資撐腰，同一天日本在日銀升息至 1.50% 前夕逆轉通過 10 兆日圓減稅並把日圓逼向 162 紅線，意味高利率環境正大幅提高主權與企業借貸擴建 AI 基建的資金門檻。",
+        "「AI 網攻平民化與主權治理撕裂」 → 利用微軟 IIS 漏洞與 AI 自動化的攻擊已能以 100 倍速度同時穿透 NASA、美國核武實驗室與英國電網，迫使英國在 G20 力推「曼徹斯特公約」全球安全框架、美國銀行業被迫壓縮 4 個月升級加密，但華府拒絕多邊綁定規範且 NSA 延遲揭露密碼研究 6 週，反令盟國與學界陷入防禦資訊不對稱。"
+      ]
+    },
+    digests: [
+      { label: "Nikkei Asia SK 海力士首赴日本宮城建廠", url: "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab" },
+      { label: "CNBC 荷蘭反對美 MATCH 法案與 ASML 衝擊", url: "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html" },
+      { label: "AP News 邁阿密 G20 與美印／美越貿易協定", url: "https://apnews.com/live/trump-g20-politics-news-updates-12-14-2026" },
+      { label: "Reuters AI 網攻橫掃 NASA 與美核能機構", url: "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889" },
+      { label: "Japan Times 日本參院逆轉通過食品減稅法案", url: "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/" },
+      { label: "Oracle Q2 FY27 官方財報與融資結構揭露", url: "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "SK 海力士傳進軍日本宮城建首座後段封測廠；荷蘭總理赴 G20 擋美《MATCH 法案》防 ASML 遭封殺、美參議員逼宮商務部長斷供輝達；台灣三大 ASIC 廠 11 月營收齊創高、OpenAI 急推 GPT-6.3 Astra 與 Skydive",
+        summary: "全球 AI 晶片版圖在過去 24 小時呈現「供應鏈跨海重組」、「美歐日荷管制正面交鋒」與「ASIC 與模型應用加速變現」三大核心動向。日韓合作端，《日本經濟新聞》與中央社 12 月 15 日清晨報導，南韓記憶體巨頭 **SK 海力士**正與日韓政府協調，計畫在**日本宮城縣**興建南韓晶片業者史上首座日本製造基地，鎖定晶圓切割、封裝與測試等**後段製程（back-end）**，投資規模預估達**數千億日圓**，目標 2027 年正式公布計畫並先在東京近郊設立研發據點；選擇宮城主因當地聚集東京威力科創（Tokyo Electron）等設備材料大廠及東北大學研發聚落，先攻後段而非前段晶圓廠則可降低觸動南韓核心技術外洩紅線，惟開工時程仍取決於首爾放行與美方對韓投資施壓的角力。出口管制外交同時在華府與邁阿密引爆衝突：CNBC（12 月 14 日）揭露荷蘭總理 **Rob Jetten** 將於 G20 峰會親自向川普施壓，反對美國國會納入 1.15 兆美元 2027 財年《國防授權法（NDAA, H.R. 11244）》的《**MATCH 法案**》——該案擬強制盟國封殺舊世代微影設備與中國維修服務（中國市場佔 **ASML** 2026 年總淨銷售約 **20%**），荷蘭外交部表態反對美方對歐洲企業施加單邊許可證；不過美國眾議院程序委員會於 12 月 14 日晚間仍以 8–3 黨派投票推進 NDAA 與 FISA 702 拆案送交週二院會規則表決（The Hill 12 月 14 日）。同日《華盛頓郵報》報導由民主黨參議員 **Elizabeth Warren** 領銜的跨黨派議員致函商務部長 **Howard Lutnick**，趕在週四（12/17）參院銀行委員會聽證前要求**立即撤銷輝達（NVIDIA）銷往中國與東南亞的 AI 晶片出口許可**並徹查走私；美國副司法部長 Todd Blanche 向 Fox News 證實針對輝達疑案正展開多項調查，輝達法務長 Tim Teter 亦向國會稱黃仁勳對疑涉美超微共同創辦人廖萬隆（Wally Liaw）的轉運案「非常失望」，其最新 10-Q 並揭露前 9 個月來自台灣總部客戶營收達 **693 億美元**（Q3 前五大直接客戶佔 91%）；中國商務部（MOFCOM）12 月 14 日則強硬回擊將於 12 月 15 日生效的美方量子／低溫／BSPD 新禁令，誓言採取必要反制。產業動能面，TVBS 科技與供應鏈統計顯示，受惠北美雲端大廠自研處理器放量，**台灣三大客製化 AI 晶片（ASIC）廠 11 月營收合計年增 73%、月增 23% 齊創單月歷史新高**——**聯發科**達新台幣 **715.1 億元**（月增 30%、年增 52%，首款 AI 加速器估 Q4 貢獻 25 億美元、2027 年上看 160 億美元）、**世芯-KY** 達 **105.4 億元**（年增 **521%**、連五月創高）、**創意電子**達 **86 億元**（年增 **119%**、連六月創高）；《經濟日報》亦指**台積電計畫於 2027 年 Q1 調漲成熟製程晶圓價約 10%**，**三星**則把 12 層 48GB **HBM4E** 量產提前三個月至明年 **3 月**搶攻輝達 Vera Rubin Ultra 訂單；**IDC 12 月 14 日最新預測**更估 2027 年全球半導體營收將躍升 **65% 至創紀錄的 2.9 兆美元**。模型與平台端，在《華爾街日報》揭露 **OpenAI** 11 月企業營收落後 Q4 目標 42% 且背負 **7,500 億美元**長期算力合約後，OpenAI 火速推出獲早期好評的 **GPT-6.3 Astra**（付費方案額度增為 3 倍）及 12 月 14 日登陸桌面的高速語音操作功能 **Skydive**（宣稱較既有 Voice 快 17 倍、極速每分鐘點擊 300 次，Pro $100/$500 方案週限 5/25 小時）；Perplexity 亦獲輝達參投完成 **350 億美元估值**融資，Anthropic 推出企業版「Auto」模型路由器，英國 CMA 則勒令 Meta 開放 WhatsApp 予競爭對手 AI 代理。",
+        category: "ai_semi",
+        entities: ["SK 海力士（日本宮城首座後段封測廠）", "ASML / 荷蘭總理 Rob Jetten（G20 反制美 MATCH 法案）", "NVIDIA / 美參院逼宮 Lutnick 撤許可 / 台灣 $69.3B 營收", "台灣 ASIC 三雄（聯發科 NT$715.1 億 / 世芯 +521% / 創意 +119%）", "OpenAI（GPT-6.3 Astra / Skydive）/ 台積電成熟製程擬漲 10% / 三星 HBM4E"],
+        analysis: {
+          longTermImpact: "SK 海力士跨海赴日本設先進封測廠，結合台灣 ASIC 廠營收爆發與台積電成熟製程漲價，證明 AI 算力瓶頸正從單純「前段晶圓製造」全面擴散至「HBM 與先進封裝材料聚落＋客製化雲端 ASIC＋周邊電源管理晶片」；同時美國國會藉《MATCH 法案》把單邊出口長臂管轄伸向歐洲 ASML 維修業務與東南亞轉口，正把晶片管制從美中雙邊對抗升級為考驗美歐同盟裂痕的核心地緣爭端。",
+          perspectives: {
+            industry: "對聯發科、世芯-KY 與創意而言，雲端大廠「NVIDIA GPU＋自研 ASIC」雙軌架構已正式進入量產變現期（聯發科估明年 AI 加速器貢獻 160 億美元），惟聯發科與世芯同時點名 IC 載板與先進封裝產能是擴張天花板，迫使設計商預先發債數十億美元鎖料；SK 海力士選在設備材料大廠群聚的宮城設後段廠，則是記憶體廠綁定日本上游供應鏈的關鍵一步。",
+            policy: "荷蘭總理罕見親赴 G20 與川普直球交涉《MATCH 法案》，揭示美國國會「跨黨派國安鷹派立法」與歐洲「反對長臂單邊許可」的結構矛盾；而華府一邊放風與北京在 G20 延長關稅休戰、一邊卻由參議員施壓商務部全面撤銷輝達對中與東南亞許可並讓 BIS 啟動 12 月 15 日量子／BSPD 全球管制，顯示美國行政與立法部門的對中科技政策正出現明顯裂解。",
+            market: "IDC 喊出 2027 年全球晶片營收衝上 2.9 兆美元（+65%），與 Oppenheimer 同日警告半導體類股仍需 3 至 6 個月築底形成強烈反差；OpenAI 即使擁有 7,500 億美元算力長約仍須靠 GPT-6.3 Astra 與 Skydive 挽救企業營收成長，意味市場對算力鏈的定價邏輯已從「資本支出規模」轉向「軟體端真實現金流兌現能力」。"
+          }
+        },
+        sources: [
+          { name: "Nikkei Asia / CNA（12/15 SK 海力士擬於日本宮城建韓廠首座半導體後段封測廠）", url: "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab" },
+          { name: "CNBC（12/14 荷蘭總理 Rob Jetten 擬於 G20 向川普反對影響 ASML 20% 營收的 MATCH 法案）", url: "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html" },
+          { name: "The Washington Post（12/14 跨黨派參議員促商務部長 Lutnick 撤銷輝達銷中與東南亞晶片許可）", url: "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/" },
+          { name: "The Hill（12/14 眾院程序委員會 8-3 通過推進 NDAA 與 FISA 702 拆案表決）", url: "https://thehill.com/homenews/house/6280176-gop-agenda-lame-duck-hurdles/" },
+          { name: "TVBS Tech（12/14 客製化 AI 晶片放量，聯發科、世芯-KY、創意電子 11 月營收同創歷史新高）", url: "https://news.tvbs.com.tw/tech/4065135" },
+          { name: "Semi Doped / AI Pulse（12/14–15 OpenAI 推 GPT-6.3 Astra 與 Skydive、台積電 Q1 擬漲成熟製程 10%、三星 HBM4E 提前）", url: "https://daily.semidoped.com/p/daily-update-december-14th-2026" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "邁阿密 G20 首日直擊：川普稱俄烏「一個巴掌拍不響」遭英德義法聯手圍剿視訊普丁、突拋 12/24–26 聖誕停火與 3,404 人換俘；川普簽美越協定、拍板逾 5,000 億美元美印協議並向習近平提議「美原油輸陸煉製」",
+        summary: "第 21 屆 **G20 領袖峰會** 12 月 14 日在佛州邁阿密川普國家多拉爾高爾夫俱樂部正式揭幕，但這場川普在期中選舉失利（民主黨明年 1 月將接掌參眾兩院）後力圖重振外交聲望的舞台，卻因俄烏主權交鋒、貿易保護主義對立與中東戰火牽制而面臨 **2008 年創會以來首度無法發表聯合宣言**的破局風險（巴西聯手中國抵制美方把關稅政策寫入公報，美方恐僅能發主席國聲明；聯合新聞網 12 月 15 日）。會場最激烈的衝突爆發在俄烏議題：拒絕親赴、改自瓦爾代官邸視訊出席的俄總統**普丁**（外長拉夫羅夫在場），一面盛讚川普與習近平並主張「對俄烏戰爭不是入侵而是民族自決」，一面再度要求烏克蘭「舉行公投或選舉以確認政府合法性」（AFP / AA / Guardian 12 月 14 日）。被排除在受邀名單外的**澤倫斯基**無法發聲，但歐洲領袖集體代打發難——**英國首相 Andy Burnham** 在全會當面痛批普丁發動「非法入侵」，直指俄軍今年戰果微薄卻**過去兩個月死傷達 12 萬人**（逾越戰美軍陣亡總數兩倍；惟其「英國不尋求俄羅斯戰略失敗」措辭亦遭前首相強生與前防相華勒斯痛批軟弱）；**德國總理梅爾茨**揭露俄兵前線平均存活「不到半小時」，**義大利總理梅洛尼**稱俄軍入侵是近年全球成長最大打擊，**法國總統馬克宏**則直言停火後絕不能讓俄方藉東正教聖誕節休整重啟戰火。川普雖以「一個巴掌拍不響」把責任平分給澤倫斯基，卻在會場突然宣布**已促成俄烏 12 月 24 至 26 日「第三段聖誕停火」**（疊加先前達成的 12/31–1/2 新年與 1/6–8 東正教聖誕，合計三段 48 小時非連續停火）以及涵蓋約 **3,404 名戰俘**（雙方各約 1,700 人）的交換協議，更指戰場月均死傷達 2.5 萬至 3.2 萬人（TokenPost / Bloomberg 12 月 14 日）；**澤倫斯基**同日稍晚發表視訊談話承認已就三段節日停火達成政治原則共識，盼數日內敲定涵蓋前線、無人機與飛彈停火的軍事細節（CNN 12 月 14 日）。雙邊交易與大國博弈方面，川普 12 月 14 日在場邊一口氣交出兩張貿易成績單（AP 12 月 14 日）：先與越南國家主席蘇林簽署**美越貿易協議**（含波音客機採購與取消幾乎所有美國商品關稅），隨後宣布與印度總理莫迪拍板規模逾 **5,000 億美元**、含波音採購的**美印貿易協議**，並證實與土耳其就處置俄製 S-400 後重返 **F-35 戰機計畫**達成共識（Newsquawk / Daily Sabah 12 月 14 日）。在週二（12/15）晚間備受矚目的「**川習晚宴**」前，**習近平** 12 月 14 日於 G20 演說強硬抨擊「保護主義」破壞全球經濟新陳代謝並與歐盟執委會主席范德賴恩、德國總理梅爾茨單獨會晤；川普則意外拋出震撼提案，表示正與習近平洽談**自 2025 年 2 月貿易戰中斷以來首度恢復「美國原油出口至中國煉油廠煉製」**（CNA 12 月 15 日），同時雙方預期延續明年 1 月 10 日到期的關稅休戰。亞洲與中東外交亦同步角力：**日本首相高市早苗**在 G20 呼籲國際聯手反制「非市場補貼造成的產能過剩」並反對任何單方面武力改變現狀（暗指台海；AP 12 月 14 日）；受胡塞武裝週末以彈道飛彈與無人機襲擊沙國指標摩天大樓而缺席的**沙國王儲 MBS**，則透過視訊呼籲全球合力保障荷姆茲海峽航行自由；非洲聯盟輪值主席則公開抗議華府把 G20 創始成員**南非**踢出峰會已嚴重損害 G20 正當性。",
+        category: "geopolitics",
+        entities: ["2026 邁阿密 G20 峰會（恐無聯合宣言 / 南非與烏克蘭缺席）", "俄烏三段節日停火（12/24–26 新增）與 3,404 人換俘 / 歐俄交鋒", "川普對習近平提議「美原油輸陸煉製」/ 延 1/10 關稅休戰", "美印（>$500B）與美越貿易協議 / 美土 F-35 協議", "高市早苗（批產能過剩與台海）/ 沙王儲 MBS（荷姆茲航行自由）"],
+        analysis: {
+          longTermImpact: "邁阿密 G20 恐自 2008 年金融海嘯創會以來首度無聯合宣言，象徵 G20 已從「全球多邊經濟協調核心」正式退化為「雙邊交易與陣營喊話的展覽廳」；當川普把烏克蘭與南非排除在門外卻讓普丁視訊登場、轉頭又對越南與印度簽下綁定波音採購的雙邊貿易協定，代表明年接棒 G20 主席國的英國必須在高度碎片化的地緣秩序中重建多邊最低共識。",
+          perspectives: {
+            industry: "美越取消幾近全部美國貨關稅與美印逾 5,000 億美元協議雙雙夾帶波音採購，配合美土 F-35 解凍與川普擬重啟美國原油輸陸煉製，顯見「波音、能源、國防裝備」已成為各國換取華府關稅豁免的標準籌碼；同時美方預告對「產能過剩」的 301 條款聽證將於 1 月 25 日登場，東亞製造業仍須提防 15%–40% 結構性關稅風險。",
+            policy: "歐洲領袖（英德義法）選擇「不退席、當面圍剿視訊普丁」並力爭把聖誕節至東正教聖誕的六天停火延長為實質停戰，但內部在 Burnham「不尋求俄羅斯戰略失敗」的措辭上已現裂痕；而北京一邊靠范德賴恩／梅爾茨會談與「反保護主義」拉攏歐盟與全球南方，一邊保留與川普延長 1 月 10 日關稅休戰及原油煉製交易的彈性，精準卡位美國期中選舉後的權力過渡期。",
+            market: "儘管川普宣布新增 12 月 24–26 日聖誕停火，市場早已看穿「48 小時非連續休戰＋普丁重申基輔選舉門檻」距離永久和平仍有鴻溝，因此並未給予風險資產和平紅利；投資人真正緊盯的是週二晚間川習晚宴是否拍板延長 1/10 關稅休戰，以及 USTR 針對「產能過剩」的 301 關稅細節。"
+          }
+        },
+        sources: [
+          { name: "AP News（12/14 邁阿密 G20 即時戰報：美印＞$500B／美越貿易協定、高市早苗批產能過剩、MBS 護荷姆茲）", url: "https://apnews.com/live/trump-g20-politics-news-updates-12-14-2026" },
+          { name: "The Guardian（12/14 歐陸與英國首相於 G20 當面圍剿視訊普丁；俄軍兩月死傷 12 萬人爭議）", url: "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine" },
+          { name: "CNN（12/14 澤倫斯基證實三段節日停火政治共識已定，待軍事細則敲定）", url: "https://www.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral" },
+          { name: "CNA / Reuters（12/15 川普提議自 2025/2 以來首度恢復美國原油出口中國煉油廠）", url: "https://www.channelnewsasia.com/world/trump-oil-jinping-china-us-deal-g20-6715966" },
+          { name: "Daily Sabah / UDN（12/14–15 G20 恐首見無聯合宣言；美土 F-35 與 TRIPP 走廊進展）", url: "https://www.dailysabah.com/world/americas/trade-tensions-ukraine-divisions-loom-over-g20-summit-in-miami" },
+          { name: "Al Jazeera（12/14 邁阿密 G20 受邀名單改寫與南非抗議峰會正當性）", url: "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "AI 網攻直擊美國核武實驗室與 NASA（波及約 80 聯邦與州政府機構、逾 300 潛在受害者）；英國首相指控俄駭電網並推「曼徹斯特公約」全球 AI 安全協定；逾 200 名密碼學者連署砲轟 OpenAI 與 Anthropic 配合 NSA 秘鎖加密研究 6 週",
+        summary: "AI 代理武器化與「安全資訊該公開還是機密化」的制度衝突在過去 24 小時達到白熱化。《路透》（12 月 14 日）獨家調查揭露，由於兩名駭客不慎將攻擊伺服器日誌暴露在公開網路，資安機構 **SOCRadar、Hudson Rock 與英國 Infrawatch** 聯手揪出一波利用微軟 **IIS（Internet Information Services）**最新漏洞的 **AI 自動化網攻潮**，已直接攻陷美國航太總署（**NASA**，日誌顯示憑證與信箱檔案遭竊）、**美國能源部（DOE）、專利商標局（USPTO）、國家公園管理局**、聯邦法院與肯塔基等州政府，甚至包含掌管核武與超級電腦的**橡樹嶺國家實驗室（Oak Ridge National Laboratory）**及前核試基地**內華達國家安全區（Nevada National Security Site）**在內共約 **80 個聯邦與州地方政府機構**。SOCRadar 執行長 Huzeyfe Onal 警告「**AI 使攻擊者操作速度提升高達 100 倍**」，光是曝光的這兩名操作者所觸及的潛在受害機構即超過 **300 家**（最新更新確認 96 家機構遭程式碼執行、植入 150 個 Webshell），部分資安公司更因案件爆量被迫拒接新客戶。大西洋彼岸同步拉響國安警報：《路透》與《衛報》（12 月 14 日）報導，英國首相 **Andy Burnham** 出席 G20 時首度公開指控**俄羅斯情報機構今年 6 月發動針對英國電網的空前網攻**並宣布制裁，同時他揭露英國 11 月單月網攻已超前半年總和（含癱瘓就業與退休金部），更自曝日前週六晚間接獲美國頂尖 AI 領袖（上月曾通話 Dario Amodei 與 Demis Hassabis）電話警告「**人類歷史上最重大的轉折時刻之一可能在明年最初幾個月到來**」。這通示警促使英國把明年 11 月在曼徹斯特 G20 簽署《**曼徹斯特公約（The Manchester Compact）**》列為 2027 年英國主席國首要任務（主打「全程人類控制、開發透明、獨立驗證、善用 AI」四原則），並獲芬蘭總統 Stubb（直言憂心失控代理在半年內釀成 AI 災難）與新加坡總理黃循財響應，直接對撞川普拒絕「全球主義式 AI 監管框架」的立場。然而在「如何與情報機構共管 AI 發現的系統弱點」上，美國實驗室卻與科學界爆發激烈摩擦：Axios（12 月 14 日）報導，由全球核心加密標準設計者領銜的**逾 200 名密碼學與資安學者**聯署公開信，砲轟 **OpenAI 與 Anthropic** 近期全面封鎖模型用於加密弱點研究的做法。內幕消息證實，兩家實驗室的最新模型發現足以威脅私人通訊、銀行交易與網路流量的密碼破綻後，在美國國安局（**NSA**）協調與安全評估下**將業界通報整整延後約 6 週**（直到 11 月 23 日才聯繫部分外部專家、12 月 2 日才於 Anthropic 總部密晤大型科技廠，白宮與 NSA 亦召開機密簡報並促成多家銀行簽署加速 **4 個月**升級加密之計畫）。Anthropic 執行長 Dario Amodei 於 12 月 13 日《60 分鐘》專訪指「若我們有這項發現，中國實驗室大約只落後 6 個月」；但學者痛批跳過同儕審查與封殺防禦性研究只會造成雙輸，甚至逼迫密碼學者轉用中國模型進行測試、反幫競爭對手調優。",
+        category: "global_tech",
+        entities: ["美國約 80 聯邦與州機構遭 AI 網攻（NASA / DOE / 橡樹嶺 / 內華達核試場）", "微軟 IIS 漏洞（AI 加速攻擊 100 倍 / SOCRadar 追蹤 >300 潛在目標）", "英國首相 Burnham（控俄駭英國電網 / 推 2027 曼徹斯特公約）", "OpenAI & Anthropic × NSA（延遲 6 週揭露加密弱點 / 銀行加速 4 個月升級）", "逾 200 名密碼學者公開信反彈"],
+        analysis: {
+          longTermImpact: "微軟 IIS 漏洞在 AI 代理輔助下數日內穿透 NASA、美國能源部與核武重鎮，與 NSA 壓住 AI 密碼發現長達 6 週才讓銀行趕工 4 個月升級，共同宣告「傳統漏洞修補與標準公開週期（以季或年計）」已經徹底失效；未來企業與國家基礎設施的防禦成敗，將取決於能否把『防禦性 AI 代理＋後量子加密遷移』壓縮到與攻擊方同等級的小時級響應速度。",
+          perspectives: {
+            industry: "資安服務商因 AI 網攻爆量被迫婉拒新客戶，代表傳統以人工 SOC 與規則庫為核心的防護架構已達承載極限；同時從美東政府機構到航空與零售業接連在數週內中招，企業明年勢必被迫把預算大舉轉向自動化修補、網頁伺服器即時微隔離與強制執行 4 個月期加密替換工程。",
+            policy: "英國首相因一通「明年初恐現劇變」的業界電話而在 G20 力推具護欄共識的「曼徹斯特公約」，試圖在川普的「去監管競賽」與中國「反對 AI 鐵幕」之間扮演協調者；但美國本土已先因 NSA 介入 OpenAI／Anthropic 研究權限引爆逾 200 名密碼學家抗議，凸顯『國安機密控管』與『開源社群同儕檢驗』的張力已成 AI 時代最棘手的治理兩難。",
+            market: "在企業連續遭 AI 自動化滲透與美歐監管加速落地的背景下，具備「AI 自治防禦能力、身分特權隔離與後量子密碼（PQC）遷移解決方案」的資安業者將享有比一般軟體股更高的預算剛性；相反地，若《NDAA》納入《Stop CSAM Act》或政府強化對企業伺服器安全紀錄之法定義務，大型平台與雲端軟體商的合規成本將明顯墊高。"
+          }
+        },
+        sources: [
+          { name: "Reuters（12/14 獨家：AI 網攻藉微軟 IIS 漏洞滲透 NASA、能源部、橡樹嶺等約 80 美政府機構）", url: "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/" },
+          { name: "Investing.com / Reuters（12/14 獨家全文：AI 助駭客提速百倍、Hudson Rock 與 SOCRadar 揭逾 300 潛在目標）", url: "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889" },
+          { name: "Reuters（12/14 英國首相 Burnham 接神秘電話警示後推「曼徹斯特公約」全球 AI 協定）", url: "https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805" },
+          { name: "The Guardian（12/14 Burnham 於 G20 指控俄情報局駭英國電網並爭取 2027 曼徹斯特 AI 協議）", url: "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety" },
+          { name: "Axios（12/14 逾 200 名密碼學者連署抗議 OpenAI／Anthropic 配合 NSA 延遲揭露加密弱點 6 週）", url: "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "日本參院「47 年首見翻案」126：117 通過史上首次食品消費稅降稅（8%→1%）；美股開高殺低（S&P -1.15%）、美元衝 21 個月新高逼近 162 日圓干預紅線；甲骨文 Q2 雲基建飆 146% 卻因單季燒光 244 億美元自由現金流與 RPO 縮水受檢驗",
+        summary: "「財政擴張與高利率衝突」以及「AI 巨頭的現金流極限」成為過去 24 小時全球金融市場定價的兩大核心軸線。東京政經端出現歷史性逆轉：在執政聯盟於參議院尚差 4 席過半、且該案上週五剛遭特別委員會否決的不利局面下，自民黨與日本維新會成功拉攏日本保守黨（2 席）與 5 名無黨籍議員，於 12 月 14 日下午參院全體會議以 **126 票贊成、117 票反對**強勢翻案過關——寫下日本國會 **1979 年來相隔 47 年首見委員會否決後院會逆轉通過**的紀錄，更成為日本自 **1989 年開徵消費稅 37 年以來史上首度調降稅率**（參議院官方紀錄 / NHK / Japan Times 12 月 14 日）。法案將於 **2027 年 4 月起兩年內把食品與非酒精飲料消費稅由 8% 降至 1%**，並搭配每年 **6,000 億日圓**現金補助（惠及約 3,400 萬名勞動者，佔在職人口六成）及年 **3,000 億日圓**小農與餐飲業補貼；但兩年合計高達 **10 兆日圓（約 619 億美元，年減收約 4–4.3 兆日圓）**的財源至今僅由首相高市早苗與財相片山皋月承諾「不發赤字國債、靠日版 DOGE 追回逾 1 兆日圓非稅收入與外匯特會盈餘」，引發經團聯（Keidanren）與債市對財政紀律的嚴密盯梢。在週五（12/18）日銀幾乎鎖定升息 1 碼至 **1.50%** 的前夕，匯市上演「短觀創 1991 年新高仍壓不住日圓走貶」的矛盾戲碼：**美元指數（DXY）12 月 14 日勁揚 0.40% 至 105.91–105.92 的 21 個月新高**、歐元跌至 1.0744（20 個月低）、**美元兌日圓飆抵 161.80–161.83**，直逼日本財務省近幾日頻頻發聲警戒的 **162 實質干預防線**。股市方面，亞股週一受日銀短觀激勵走高（**日經 225 收漲 1.94% 報 58,683.56 點**），但美股卻上演開高殺低戲碼——早盤 Nasdaq 一度衝高 1.4%、S&P 一度漲 0.9%，隨後在「美參議員促撤銷輝達對中／東南亞出口許可」與利率憂慮衝擊下反轉走低，終場 **S&P 500 跌 1.15% 收 6,984.58 點**（12 月累計 -4.4%）、**道瓊跌 494.33 點（-1.01%）收 48,499.55 點**、**那指跌 1.18% 收 23,308.75 點**、**VIX 躍升至 24.61–24.93**、黃金回落至 $3,686、比特幣挫至 $46,197，**美 10 年期公債殖利率報 4.85%–4.90%**（2 年期 4.775% 與 10 年期利差縮至兩年最窄）。盤後登場的本週 AI 基建首張期末考卷——**甲骨文（ORCL）Q2 FY27 財報**（PR Newswire / Every Megawatt 12 月 14 日）呈現極度撕裂的成績單：營收年增 **38% 至 220.9 億美元**（勝預期 213.2 億）、Non-GAAP EPS **$2.04**（勝預期 $1.89）、**OCI 雲端基礎設施營收暴增 146% 至 100 億美元**並提前完成德州 Abilene 吉瓦級 AI 資料中心園區，帶動盤後股價一度漲 4.3%–6% 後收斂至約 +1.4%（$99.98，常規盤收 $98.60）；但華爾街放大檢視資產負債表與現金消耗：**單季資本支出飆上 308 億美元、自由現金流（FCF）大虧 244 億美元**（等同每創造 1 美元營收即燒掉 1.10 美元現金），且雖新簽 420 億美元 Google、Meta 等雲端大單，**剩餘履約義務（RPO）卻季減 260 億美元降至 6,380 億美元**（低於上季 6,640 億與市場預期 6,809–6,918 億，CFO 歸因於營收轉認列與移除部分受美國 AI 算力臨時出口新規影響的合約）；甲骨文同時強調已完成 200 億美元股債籌資、並手握 **1,100 億美元以上**客戶預付（$40B）、客戶自備硬體（$45B）與供應商融資（$25B），預期 2H FY28 自由現金流才將轉正。",
+        category: "macro",
+        entities: ["日本參院 126:117 通過食品消費稅降稅（8%→1% / 兩年 ¥10T）", "匯市壓力（DXY 105.92 創 21 月高 / USD/JPY 161.8 逼 162 紅線 / 週五 BoJ 估升至 1.50%）", "美股翻黑（S&P -1.15% 收 6,984.58 / 2Y-10Y 利差創兩年最窄）", "甲骨文 ORCL Q2 FY27（OCI +146% / Capex $30.8B / FCF -$24.4B / RPO 降至 $638B）", "本週超級央行週（12/17–18 台、歐、英、日央行決議）"],
+        analysis: {
+          longTermImpact: "甲骨文 Q2 財報把全球 AI 基礎建設的定價邏輯推入新階段：即使雲端基礎設施年增高達 146%，只要自由現金流單季虧損擴大至 244 億美元、且出口管制新規開始侵蝕積壓訂單（RPO 季減 260 億美元），資本市場就不再只為『訂單規模』買單，而是嚴苛計算『每度電與每筆預付款的回本週期』；而日本在未明訂常設財源下強行通過 10 兆日圓消費稅降稅，更預告全球公債市場將對缺乏財政紀律的政府開出更高期限溢價。",
+          perspectives: {
+            industry: "甲骨文透過「客戶預付款 400 億＋客戶自備硬體（BYOH）450 億＋供應商融資 250 億」將自身前期現金需求壓低一半，這套『把重資產分攤給客戶與晶片供應商』的金融工程，預料將成為 2027 年二線雲端商擴建吉瓦級資料中心的標準範本——但前提是 OpenAI、Meta 等終端大客戶的商業變現不能失速。",
+            policy: "日本史上首度調降消費稅雖為高市早苗兌現民生承諾並替 2027 年家庭提供通膨緩衝，卻在執行前先製造「2027 年 4 月前延後消費、2029 年恢復 8% 前搶購」的總經波動，也讓日銀在週五升息至 1.50% 後更難精準判讀核心物價走勢；本週接連登場的 ECB、BoE、台灣央行與 BoJ 決議勢必全面面臨財政與抗通膨兩難。",
+            market: "在美國 2 年／10 年期公債殖利率利差縮至兩年最窄、VIX 站上 24.6 之上、且美元指數強攻 105.92 之際，日圓 162 關卡與本週四至五的四大央行前瞻指引已成跨年最大波動引信；若週五日銀升息至 1.50% 卻對明年 1 月進一步升息語帶保留，小心外匯市場重演劇烈跳空干預行情。"
+          }
+        },
+        sources: [
+          { name: "日本參議院官方投票紀錄（12/14 第 222 回國會食品消費稅減稅法案 126:117 通過明細）", url: "https://www.sangiin.go.jp/japanese/touhyoulist/222/222-1214-v001.htm" },
+          { name: "The Japan Times / NHK（12/14 47 年首見院會翻案！日本國會通過 1989 年來首次食品消費稅降稅）", url: "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/" },
+          { name: "CNBC（12/14 美股週一開高殺低、2Y-10Y 美債利差創兩年最窄）", url: "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html" },
+          { name: "PR Newswire / Oracle（12/14 甲骨文 Q2 FY27 財報全文：OCI +146%、$110B 融資緩衝與 FY30 目標）", url: "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html" },
+          { name: "Every Megawatt（12/14 深度拆解甲骨文 Q2 財報：RPO 縮水 $26B 至 $638B 與 -$24.4B 現金流壓力）", url: "https://everymegawatt.com/oracle-q2-fy27-earnings-rpo-638b-fcf-burn" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "荷姆茲海峽油輪遭「不明拋射物」擊中起火（UKMTO 證實）、OPEC 揭沙國 11 月油井減產逾 10% 仍壓不住過剩陰霾（布蘭特平盤 $84.77）；川普 G20 簽署環評審批鬆綁擬解鎖 2 兆美元投資；葡萄牙 11 月綠電佔比衝破 76.9% 居歐盟第四",
+        summary: "全球能源與氣候系統過去 24 小時在「中東海運實質遇襲 vs 明年原油過剩預期」及「美國化石基建大鬆綁 vs 歐亞高速電氣化」的強烈反差中前行。中東航道方面，繼伊朗革命衛隊海軍宣稱週日有 5 艘油輪觸水雷起火（週一再宣稱新增 3 至 4 艘）遭美軍中央司令部（CENTCOM）駁斥後，**英國海上貿易行動辦公室（UKMTO）證實 GMT 12 月 14 日 00:05 確有一艘剛駛離荷姆茲海峽的油輪在阿曼利馬（Limah）東北方 11 海里處遭「不明拋射物」擊中引發船上火警**（所幸無人員傷亡；FXStreet / Global Macro Daily 12 月 14 日）；同日伊朗官媒稱已襲擊科威特阿里薩勒姆空軍基地的美軍無人機通訊中心，胡塞武裝週末亦宣稱攻擊沙國吉達港與東西輸油管線泵站。同日出爐的 **OPEC 12 月月報**揭露荷姆茲封鎖衝擊實體供應的嚴峻程度（DTN / Reuters 12 月 14 日）：受連續兩個月油輪遇襲影響，全球最大出口國**沙烏地阿拉伯 11 月直報油井產量較 10 月驟減逾 10%**（由 1,056 萬桶／日降至 930 萬桶／日，市場供應量維持 953 萬桶／日）；然而次級來源顯示 OPEC+ 總產量仍月增 11 萬桶／日至 4,145 萬桶／日，且 OPEC **下修 2026 年全球石油需求成長預期**，加上美國眾院通過限縮伊朗戰爭權限決議與以色列艾森科特新聯合政府上任降溫地緣風險，導致 **12 月 14 日紐約原油幾乎完全無視中東戰火：ICE 2 月布蘭特原油平盤收報 $84.77 美元（持平或 +1 美分）、NYMEX 1 月 WTI 僅小漲 $0.32（+0.41%）收 $77.52 美元**，依然徘徊在上週暴跌逾 7% 後的四個月低谷（Kpler 統計 12 月荷姆茲流量已由戰前 1,350 萬桶／日降至 1,050 萬桶／日，WTI 投機資金維持淨空單）。能源轉型與氣候政策則走向兩極化：於邁阿密 G20 期間，**川普**（TokenPost / Bloomberg 12 月 14 日）宣布已簽署重大能源與基建**環評審批改革**，宣稱將把大型專案核准週期從約 **10 年壓縮至數個月**、解鎖至少 **2 兆美元**新投資，並拋出與中國協商「美國原油輸陸煉製」之構想；與此同時歐洲與亞洲持續加速擺脫化石燃料依賴——**葡萄牙再生能源協會（APREN）12 月 14 日最新月報**顯示，葡萄牙本土 **11 月再生能源發電佔比衝上 76.9%**（風電 38.9%、水力 25.1%、太陽能 7.8%、生質能 5.1%，累計今年前 11 月佔比達 73.7%、高居歐洲第四，僅次於挪威 97.7%、丹麥 95.5% 與奧地利 77.8%），11 月單月即有 **105 小時達成 100% 綠電供電**，並替國家省下 1.893 億歐元天然氣與 8,540 萬歐元電力進口帳單（Euronews 12 月 14 日）。中國官方媒體同日亦引述英國 Wood Mackenzie 研究指出，中國掌握全球逾 **80% 風機、太陽能板與儲能電池產能**（前 10 月全中國發電裝機達 41.6 億千瓦、其中風光突破 20 億千瓦），若全球脫碳排除中國供應鏈，至 2050 年能源轉型資本支出將額外暴增 **6 兆美元**（China Daily 12 月 14 日）。",
+        category: "climate_energy",
+        entities: ["荷姆茲油輪遭不明拋射物擊中（UKMTO 證實）/ OPEC 月報沙國 11 月減產 >10%", "油價守四個月低谷（布蘭特 $84.77 平盤 / WTI $77.52）", "川普 G20 簽署環評審批改革（縮至數月 / 擬解鎖 $2T）", "葡萄牙 11 月綠電佔比 76.9%（居歐盟第四 / 105 小時純綠電）", "Wood Mackenzie 估排除中國清潔供應鏈將增 $6T 成本"],
+        analysis: {
+          longTermImpact: "荷姆茲海峽實彈襲擊與沙國減產逾 10% 竟連 $85 布蘭特都推不上去，反映市場已經定價『非 OPEC 產能擴張＋電動化與高利率壓抑需求＋2027 年供給過剩』的結構性壓制；更深遠的是，當美國藉 10 年審批縮短為數個月大開傳統能源與 AI 電廠綠燈、歐洲與亞洲卻靠高滲透綠電把天然氣帳單砍掉數億歐元，全球能源體系正正式裂解為『美式低價化石＋本土電網鬆綁』與『歐亞電氣化＋中國製造供應鏈』兩套平行架構。",
+          perspectives: {
+            industry: "葡萄牙前 11 月靠風水光電省下近 2.75 億歐元氣電進口、搭配德國本週推動把太陽能補貼轉為雙向差價合約（CfD）與強制輸電線路投資，代表歐洲綠能產業已跨越「無條件固定補貼」階段，轉入「與儲能、電網容量深度綁定的市場化競爭」；對傳統航運與煉油商而言，一旦美中原油煉製協議落地且油輪運價自 10 月高點回落，亞太煉油利潤結構將面臨重組。",
+            policy: "川普在 G20 一邊祭出號稱解鎖 2 兆美元的環評鬆綁、一邊拋出把美國原油賣給中國煉製，顯示華府的能源戰略徹底以「壓低美國選民油價與重塑貿易籌碼」為優先，完全拋棄多邊減碳共識；相反地，面對美方明年擬對進口電池與儲能加徵 232 關稅，歐洲與東南亞更難割捨成本低廉且佔全球 80% 產能的中國光儲供應鏈。",
+            market: "原油市場目前呈現罕見的「地緣衝突高發但價格低波動」背離格局（WTI 投機淨空單與 $77–$85 區間僵持），主因中東政治降溫預期與 2027 年過剩共識壓過短線遇襲新聞；然而考量美國 SPR 處於低位且荷姆茲通行量已比戰前縮水約 22%（10.5 vs 13.5 mb/d），若中東航道出現大型油輪沉沒或沙國管線長期停擺，空頭回補力道仍不容低估。"
+          }
+        },
+        sources: [
+          { name: "CNBC / Reuters（12/14 沙國 11 月減產逾 10%、荷姆茲緊張下油價僅微幅脫離四個月低點）", url: "https://www.cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html" },
+          { name: "DTN / OPEC（12/14 紐約原油結算：布蘭特平盤 $84.77、WTI $77.52 與 OPEC 月報完整數據）", url: "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/14/oil-steady-hormuz-tensions-offset" },
+          { name: "FXStreet / UKMTO（12/14 UKMTO 證實阿曼外海油輪遭不明拋射物擊中起火）", url: "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228" },
+          { name: "TokenPost / Bloomberg（12/14 川普於 G20 宣布簽署審批改革壓縮核准至數月、擬解鎖 $2T 專案）", url: "https://www.tokenpost.com/news/business/74817" },
+          { name: "Euronews / APREN（12/14 葡萄牙 11 月綠電佔比 76.9% 居歐盟第四，105 小時 100% 再生供電）", url: "https://www.euronews.com/2026/12/14/portugal-generates-over-75-of-november-electricity-from-renewable-sources" },
+          { name: "China Daily / Wood Mackenzie（12/14 中國佔全球光風儲產能逾 80%，排除將增 $6T 轉型成本）", url: "https://www.chinadaily.com.cn/a/202612/14/WS6b1f2c30e4b03ebf851a1f31.html" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-14-AI",
+    weekday: "週一 (X/AI)",
+    window: "12/13 – 12/14",
+    headline: "MIT 學者以五套獨立核心驗證 OpenAI Lean 4 數學證明、中國實驗室延後旗艦開源權重、Claude Code 年化營收破 25 億美元與 Superpowers 外掛實測翻車。",
+    digests: [
+      { label: "MIT Math (Sutherland)", url: "https://math.mit.edu/~drew/erh/" },
+      { label: "explainx.ai 12/13", url: "https://explainx.ai/catch-up-on-ai/2026-12-13" },
+      { label: "AI Weekly In the Wild", url: "https://aiweekly.co/editors-blog/in-the-wild-2026-12-13" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "MIT 數學家 Andrew Sutherland 獨立驗證 OpenAI ERH 與 Schanuel 猜想 Lean 4 證明",
+        summary: "麻省理工學院數學家 Andrew Sutherland 在 192 核心 AWS 沙盒主機（AMD EPYC 9R45）搭配 Claude Code，針對 OpenAI 釋出的 openai/math Lean 4 證明（v4.34.1、Mathlib d13f23b7）執行獨立查核：ERH 證明（199,784 行、1,081 模組）於 210 秒編譯完成並在 23 分鐘內通過 leanchecker、lean4lean、con-leche、con-ron 與 nanoda 五套獨立核心，僅使用三項標準公理且無任何 sorry 佔位符；Schanuel 猜想證明（1,410,020 行）亦在 2 小時 20 分通過全部 9 項檢查，惟形式化命題是否完全等價於原猜想仍待人類專家審閱。",
+        category: "models",
+        entities: ["OpenAI", "Anthropic", "Open Source"],
+        sources: [
+          { name: "MIT Math", url: "https://math.mit.edu/~drew/erh/" },
+          { name: "CodeSource", url: "https://codesource.io/blog/openai-extended-riemann-hypothesis-lean-4-verification-audit" },
+          { name: "Maccus", url: "https://maccus.fr/en/openai-riemann-lean-checks/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "中國開源權重策略轉向：旗艦模型延遲 10 天至 3.5 週釋出並收緊授權條款",
+        summary: "Artificial Analysis 追蹤與 explainx.ai 查證顯示，相較一年前中國領先實驗室多在首日即同步開源權重，如今旗艦模型普遍於 API 上線後延遲 10 天至 3.5 週才釋出權重並收緊授權條款（如 Kimi K3.1 Pro 延遲約 12 天、MiniMax M4 先上線 API 而權重待釋、Qwen4 Max 則維持閉源旗艦），僅 DeepSeek V4.1 Flash 屬例外。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "explainx.ai (Chinese Open Weights)", url: "https://explainx.ai/blog/chinese-ai-labs-delay-open-weights-flagships-license-shift-claimed-vs-verified-december-2026" },
+          { name: "explainx.ai 12/13", url: "https://explainx.ai/catch-up-on-ai/2026-12-13" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "習近平示警 AI 投資泡沫與盲目搶進，中國網路巨頭擬投入 3,430 億美元算力",
+        summary: "AI Weekly 與 explainx.ai 追蹤指出，在中國大型網路企業規劃投入高達 3,430 億美元（$343B）於 AI 基礎建設與算力之際，習近平公開示警須防範盲目跟風與 AI 投資泡沫風險；同時《學習時報》亦揭露中國部分 AI 算力中心閒置率高達 71.4%，引發社群對算力結構性過剩的討論。",
+        category: "biz",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly Alerts", url: "https://aiweekly.co/alerts/xi-flags-ai-bust-risk-as-chinas-internet-firms-plan-343b" },
+          { name: "explainx.ai Blog", url: "https://explainx.ai/blog" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "「Superpowers」編碼代理外掛實測翻車：Codex Sol 解題率下滑且成本暴增 3 倍",
+        summary: "一項針對 42 個真實程式開發問題的實測顯示，為編碼代理加掛熱門的 Superpowers plugin 後，OpenAI Codex Sol 的解題通過率反而從 65.5% 降至 54.8%，中位數執行成本更從 $0.75 美元暴增三倍至 $2.19 美元；相對地，較小型的 Luna 模型在該外掛輔助下表現有所提升，顯示提示詞外掛對不同模型的邊際效益差異極大。",
+        category: "agents",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "explainx.ai 12/13", url: "https://explainx.ai/catch-up-on-ai/2026-12-13" },
+          { name: "explainx.ai News", url: "https://explainx.ai/news" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "「LLM Wiki」成 Claude Code 代理長期記憶熱門架構，主打純 Markdown 分層載入",
+        summary: "開發者社群 12 月 13 日熱議名為 LLM Wiki（搭配 memory.md 與 soul.md）的代理記憶設計：透過純 Markdown 資料夾搭配索引檔、實體狀態與日誌頁、Hook 自動載入的核心檔案與每日摘要，讓 Claude Code 在每次對話僅載入高度相關的脈絡，解決長週期任務的記憶膨脹與上下文遺忘問題。",
+        category: "agents",
+        entities: ["Anthropic", "Open Source"],
+        sources: [
+          { name: "Goremy AI", url: "https://goremy.ai/blog/articles/llm-wiki-memory-claude-code-agent" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "裝置端本地 AI 與 AI 短劇 App 衝上排行榜，Claude Code 年化營收突破 25 億美元",
+        summary: "AI Weekly 觀察報告顯示消費級 AI 應用出現兩大趨勢：主打裝置端推論的本地應用 Private LLM - Local AI Chat（排名升 12 名）與 Conduit: Open WebUI & AI（升 3 名）在應用程式榜單快速竄升，AI 生成微短劇平台 VibeShort 與 FlickReels 亦打入娛樂榜；開發者端，Anthropic 的終端機編碼工具 Claude Code 年化營收（run-rate）已達 25 億美元。",
+        category: "biz",
+        entities: ["Anthropic", "Open Source"],
+        sources: [
+          { name: "AI Weekly In the Wild", url: "https://aiweekly.co/editors-blog/in-the-wild-2026-12-13" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Sierra Club 要求路易斯安那州重審 Meta Hyperion 資料中心 7 座燃氣電廠",
+        summary: "環保組織 Sierra Club 正式向路易斯安那州監管機關遞交請願，要求重開 Entergy 為 Meta Hyperion 資料中心興建 7 座燃氣電廠的審查紀錄，主張美國新通過的 BAAJA 法案禁止將資料中心供電成本轉嫁給一般民生用戶；該案預定於 12 月 16 日進行表決。",
+        category: "infra",
+        entities: ["Meta"],
+        sources: [
+          { name: "explainx.ai 12/13", url: "https://explainx.ai/catch-up-on-ai/2026-12-13" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "美國副總統 JD Vance 警告 G20 企業領袖：須透過員工持股與加薪分享 AI 生產力紅利",
+        summary: "美國副總統 JD Vance 向出席 G20 場合的企業執行長們公開示警，AI 帶動的生產力躍升必須透過實質加薪與員工持股（worker stock ownership）回饋給勞工，否則美國社會將面臨劇烈的民意反彈甚至引爆 AI 社會動盪。",
+        category: "policy",
+        entities: [],
+        sources: [
+          { name: "explainx.ai 12/13", url: "https://explainx.ai/catch-up-on-ai/2026-12-13" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "澳洲學者與總理點名 PentestGPT 與 Artex：AI 自主滲透工具已達專業級且成本商品化",
+        summary: "格里菲斯大學（Griffith University）學者 Yi Liu 向 ABC 指出，開源與自動化工具 PentestGPT 尋找與利用漏洞的能力已比肩專業滲透測試工程師，而推出僅半年的防禦性工具 Artex 亦迅速遭駭客反制武器化，將大型企業網攻時間壓縮至數分鐘內；澳洲總理艾班尼斯亦將近期網攻激增歸因於 AI 快速演進。",
+        category: "policy",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly Alerts", url: "https://aiweekly.co/alerts/albanese-ties-cyber-attack-surge-to-rapid-ai-development" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "加密學者公開信連署突破百人，促 OpenAI 與 Anthropic 有條件開放防禦性破密研究",
+        summary: "針對 OpenAI 與 Anthropic 收緊密碼分析研究存取權限一事，發起於 cryptography-letter.ai 的公開信連署人數在 12 月 13 日已突破 100 名大學教授與研究科學家（另含數十位業界研究員與博碩士學者），呼籲兩大實驗室在窄幅安全護欄下提供防禦性密碼學研究用的受控模型存取；目前兩家實驗室尚未公開回應。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic"],
+        sources: [
+          { name: "explainx.ai (Cryptography Open Letter)", url: "https://explainx.ai/blog/cryptography-researchers-open-letter-openai-anthropic-controlled-access-december-2026" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-14",
     weekday: "週一",
     window: "12/13 – 12/14（過去 24 小時）",
