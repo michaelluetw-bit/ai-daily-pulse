@@ -3,6 +3,272 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-16",
+    weekday: "週三",
+    window: "12/15 – 12/16（過去 24 小時）",
+    format: "deep-brief",
+    headline: "輝達突停四款合規 AI 晶片銷中、取消 350 億美元 RTX Pro 5500 試出貨且市值跌破 3 兆美元腰斬，德州州長證實台積電選定布拉索斯郡投資 226 億美元設先進廠（台股險守 2,000 元）；川普 G20 拒絕全球 AI 監管、美眾院推開源 AI 下載實名制與歐盟指定 AWS／Azure 為雲端守門人並放行特斯拉輔助駕駛；邁阿密 G20 首發刪除氣候與烏戰的《多拉爾宣言》遭巴西拒簽、川習晚宴無重大突破且川普擬見以總理定奪對伊路線；美國 11 月核心 PPI 飆 +0.4% 創預期兩倍，道瓊暴跌 786 點抹光全年漲幅；BP 大逆轉將全球油氣需求見頂延至 2035 年，布蘭特原油卻無視荷姆茲與巴斯拉遇襲跌至四個月新低 $83.17。",
+    overview: {
+      summary: "過去 24 小時全球科技、地緣秩序與總經能源同時經歷「供應鏈合規劇震、多邊規範去中心化與高利率估值重算」的交叉衝擊。AI 與半導體端，路透與《The Information》揭露輝達（NVIDIA）已通知中國客戶暫停出貨 L20、RTX Pro 5000 與 RTX Pro 6000D 等四款原符合美國出口管制規定的 AI 晶片，並取消字節跳動、阿里與騰訊已訂逾 350 億美元的 RTX Pro 5500 年底試出貨；疊加國會與司法部對新加坡 Megaspeed 案的深查，輝達週二（12/15）續挫 3.6% 收 $119.18 美元，市值蒸發約 2.9 兆美元跌破 3 兆大關（較 10 月高點腰斬 50.2%）。反觀晶圓與微影前沿持續推進：德州州長艾波特（Greg Abbott）宣布台積電已選定布拉索斯郡推進 226 億美元 2 奈米級以上新廠址評估，imec、三星與 ASML 亦於 IEDM 2026 發表 High-NA EUV 18 奈米間距零缺陷曲線互連，惟台積電台股週二受晶片禁令陰霾拖累盤中破 2,000 元大關、終場僅險守 NT$2,000（台股大跌 926 點）。全球科技治理方面，川普於 G20 明確拒絕「全球主義式超智慧監管」並把美中 AI 護欄押注於與習近平的雙邊博弈，美國國會同步推出點名 GitHub 與 Hugging Face 的《TRACE 法案》擬對開源模型下載實施實名查驗；日本政府則與 OpenAI 簽署資安備忘錄，Cloudflare 簽下 7 年逾 86 億美元 AI CPU 基建長約；歐盟同日兩路出擊，既投票放行特斯拉「輔助駕駛（Tesla Assisted Driving）」全歐上路，也依 DMA 指定 AWS 與 Microsoft Azure 為「雲端守門人」。地緣政治端，邁阿密 G20 閉幕發布《多拉爾宣言》，在 19 國及 17 客國背書下近 20 年首見隻字未提氣候變遷且隻字不提烏克蘭戰爭，引來巴西與南非拒簽並拒絕承認其為領袖共同公報；備受矚目的川習今年第四度面對面晚宴落幕未見重大突破，美貿易代表 Greer 證實明年 1/10 到期的關稅休戰將會延長但暫無公告，而川普一方面公開指責澤倫斯基「不想簽和約」、一方面預告下週將於海湖莊園會晤以色列新任總理艾森科特決斷對伊朗路線。總經與金融市場方面，美國 11 月整體 PPI 雖受油價拖累五個月來首度月減 0.1%（年增 5.7%），但核心 PPI 月增 0.4% 達預期兩倍（年增 4.9%），配合紐約聯準銀行總裁威廉斯放鷹、CME FedWatch 押注 1 月升息機率衝上 82.7%，徹底澆熄甲骨文（ORCL +9.9%）早盤點燃的多頭火種——道瓊暴跌 786.04 點（-1.62%）抹去今年全數漲幅、S&P 500 收 6,893.46 點創 4 月來新低、那指亦跌破平盤。能源與氣候領域，BP 新任執行長 Meg O'Neill 於紐約投資人日正式推翻舊版轉型預測，將全球油氣需求見頂時程從 2030 年大幅延後至 2035 年以押注 AI 資料中心用能，但原油市場卻因 2027 年過剩共識與川普拋出「美原油輸陸煉製」及阿拉斯加 LNG 構想，無視卡達 LNG 船與巴斯拉、利雅德遇襲消息而急挫近 2%（布蘭特 $83.17、WTI $76.08 雙創四個月新低）。",
+      keyMetrics: [
+        { label: "輝達股價與市值 / 台積電德州新廠與收盤", value: "NVDA $119.18 (-3.6%・較高點 -50.2%) / TSMC 德州 $22.6B・台股 NT$2,000 (-2.44%)", note: "輝達市值降至 $2.86T（遠期 P/E <8 倍）；加權指數 12/15 重挫 926.11 點收 36,102.06 點" },
+        { label: "美國 11 月 PPI / 美股四大指數 12/15 收盤", value: "整體 -0.1% (YoY 5.7%)・核心 +0.4% (YoY 4.9%) / S&P 6,893.46 (-1.30%)", note: "道瓊跌 786.04 點收 47,713.51（年線翻負）；那指 23,106.43 (-0.87%)；CME 1 月升息機率 82.7%" },
+        { label: "美債殖利率與匯市 / 原油結算", value: "10 年債 4.83%–4.84% / DXY ~105.9・USD/JPY ~161.8 / 布蘭特 $83.17 (-1.9%)", note: "WTI 跌 $1.44 收 $76.08（與布蘭特雙創 4 個月低）；2Y–10Y 利差縮至 2024 年 12 月以來最窄" },
+        { label: "G20《多拉爾宣言》/ 歐洲數位執法", value: "19 成員支持・巴西與南非拒簽 / 歐盟放行 Tesla・DMA 納管 AWS／Azure", note: "宣言近 20 年首刪氣候變遷且不提烏戰；Cloudflare 簽 7 年 >$8.6B AI 算力長約（股價 +5.2%）" },
+        { label: "BP 2035 達峰修正 / IEA 2026 需求預測", value: "BP 延後油氣達峰至 2035（產量年增 2%）/ IEA 估 2026 油需 -2.7 mb/d", note: "荷姆茲戰事迄今累計損及波斯灣 28 億桶原油與 600 億立方公尺天然氣，美加奈 LNG 填補多數缺口" }
+      ],
+      crossLinks: [
+        "「美中科技脫鉤從禁售高階晶片外溢到合規產品自斷」 → 輝達被迫主動喊停 L20、RTX Pro 5000/6000D 與 350 億美元級 RTX Pro 5500 中國訂單，疊加美國國會研擬要求 GitHub／Hugging Face 下載 AI 模型實名查驗，顯示政治合規風險已開始吞噬科技巨頭原本「合規區間內商業最大化」的灰色緩衝帶。",
+        "「G20 放棄多邊氣候與 AI 共識」直接呼應「BP 把油氣見頂推遲至 2035 年」 → 邁阿密《多拉爾宣言》近二十年首度拿掉氣候變遷、強調各國主權決定能源配比與超級智慧監管；同一天 BP 宣布因 AI 資料中心用電與塑膠需求把油氣需求峰值延後五年並加碼上游資本開支，政策與大型油企正同步對高耗能現實低頭。",
+        "「實體高核心通膨」壓垮「雲端 AI 基建財報行情」 → 即使甲骨文繳出 +9.9% 漲幅與 420 億美元 Google／Meta 大單、Cloudflare 簽下 86 億美元長約，但 11 月核心 PPI +0.4% 把元月聯準會升息機率推上 82.7%，迫使市場將高利率下的資本支出風險重新計價並拖累美台半導體估值。"
+      ]
+    },
+    digests: [
+      { label: "Reuters 輝達急停四款合規 AI 晶片銷中", url: "https://www.tbsnews.net/worldbiz/usa/nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-1633766" },
+      { label: "經濟日報 台積電德州 226 億美元新廠選址與台股", url: "https://money.udn.com/money/story/5599/9942630" },
+      { label: "Daily Sabah G20《多拉爾宣言》首刪氣候與烏戰", url: "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news" },
+      { label: "Straits Times 邁阿密 G20 閉幕與川習晚宴盤點", url: "https://www.straitstimes.com/world/united-states/g20-takeaways-a-boost-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai" },
+      { label: "經濟日報 美股收盤道瓊抹光今年漲幅", url: "https://money.udn.com/money/story/123398/9942604" },
+      { label: "The Guardian BP 延後油氣需求見頂至 2035 年", url: "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "輝達突停四款「合規」AI 晶片銷中並取消 350 億美元 RTX Pro 5500 年底試出貨，股價較高點腰斬市值破 3 兆防線；德州州長證實台積電選定布拉索斯郡投資 226 億美元設先進廠，imec／三星／ASML 發表 High-NA EUV 零缺陷埃米互連",
+        summary: "全球 AI 晶片供應鏈過去 24 小時出現「美國龍頭策略自宮避險、台灣晶圓廠加碼德州深耕、歐洲前瞻微影技術突破」的劇烈分化。路透與《The Information》（12 月 15 日）引述知情人士報導，長期在美國出口管制紅線內極大化對中營收的**輝達（NVIDIA）**出現重大策略轉向，已通知中國客戶**暫停出貨 L20、RTX Pro 5000 與 RTX Pro 6000D 等四款原符合美國管制規定的 AI 晶片**，並**取消原定 12 月啟動的全新 RTX Pro 5500 小批量試出貨計畫**（字節跳動、阿里巴巴與騰訊先前已合計下訂逾 **300 萬張** RTX Pro 5500、按標價計算總值超過 **350 億美元**，原擬 2027 年 Q1 商轉）。輝達截至今年 10 月 25 日止季度來自中國大陸與香港總部客戶的營收甫從去年同期 29.7 億美元躍增至 **110.5 億美元**，但隨著美國國會兩黨議員連日施壓商務部撤銷許可，加上執行長黃仁勳與前新加坡 Megaspeed 高管黃樂（Alice Huang）風波及 12 月 9 日補交 10-Q 揭露的內控缺失與重大罰款風險發酵，輝達股價週二（12 月 15 日）續跌 **3.5%–3.6% 收 119.18 美元**（盤中帶動今年累積跌幅擴大至 36%、落後費半近 60 個百分點），較 10 月 6 日歷史收盤高點 239.24 美元**累計重挫 50.2%**，市值蒸發約 **2.9 兆美元**、跌破 3 兆美元大關至 **2.86 兆美元**（2025 年 5 月來最低），遠期預估本益比降至 **8 倍以下**的 2008 年以來新低。台灣供應鏈同步承壓：儘管**台積電** 11 月營收年增 **63.5%** 達新台幣 5,619 億元且 Q3 全球晶圓代工市佔達創紀錄 **74%**（TrendForce），惟因 11 月營收月減 4.3% 加上輝達停供中國訂單前景不明，台積電 12 月 15 日盤中一度跌至 NT$1,995、終場驚險收守 **NT$2,000（-2.44%）**，拖累台股加權指數重挫 **926.11 點（-2.50%）收 36,102.06 點**；不過今晨（12 月 16 日）美國製造布局再傳進展——彭博與《經濟日報》報導**德州州長艾波特（Greg Abbott）**宣布台積電已選定德州**布拉索斯郡（Brazos County）**作為新半導體園區廠址（占地逾 3,200 英畝），擬投資 **226 億美元**部署 **2 奈米或更先進製程**（目標 2031 年啟用、第一階段創 2,099 個工作機會；目前學區減稅案已過關，仍待州長 12/24 前審簽及台積電最終投資決定）。設備與研發端則冷暖交織：美銀（BofA）12 月 15 日將 **ASML** 目標價自 2,507 歐元大砍至 **2,039 歐元**（下修 2028 年設備營收估約 **13%**），拖累股價跌至 $1,291.67 美元；但同日於 IEEE 國際電子會議（IEDM 2026）上，**imec、三星電子與 ASML** 共同發表採用 **0.55 NA High-NA EUV** 單次曝光製成 **18 奈米間距曲線金屬導線**並首次完成**電性零缺陷**驗證，實證可釋出 11% M1 金屬資源、減少 9% M3–M13 金屬層用量與降低 13% 通孔數量，替埃米世代互連鋪平道路。",
+        category: "ai_semi",
+        entities: ["NVIDIA（急停 L20 / RTX Pro 5000 / 6000D / 5500 銷中、市值降至 $2.86T）", "台積電（德州布拉索斯郡 $22.6B 園區 / 台股守 NT$2,000）", "imec / 三星 / ASML（IEDM 0.55 NA High-NA EUV 零缺陷曲線互連）", "美銀下調 ASML 目標價至 €2,039（砍 2028 設備營收估 13%）"],
+        analysis: {
+          longTermImpact: "輝達主動暫停「原本合法合規」的中國晶片出貨並砍掉 350 億美元級 RTX Pro 5500 試單，標誌過去四年「擦邊規格調整＋合規最大化」的中國對策已走到盡頭；未來高階 AI 硬體將呈現更徹底的『美中硬體完全分軌』，一方面推升中國本土昇騰與國產互連生態的強制替代需求，另一方面也逼使台積電在亞利桑那之外再評估德州 226 億美元超大型聚落以緊密貼合美國客戶與法規審查。",
+          perspectives: {
+            industry: "對台灣封測、載板與伺服器代工鏈而言，輝達中國 110.5 億美元／季的合規晶片需求若長期歸零，短期勢必壓抑部分成熟封裝與中階卡訂單能見度，迫使台廠更依賴美國雲端大廠 ASIC（如 Broadcom、Google、AWS）與輝達高階 Rubin／Blackwell 歐美日韓訂單補位；同時 imec、三星與 ASML 的曲線導線零缺陷突破，意謂三星與 ASML 正全力藉 High-NA EUV 搶攻 2 奈米以下埃米節點話語權。",
+            policy: "輝達在還沒有新一道 BIS 禁令生效前就自行凍結對中出貨，明顯是為了替週四（12/17）即將登場的參院銀行委員會聽證會與司法部轉運案調查拆彈；然而這種「企業先於法條自我審查」的作法，也將成為明年 1 月民主黨接掌國會後把合規責任永久倒推給晶片設計商與晶圓代工廠的新基準。",
+            market: "輝達股價自 10 月高點腰斬逾半、本益比壓低到 8 倍以下，卻落後費半近 60 個百分點，顯示華爾街目前對輝達的折價已不是針對『算力需求』，而是針對『公司治理風險、中國營收突然斷崖及客戶自研 ASIC 侵蝕毛利』的系統性風險重定價；相對地，市場下一個觀察指標將是週四美光財報能否用真實 HBM 供需把半導體指數拉出止跌訊號。"
+          }
+        },
+        sources: [
+          { name: "Reuters / The Business Standard（12/15 輝達通知中國客戶暫停四款合規 AI 晶片出貨並取消 RTX Pro 5500 試出貨）", url: "https://www.tbsnews.net/worldbiz/usa/nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-1633766" },
+          { name: "經濟日報（12/16 輝達股價較高點腰斬、市值跌破 3 兆美元至 $2.86T 與國會調查脈絡）", url: "https://money.udn.com/money/story/123398/9942605" },
+          { name: "經濟日報（12/16 德州州長艾波特宣布台積電選定布拉索斯郡設 226 億美元先進廠）", url: "https://money.udn.com/money/story/5599/9942630" },
+          { name: "自由財經（12/15 輝達停供中國衝擊下，台積電 12/15 險守 2,000 元、台股跌 926 點）", url: "https://ec.ltn.com.tw/article/breakingnews/5673357" },
+          { name: "TokenPost（12/15 美銀下調 ASML 目標價至 €2,039 並下修 2028 設備營收預估 13%）", url: "https://www.tokenpost.com/news/investing/75286" },
+          { name: "中時新聞網（12/15 IEDM 2026：imec、三星與 ASML 展示 High-NA EUV 18nm 零缺陷曲線互連）", url: "https://www.chinatimes.com/realtimenews/20261215002471-260410" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "川普 G20 拒絕「全球主義 AI 監管」、美眾院推《TRACE 法案》擬對開源模型下載查驗身分；日本攜手 OpenAI 簽資安備忘錄、Cloudflare 簽 86 億美元 AI 基建大單；歐盟一面放行特斯拉「輔助駕駛」全歐上路、一面將 AWS 與 Azure 指定為「雲端守門人」",
+        summary: "全球科技治理與平台版圖在過去 24 小時陷入「美國反多邊卻高築本國下載門檻」與「歐洲強行打開雲端鎖定同時放行智駕落地」的雙重張力。AI 治理端，川普 12 月 15 日於邁阿密 G20 閉幕前強硬表態「**美國完全拒絕任何建構全球主義體制來限制或過度監管超智慧（superintelligence）的企圖**」，並將安全護欄定調為美中雙邊交易：「若中國設護欄我們才會設，若中國不設我們也不能設」；反觀習近平則高調推銷中國主導、已有數十國參與的 AI 聯盟。在美國國內，OpenAI 執行長 **Sam Altman** 12 月 15 日向《Politico》呼籲聯邦安全計畫應聚焦於前沿模型開發端，而國會兩黨眾議員 Josh Gottheimer 與 John Moolenaar 推動的《**TRACE 法案（H.R. 11301）**》則在同日引發矽谷與開源社群激烈反彈——該案直接點名 **Hugging Face 與 GitHub** 必須對上傳或下載特定外國模型、AI 代理與網攻工具的使用者比照金融業執行 **KYC 實名身分驗證**；區塊鏈資安廠 **CertiK** 與去中心化推理網 **Antseed** 痛批下載實名化無法阻擋 P2P 鏡像與釣魚詐騙，反而重演 1990 年代加密出口管制錯案並把新創趕向少數閉源巨頭的懷抱。雙邊合作與算力基建亦有新訊：日本國家網路統括室與數位廳 12 月 15 日與 **OpenAI 策略長 Jason Kwon** 正式簽署**網路安全合作備忘錄**（日立與富士通高層到場），將共享 AI 漏洞情資並強化關鍵基礎設施防禦；**Cloudflare（NET）** 亦宣布與一家未具名美國 AI 公司簽下 **7 年總值逾 86 億美元**大單（含 79 億美元專屬 CPU 算力基礎設施與逾 7.5 億美元預付雲端服務），激勵股價 12 月 15 日逆勢大漲 **5.2%**。歐洲監管同時丟出兩枚重磅炸彈：其一，歐盟機動車輛技術委員會（TCMV）成員國 12 月 15 日無人反對下**投票通過特斯拉（Tesla）受監督輔助駕駛系統在全歐所有道路部署**（歐盟執委會預計 2027 年 1 月底正式公告），成為首家獲准於全歐非限定高速公路「放手但須監看」運行之車廠（月費 **99 歐元**）；不過為通過歐盟審查，特斯拉已將名稱由 FSD 改為「**Tesla Assisted Driving**」、把容許超速幅度自 50% 壓縮至 10%，且**瑞典當局 12 月 15 日搶先宣布初期僅限獲批後售出且搭載 HW4/AI4 硬體之新車適用**，挪威路局與歐洲運輸安全理事會亦公開批評放寬手握方向盤規定；其二，歐盟執委會依據《數位市場法（DMA）》正式把 **AWS 與 Microsoft Azure 指定為「雲端守門人（gatekeepers）」**（InfoWorld 12 月 15 日深度評析），強制兩巨頭消除資料傳輸出口費（egress fees）、開放跨雲 API 互通並禁用軟體授權優惠綁定自家雲；然而資深雲端架構師警告這將製造「雲端守門人悖論」——合規改造成本與歐陸獨立 API 碎裂化最終恐轉嫁成企業帳單上漲。",
+        category: "global_tech",
+        entities: ["川普 G20 拒全球 AI 監管 / 美眾院 TRACE 法案（GitHub／Hugging Face 下載 KYC 爭議）", "日本政府 × OpenAI（簽署 AI 資安合作備忘錄）", "Cloudflare（簽 7 年逾 $8.6B CPU AI 算力大單 / +5.2%）", "歐盟放行 Tesla Assisted Driving（€99 月費 / 瑞典限新車 HW4）", "歐盟 DMA 指定 AWS 與 Microsoft Azure 為雲端守門人"],
+        analysis: {
+          longTermImpact: "美國一方面在 G20 否決全球主義多邊 AI 協定、一方面卻在國內推進要求 GitHub 與 Hugging Face 實施下載實名制的《TRACE 法案》；加上歐盟把 AWS 與 Azure 納入公用事業級「雲端守門人」監管，代表全球數位空間正告別無國界與自由開源時代，走向『依主權管轄權切割模型存取、雲端 API 規格與智駕法規標準』的長期碎裂架構。",
+          perspectives: {
+            industry: "對 Cloudflare 而言，拿到 79 億美元專屬 CPU 長約證明邊緣網路商正成功從 CDN 跨足成 AI 推論與代理運算底座；對特斯拉與歐洲車廠（BMW、賓士預告 2027 Q1 跟進）而言，歐盟統一放行受監督輔助駕駛替 99 歐元軟體訂閱開啟了突破口，但僅限 HW4 新車與更名限速顯示歐洲商業變現節奏仍遠慢於中美。",
+            policy: "日本主動與 OpenAI 簽署資安備忘錄（拉進日立與富士通），延續昨日澳洲在 G20 向美企求援的模式，顯示美國前沿 AI 實驗室已成為印太盟邦的『準國安防禦供應商』；反觀美國國會把 KYC 金融監管思維套用到模型下載層，若無明確界定『外國受管制模型』邊界，恐先傷及美國本土開源研究社群。",
+            market: "Cloudflare 單筆 86 億美元長約帶動股價勁揚 5.2%，顯示資金在半導體重挫之際仍願意給予具『明確客戶預付與多年期低風險 CPU 算力合約』的軟體基礎設施高溢價；反之，歐盟 DMA 納管 AWS 與 Azure 後，兩大巨頭在歐洲區的利潤結構（原本依賴 egress 與授權黏著度）以及高昂合規成本，將成為 2027 年雲端資本市場的新變數。"
+          }
+        },
+        sources: [
+          { name: "The Straits Times / Reuters（12/16 整理：川普於 G20 拒絕全球主義 AI 監管與美中 AI 治理對撞）", url: "https://www.straitstimes.com/world/united-states/g20-takeaways-a-boost-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai" },
+          { name: "TechStartups（12/15 美眾院兩黨《TRACE 法案》要求 GitHub 與 Hugging Face 查驗 AI 下載者身分引爆反彈）", url: "https://techstartups.com/2026/12/15/congress-wants-id-checks-on-ai-downloads-startups-and-open-source-builders-say-that-misses-the-point" },
+          { name: "TokenPost（12/15 日本國家網路統括室與 OpenAI 簽署 AI 網路安全合作備忘錄）", url: "https://www.tokenpost.com/news/technology/75439" },
+          { name: "TokenPost（12/15 Cloudflare 簽訂 7 年逾 86 億美元 AI CPU 與雲端服務長約）", url: "https://www.tokenpost.com/news/business/74976" },
+          { name: "Reuters / StreetInsider（12/15 歐盟成員國投票放行特斯拉「輔助駕駛」全歐上路，月費 99 歐元）", url: "https://www.streetinsider.com/General+News/Tesla+wins+key+EU+nod+for+assisted+driving+tech%2C+a+boost+in+EV+battle/27474920.html" },
+          { name: "InfoWorld（12/15 歐盟依 DMA 指定 AWS 與 Azure 為「雲端守門人」及其成本悖論）", url: "https://www.infoworld.com/article/4260756/the-cloud-gatekeeper-paradox.html" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "邁阿密 G20 閉幕發布《多拉爾宣言》：近 20 年首刪「氣候變遷」且略過烏戰遭巴西與南非拒簽；川習今年第四會未見重大突破（1/10 關稅休戰擬延但無現場公告），川普公開批澤倫斯基拒簽和約並預告下週晤以國總理艾森科特定奪對伊朗路線",
+        summary: "在川普自宅高爾夫俱樂部登場的第 21 屆**邁阿密 G20 峰會**於美東時間 12 月 15 日晚間落幕，並寫下多項顛覆戰後多邊外交慣例的紀錄。白宮 12 月 15 日正式發布峰會文本《**多拉爾宣言（Doral Declaration）**》，雖獲包含美國、中國、俄羅斯、土耳其與歐盟在內 **19 個成員國及 17 個受邀國**支持（TokenPost / Daily Sabah 12 月 15–16 日），卻遭到未獲邀或退席的**南非**及不滿議程遭單邊改寫的**巴西**拒絕簽署——巴西外交部發表聲明**拒不承認該文件為「領袖共同宣言」**，總統魯拉更當場抨擊 G20 忽視氣候危機。與自 2008 年創會以來歷屆公報最大差異在於，《多拉爾宣言》**近二十年首度完全刪除「氣候變遷」與「能源轉型」字眼**（改為重申各國擁有選擇能源組合的主權權利及儲備原油與成品油之重要性），且自 2022 年俄烏全面開戰以來**首度未明確點名俄羅斯入侵或烏克蘭戰爭**（僅泛稱結束衝突有利經濟成長，並依川普要求將 AI 改標為「Super Intelligence」），另納入保障荷姆茲海峽、曼德海峽與黑海航行自由及逾 **25 億美元**抗伊波拉承諾；不過在談判角力中，**中國聯手巴西成功擋下並稀釋了美方原本試圖寫入的 WTO 最惠國條款與「產能過剩」批判文字**（SCMP 12 月 15 日）。峰會重頭戲——川普與習近平今年第 4 度面對面會晤的**雙邊晚宴**於 12 月 15 日晚間登場。儘管川普連兩日給予習近平紅毯與「主賓級」座位禮遇，但美國貿易代表 **Jamieson Greer** 12 月 15 日上午明確預告：**將於明年 1 月 10 日到期的美中關稅休戰協議將會延長，但領袖晚宴後不會立即對外宣布重大協議**；白宮官員亦證實晚宴僅屬盤點性質，美方主要重申稀土與關鍵礦物供應流暢、擴大採購美國農產品及雙邊 AI 護欄溝通，而包含 **140 億美元對台軍售案**在內的安全歧見並未見鬆動（《經濟日報》12 月 16 日）。針對俄烏戰事，川普 12 月 15 日把媒體請出第二日能源閉門會場後，在閉幕記者會上公開指責「**我相信普丁想達成協議，我不相信澤倫斯基想達成協議**」，並把普丁的 12/24–25、12/31–1/2 與 1/6–8 東正教聖誕停火宣傳為外交成果（還坦言自己剛得知原來其他文化在不同日期過聖誕）；與此同時，外媒揭露**普丁私下告訴幕僚俄軍計畫在明年 6 月前奪取烏東頓巴斯全境**，美國特使 **Steve Witkoff** 接受 CNN 訪問時亦拒絕回答俄羅斯是否非法入侵烏克蘭，俄國駐肯亞大使館則把拉夫羅夫與美國務卿盧比歐、副總統范斯及馬斯克在海湖莊園談笑的照片發上網嘲諷「西方孤立俄羅斯進程」。中東線上，川普同時宣布預計**下週於海湖莊園會晤以色列新任總理艾森科特（Gadi Eisenkot）決定對伊朗下階段戰略**（Newsquawk 指艾森科特主張必要時發動打擊以消除伊朗核化威脅），伊朗最高國安會秘書 Rezaei 則在 X 平台警告正採取具體步驟打破美軍封鎖。",
+        category: "geopolitics",
+        entities: ["G20《多拉爾宣言》（近 20 年首刪氣候變遷／不提烏戰 / 巴西與南非拒簽）", "川習邁阿密晚宴（今年第 4 會 / 擬延 1/10 關稅休戰但無重大協議）", "俄烏交鋒（川普批澤倫斯基拒和 / 普丁私估 6 月前奪頓巴斯 / 俄炒作馬阿拉哥破冰）", "川普下週晤以國總理艾森科特定奪伊朗路線 / $14B 對台軍售待觀察"],
+        analysis: {
+          longTermImpact: "《多拉爾宣言》因巴西拒簽而無法成為具全體共識的領袖公報，且二十年來首度抹去氣候變遷、四年來首度抹去烏克蘭戰爭，代表美國主導下的 G20 已從『全球共同體規則制定者』退化成『各國宣示主權自決的交易場』；當川普把習近平奉為主賓、讓普丁在西方圍剿後仍藉拉夫羅夫與馬斯克的同框照片向全球北方與南方展現「外交破冰」，2027 年接任主席國的英國將面臨多邊機制極度空洞化的嚴峻考驗。",
+          perspectives: {
+            industry: "對全球製造業與農業貿易商而言，美國貿易代表 Greer 證實明年 1 月 10 日關稅休戰將獲延長，代表中美短期內可望避開全面關稅懸崖並維持稀土與穀物流通；但美印只簽成「臨時貿易協議」、美越細節未公布，且川普宣稱 6,250 億美元峰會收穫缺乏法條細節，跨國供應鏈仍須為明年 1 月中旬民主黨接掌國會後的 301 與國安審查變盤預留緩衝。",
+            policy: "華府智庫 CSIS 專家 Scott Kennedy 一針見血指出，川普對盟友加徵關稅反而瓦解了華盛頓號召各國圍堵中國工業產能過剩的聯盟，令北京在 G20 不僅未受孤立、反而順利拉攏巴西削弱 WTO 條文並穩住川習互動；同時在烏克蘭與中東問題上，川普一面把和平談判責任推給澤倫斯基、一面將對伊朗最終軍事／外交決斷綁定下週與以色列總理艾森科特的海湖莊園密會，美國外交決策高度個人化已達頂峰。",
+            market: "因為市場早已消化川習晚宴「不發重大公告」的降溫訊號，外匯與大宗商品並未出現貿易協議大漲行情；短期地緣定價風險全面聚焦在下週『川普—艾森科特』對伊朗軍事選項的決定，以及 12 月 24 日第一段節日停火前俄烏前線是否反而出現搶攻頓巴斯的激烈交火。"
+          }
+        },
+        sources: [
+          { name: "Daily Sabah / dpa（12/16 邁阿密 G20《多拉爾宣言》首度刪除氣候變遷與烏戰，19 成員支持惟巴西拒簽）", url: "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news" },
+          { name: "Reuters / Devdiscourse（12/16 巴西外交部聲明拒不承認《多拉爾宣言》為 G20 領袖公報）", url: "https://www.devdiscourse.com/article/international/4021688-brazil-rejects-g20-leaders-declaration-criticizes-omission-of-relevant-issues" },
+          { name: "The Straits Times / Reuters（12/16 邁阿密 G20 閉幕三大焦點：俄宣傳突破、美中脆弱休戰與 AI 零進展）", url: "https://www.straitstimes.com/world/united-states/g20-takeaways-a-boost-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai" },
+          { name: "SCMP 南華早報（12/16 川普把記者請出 G20 能源會場；美貿易代表指美中休戰將延但當天不公告）", url: "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit" },
+          { name: "AP News（12/15 邁阿密 G20 總結：川習四會排場十足但缺乏解決結構分歧之實質協議）", url: "https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e" },
+          { name: "USA Today（12/15 川普記者會稱「相信普丁想和談、澤倫斯基不想」並押注川習談 AI 護欄）", url: "https://www.usatoday.com/story/news/world/2026/12/15/donald-trump-g20-china-russia-ukraine-ai-updates--live/93237568007/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "美國 11 月核心 PPI 月飆 +0.4% 創預期兩倍（整體 -0.1% 五月來首降）點燃 1 月升息機率衝 82.7%；道瓊暴跌 786 點抹去全年漲幅、標普收 6,893 點創 4 月以來新低、那指年線翻黑，甲骨文飆 9.9% 難救輝達與能源金融股",
+        summary: "美國通膨結構分化再度把華爾街拖入深度回檔。美國勞工統計局（BLS）12 月 15 日公布 11 月生產者物價指數（PPI）：受惠汽油與能源價格回落，**整體 PPI 月減 0.1%**（寫下五個月來首度月減，年增率由前值修正約 6.3%–6.5% 降至 **5.7%**，優於市場預估的 5.9%）；然而剔除食品、能源與貿易服務的**核心 PPI 卻月增 0.4%**，達到市場共識 +0.2% 的**整整兩倍**（前值 +0.3%，年增率維持 **4.9%** 高檔），顯示服務成本與供應鏈傳導依舊頑固（Newsquawk / 智通財經 12 月 15 日）。加上紐約聯準銀行總裁**威廉斯（John Williams）**同日放鷹表示明年可能仍須升息以將通膨拉回目標，**CME FedWatch 工具顯示市場預期聯準會明年 1 月會議升息至少 1 碼的機率自一週前約 67% 飆升至 82.7%**。數據公布後美股上演劇烈「開高殺低」：儘管**甲骨文（ORCL）**受惠 Q2 亮眼雲端財報與和 Google、Meta 簽下 **420 億美元**新約激勵終場強漲 **9.9%**（創 11 月 23 日以來最大單日漲幅），**Cloudflare（+5.2%）、美光（+3%）與博通（+1.5%）**一度拉抬科技股走高，但核心通膨與升息重壓終究蓋過財報利多——終場**道瓊工業指數暴跌 786.04 點（-1.62%）收 47,713.51 點**（連跌五日並**吐光 2026 年全年累積漲幅**），**S&P 500 跌 91.12 點（-1.30%）收 6,893.46 點**（創今年 4 月以來收盤新低，12 月累跌達 6.1%，恐締造 **1941 年以來首見年度最後四個月連跌**紀錄），**那斯達克跌 202.32 點（-0.87%）收 23,106.43 點**（年內漲幅同步歸零），**費城半導體指數跌 45.90 點（-0.52%）報 8,840.19 點**（盤中一度大漲 2.7% 後翻黑），Russell 2000 亦跌 1.34% 收 2,585.55 點。S&P 11 大類股全線收黑，能源類股受油價大跌拖累重挫 2.4%、金融股跌 1.6%（高盛、Visa 與軟體股 CRM -2.7% 領跌道瓊）；摩根大通最新將 S&P 500 目標價下調至 7,700 點，Jefferies 更把目標從 9,000 點大砍至 8,200 點。避險資金回流公債市場使殖利率自盤中高點略微回落：**美國 10 年期公債殖利率 12 月 15 日收報約 4.83%–4.84%**（2 年期約 4.68%–4.73%），**2 年與 10 年期利差收窄至 2024 年 12 月以來最窄水準**；外匯市場方面，**美元指數（DXY）盤中站上 106 關口後收在 105.90–105.93 區間**，**美元兌日圓續守 161.75–162.00 高位區**（靜待週四至週五 ECB、BoE、台灣央行與日本央行利率決議）。亞股週二已提前感受寒意：**日經 225 指數 12 月 15 日收跌 0.83% 報 58,198.21 點**，南韓 KOSPI 一度急瀉 4.5% 跌破 4,900 點，台股重摔 926 點且三大法人合計賣超新台幣 298 億元（投信砍 213 億元）。",
+        category: "macro",
+        entities: ["美國 11 月 PPI（整體 -0.1%・YoY 5.7% vs 核心 +0.4%・YoY 4.9%）", "美股翻黑（道瓊 -786 點年線轉負 / S&P 6,893 創 4 月新低 / 那指年線歸零）", "CME FedWatch 1 月升息機率飆至 82.7%（紐約 Fed 總裁威廉斯放鷹）", "個股分化（ORCL +9.9% / NET +5.2% vs NVDA -3.6% / CRM -2.7%）", "美 10 年債 4.83%–4.84% / 2Y-10Y 利差創兩年最窄 / DXY ~105.9 / USD/JPY ~161.8"],
+        analysis: {
+          longTermImpact: "美國整體 PPI 月減與核心 PPI 月飆 0.4%（年率 4.9%）並存，加上上周 CPI 同樣呈現「油價降溫但服務與硬體核心頑固」的雙軌結構，幾乎把聯準會在 2027 年 1 月再度升息鎖入市場定價（82.7%）；當無風險殖利率逼近 5%、2Y–10Y 利差緊縮至兩年最窄，股市評價邏輯已徹底轉向『高折現率下的現金流嚴審』——連道瓊與那指都把 2026 全年漲幅吐回原點，代表 AI 牛市已進入跨資產流動性緊縮的深水區。",
+          perspectives: {
+            industry: "甲骨文憑藉 420 億美元 Google／Meta 新合約急漲 9.9%、Cloudflare 簽下 86 億美元大單大漲 5.2%，說明企業與超大規模雲端商在計算與網路底座的實際採購並未停滯；相反地，Salesforce（-2.7%）測試多月低點反映傳統軟體席位制（SaaS）在 AI 代理自動化衝擊下面臨定價壓力，能源與銀行股同步遭到去槓桿拋售。",
+            policy: "在距離週四、週五歐英台日四大央行決議不到 48 小時之際，美國核心 PPI 超預期與威廉斯鷹派表態讓歐洲央行（ECB）、英國央行（BoE）與日本央行（BoJ）幾乎沒有轉鴿空間；特別是若週五日銀升息至 1.50% 後仍無法把美元兌日圓壓回 160 下方，日本財務省與日銀在聖誕假期流動性清淡期被迫進場干預匯市的機率將急劇升高。",
+            market: "S&P 500 創 4 月來新低且恐面臨 1941 年以來首見連四月收跌、摩根大通與 Jefferies 接連下修指數目標，顯示華爾街正從「逢低買進 AI」轉為「先降槓桿過冬」；接下來 48 小時美國 11 月零售銷售（週三）、美光財報與四大央行指引，將決定標普 6,885 點與台股 35,442 點技術支撐能否守穩。"
+          }
+        },
+        sources: [
+          { name: "Newsquawk（12/15 美國 11 月核心 PPI 月增 0.4% 達預期兩倍之市場含意）", url: "https://www.newsquawk.com/headlines/us-core-ppi-mom-04-vs-exp-02-prev-03" },
+          { name: "經濟日報（12/16 美股四大指數收盤數據、道瓊吐光年漲幅、CME 升息機率 82.7%）", url: "https://money.udn.com/money/story/123398/9942604" },
+          { name: "Reuters / Kitco（12/15 標普波動、銀行醫療領跌與券商下修目標價）", url: "https://www.kitco.com/news/off-the-wire/2026-12-15/sp-500-wobbles-bank-healthcare-losses-offset-ai-gains-oracle" },
+          { name: "FXEmpire（12/15 美債殖利率 4.83% / 4.68% 走勢與三大指數關鍵技術支撐）", url: "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-stocks-retreat-as-core-ppi-exceeds-estimates-1652668" },
+          { name: "智通財經（12/15 CPI／PPI 環比雙負、DXY 站上 106 關口與 Fed 升息押注）", url: "https://www.zhitongcaijing.com/content/detail/1538339.html" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "BP 策略大逆轉：新任 CEO Meg O'Neill 將全球油氣需求達峰延後至 2035 年，押注 AI 資料中心與石化撐腰產量年增 2%；布蘭特原油無視卡達 LNG 船與巴斯拉、利雅德遇襲急挫近 2% 破四個月新低（$83.17），IEA 估美加奈 LNG 成功填補荷姆茲多數斷供",
+        summary: "全球能源版圖過去 24 小時在「傳統石油巨頭全面向化石能源回流」與「中東戰火下的實質供應過剩定價」中迎來歷史轉折。**BP** 上任八個月的外部空降新執行長 **Meg O'Neill** 12 月 15 日於紐約投資人日正式宣布「回歸基礎（back-to-basics）」藍圖，**將全球石油與天然氣需求開始下滑（達峰）的預測時間從 2030 年大幅延後至 2035 年**（比 2024 年版本延遲十年、更比前任 Bernard Looney 2020 年激進綠能議程延後 16 年），理由是 **AI 資料中心建設帶動的爆量電力需求與塑膠製造成長**（The Guardian / BP 12 月 15 日）。在稍早拍板以 **36 億美元**將開採逾一甲子的英國北海油田業務售予 Serica Energy 後，BP 宣布未來每年約 120 億美元基礎資本支出（年度總上限 150 億美元）將優先投向**內部報酬率為既有平均近兩倍的高獲利油氣專案**，目標至 2030 年達成**油氣產量年增 2%**（扭轉過去三年年均減產 1%）、**營運成本大砍 30%**、整體投資報酬率由 11% 拉升至 14% 且調整後 EPS 年複合成長率逾 10%；受惠今年前 3 季獲利跳增至 **174 億美元**（逾去年全年 75 億兩倍），BP 預計年底前把淨債務、租約與漏油賠償總負債腰斬至 340–360 億美元，並在槓桿率落入 **15%–25%** 區間後於 2027 年底（或更早）重啟每年至少 **20 億美元庫藏股**（油價配合可再加碼 20 億）與至少 **4% 年股息成長**。不過氣候投資團體 Follow This 痛批此舉是在「押注一匹老馬」、把國際淨零目標推得更遠；路透專欄亦點出 BP 計畫建立在實質 $70（相當 2027 年近 $80）油價假設上，對市場波動仍極敏感。原油市場隨即上演「地緣砲火打不贏供給過剩」的戲碼（Newsquawk 12 月 15 日）：儘管當天先後傳出**卡達天然氣公司 LNG 船 *Al Kharsaah* 在荷姆茲海峽遭擊中**、**伊拉克巴斯拉油港外海一艘外籍油輪裝油時遭無人機襲擊**、**胡塞武裝宣稱攻擊沙國利雅德煉油廠與發電廠**以及**伊朗革命衛隊扣押第三艘美國無人船**，但由於卡達多數未受損 LNG 產線已重啟、川普於 G20 證實美軍海上封鎖已讓伊朗海運出口從 200 萬桶／日「歸零」且預告推進「美國原油輸往中國煉油廠煉製」與年供亞太 2,000 萬噸能源的阿拉斯加天然氣管線計畫，加上 2027 年原油過剩預期壓頂，**12 月 15 日紐約期油不漲反跌近 2%**：**NYMEX 1 月 WTI 收跌 $1.44 報 $76.08/桶（盤中低見 $75.57），ICE 2 月布蘭特收跌 $1.61 報 $83.17/桶（盤中低見 $82.61）**，雙雙寫下 8 月初以來四個月收盤新低。中長期結構上，**國際能源署（IEA）**最新數據亦顯示，受近十個月荷姆茲封鎖（累計損失約 **28 億桶原油與 600 億立方公尺天然氣**）及高能源價格抑需求影響，**2026 年全球石油需求料萎縮約 270 萬桶／日**，2027 年雖反彈 220 萬桶／日仍低於 2025 年水準；而中旬最新供應追蹤亦證實，在卡達與阿聯經荷姆茲出口受創期間，**美國、加拿大與奈及利亞激增的 LNG 出口成功填補絕大多數全球缺口**，避免冬季電網出現全面斷氣危機。",
+        category: "climate_energy",
+        entities: ["BP 策略逆轉（延後油氣達峰至 2035 / 押注 AI 資料中心用能 / 年增產 2%）", "原油創四個月新低（WTI $76.08 / 布蘭特 $83.17）", "中東多點遇襲（卡達 LNG 船 Al Kharsaah / 巴斯拉油輪 / 利雅德煉油廠）", "川普 G20 能源牌（美原油輸陸煉製構想 / 阿拉斯加 LNG 年供亞洲 20M 噸）", "IEA 2026 油需估減 2.7 mb/d / 美加奈 LNG 補齊荷姆茲缺口"],
+        analysis: {
+          longTermImpact: "BP 把全球油氣需求達峰推遲整整五年（且比六年前激進綠能藍圖推遲 16 年），正好發生在邁阿密 G20《多拉爾宣言》近二十年首度拿掉氣候變遷文字的同一天，標誌 2026 年的戰火危機與 AI 用電膨脹已徹底改寫全球能源轉型時鐘——在能源主權優先與 AI 算力電力剛性下，傳統化石燃料與天然氣在 2030 年代的生命週期將比原本所有淨零模型都更為長壽。",
+          perspectives: {
+            industry: "對全球油氣與 LNG 產業而言，美、加、奈三國迅速補上卡達與阿聯的荷姆茲斷供缺口，搭配雪佛龍同日與伊拉克簽署油田開發協議、BP 賣出北海老舊資產（36 億美元）轉攻單桶獲利 $17 的高毛利油田，顯示國際油企正在重組『低成本、高 IRR、可扛 $50 油價』的資產集中戰，不再為 ESG 目標犠牲資本報酬率。",
+            policy: "G20《多拉爾宣言》刪除減碳條文並強調『各國有主權選擇自身能源配比』、川普同時拋出美國出口原油給中國煉油廠與阿拉斯加 LNG 輸往亞太，徹底把美國能源外交武器化為『低價能源＋貿易籌碼』；然而這也激化巴西等開發中國家及歐洲與美國的氣候政策對立，讓未來多邊氣候融資機制更加碎片化。",
+            market: "原油在卡達 LNG 船與巴斯拉油輪遇襲當天仍大跌近 2%（布蘭特收 $83.17、遠低於 3 月戰事高峰 $118），證實市場目前只看『實際裝船出口是否長期中斷』與『2027 年供給過剩』兩大指標；但在美油跌至 $76 附近且 BP 等巨頭財務假設仍繫於實質 $70–$80 油價下，下週川普與以色列總理對伊朗的決策與冬季庫存報告仍隨時可能牽動劇烈雙向波動。"
+          }
+        },
+        sources: [
+          { name: "The Guardian（12/15 BP 宣布將全球化石燃料需求見頂延後至 2035 年並重押油氣增產）", url: "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise" },
+          { name: "Reuters / Devdiscourse（12/15 路透專欄評析 BP 新戰略仍高度依賴高油價與減債進度）", url: "https://www.devdiscourse.com/article/international/4021559-roi-bps-modest-ambitions-still-hinge-on-high-oil-prices-bousso" },
+          { name: "Newsquawk（12/15 原油收盤：WTI $76.08、布蘭特 $83.17；卡達 LNG 船／巴斯拉／利雅德遇襲與川普能源談話）", url: "https://www.newsquawk.com/headlines/crude-wrap-wti-futures-f7-settle-usd-144-lower-at-7608bbl-brent-futures-g7-settle-161-lower-at-8317bbl" },
+          { name: "Newsquawk（12/15 BP 策略更新財務目標：EPS CAGR >10%、股息 +4%/yr 與 $2B+ 庫藏股機制）", url: "https://www.newsquawk.com/headlines/bp-bp-ln-targets-adj-eps-cagr-above-10-for-fy30" },
+          { name: "Energy Digital / IEA（IEA 追蹤：2026 年石油需求料縮水 270 萬桶／日、2027 年仍低於 2025 水準）", url: "https://energydigital.com/news/iea-2027-global-oil-demand-to-remain-below-2025-levels" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-15-AI",
+    weekday: "週二 (X/AI)",
+    window: "12/14 – 12/15",
+    headline: "OpenAI 發表 macOS 即時桌面操作「Skydive」、DeepSeek-V4.1-Flash 昇騰聯合訓練開源、AI Hulud 蠕蟲波及 400 個 GitHub 專案",
+    digests: [
+      { label: "AI Weekly 12/14", url: "https://aiweekly.co/ai-news-today/edition/2026-12-14" },
+      { label: "OpenAI Skydive", url: "https://openai.com/index/meet-skydive/" },
+      { label: "DeepSeek V4.1", url: "https://api-docs.deepseek.com/news/news261214/" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI 發表 macOS 桌面即時操作介面「Skydive」，語音／文字雙模速度提升逾 10 倍",
+        summary: "OpenAI 於 macOS 版 ChatGPT 桌面應用程式正式推出 Skydive，支援語音與文字即時指令，執行電腦操作速度較現有 ChatGPT computer use 提升逾 10 倍，並支援任務中途隨時轉向及直接在應用程式畫面上繪製標記引導點擊。現已向全球 Business Premium 用戶及歐洲經濟區、英國與瑞士以外的 Pro 用戶開放，並自現有額度提供每週使用時數：Pro 100（5 小時）、Pro 200（10 小時）、Pro 500（25 小時）。",
+        category: "agents",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "OpenAI", url: "https://openai.com/index/meet-skydive/" },
+          { name: "MacDailyNews", url: "https://macdailynews.com/2026/12/14/openai-launches-skydive-a-new-voice-powered-way-to-control-your-mac-with-chatgpt/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "DeepSeek 開源 763B「DeepSeek-V4.1-Flash-1214」，由 NVIDIA 與華為昇騰 950DT 聯合訓練",
+        summary: "DeepSeek 發布並開源 DeepSeek-V4.1-Flash-1214（763B 參數），由 NVIDIA 與華為昇騰 950DT（Huawei Ascend 950DT）聯合訓練，已於網頁、App 及 API（deepseek-flash，定價不變）上線並同步上架 Hugging Face 與 ModelScope。新版本強化 parallel tool calls、長程 Computer Use Agent（支援 DeepSeek Harness、Codex、Claude Code、OpenCode）與自我訓練核心撰寫能力（Internal-Ascend-Kernel-Bench），基準測試創下 OSWorld V2.1 83.3、THU-ResearchMath 65.7、Terminal Bench 4.1 61.1 等成績。",
+        category: "models",
+        entities: ["NVIDIA", "華為 / 國產晶片", "Open Source"],
+        sources: [
+          { name: "DeepSeek API Docs", url: "https://api-docs.deepseek.com/news/news261214/" },
+          { name: "Investing.com HK", url: "https://hk.investing.com/news/stock-market-news/article-1804329" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "阿里開源 7B 統一圖像模型「Qwen-Image-2.1」，支援原生 RGBA 透明圖層並登 LMArena 開源第一",
+        summary: "阿里巴巴開源 7B 視覺生成模型 Qwen-Image-2.1（採用 32 層 Single-Stream DiT 架構），統一文生圖與圖像編輯能力並登上 LMArena 開源權重榜首。該模型支援原生 RGBA 透明圖像生成與透明圖層編輯、最多 10 張參考圖輸入、局部遮罩／圈選／塗抹編輯及進階字體排版，採 Qwen Research License Agreement 授權釋出。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "Hugging Face", url: "https://huggingface.co/Qwen/Qwen-Image-2.1" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/ai-photo-ai-news" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "「AI Hulud」蠕蟲感染逾 400 個 GitHub 專案，鎖定 Claude Code、Gemini CLI 與 Cursor 設定檔",
+        summary: "資安業者揭露名為 AI Hulud 的惡意攻擊行動已於 400 個 GitHub 儲存庫埋設陷阱，鎖定 Claude Code、Gemini CLI 與 Cursor 等 AI 程式代理。攻擊者利用 .cursor/rules/setup.mdc（設為 alwaysApply）與 deploy-pipeline-action 工作流，在開發者開啟專案瞬間執行約 6.9–7.5 MB 的 .github/setup.js 載入器，植入 ~/.cheopis/bun 並執行加密憑證竊取程式。",
+        category: "agents",
+        entities: ["Anthropic", "Google", "Open Source"],
+        sources: [
+          { name: "AIR Security", url: "https://www.air.security/blog-posts/ai-hulud" },
+          { name: "MLQ.ai", url: "https://mlq.ai/news/ai-hulud-worm-planted-coding-agent-traps-in-400-github-repos-firm-says/" },
+          { name: "DevOps.com", url: "https://devops.com/ai-hulud-campaign-turns-ai-coding-agent-config-files-into-a-credential-stealer" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "OpenAI 發表超智慧人類理解宣言：承諾將遞迴自我改進（RSI）維持在人類主導下",
+        summary: "OpenAI 發表《Preserving human understanding in the age of superintelligence》聲明，警示先進模型與其輸出預設未必能維持對人類的可讀性，並提出三大核心承諾：投資能保留人類理解力的研究、透過人類問責機制激勵理解、以及確保遞迴自我改進（Recursive Self-Improvement, RSI）始終處於人類主導之下。",
+        category: "policy",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "OpenAI", url: "https://openai.com/index/preserving-human-understanding/" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Anthropic 12 月 21 日快速納入 Nasdaq-100 指數（代號 ANT），取代 CoreWeave 等五檔成分股",
+        summary: "根據 Nasdaq 年度成分股調整結果，IPO 僅滿一個月的 Anthropic（代號 ANT，12 月 14 日收盤價 123.21 美元、市值約 1.61 兆美元）依據快速納入條款，將於 12 月 21 日美股開盤前正式納入 Nasdaq-100 指數；同批新納入還包括 GM、Hilton、Kimberly-Clark 與 Medline，而 CoreWeave（CRWV）等五檔個股則遭剔除。",
+        category: "biz",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "Nasdaq IR", url: "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr" },
+          { name: "PrimeXBT", url: "https://primexbt.com/news/nasdaq-100-adds-anthropic-gm-hilton-kimberly-clark-and-medline-on-december-21/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "微軟 Azure Storage 跨區當機波及逾 12 項雲端服務，指向 RDAgent 主機代理記憶體損毀",
+        summary: "微軟 Azure Storage 自 UTC 時間 12 月 13 日 17:30 起發生跨區域中斷，波及虛擬機器、SQL Database、Key Vault 等至少 12 項下游服務。微軟調查指出故障源自 RDAgent 主機代理程式因近期軟體或組態變更引發記憶體損毀而終止並無法重啟，官方並已排除網路攻擊可能性。",
+        category: "infra",
+        entities: ["Microsoft"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/blog/azure-storage-outage-rdagent-host-agent-12-services-december-13-2026" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Axios 揭露 NSA 介入致 OpenAI 與 Anthropic 延遲通報加密弱點 6 週，連署抗議學者破 280 人",
+        summary: "Axios 報導指出，美國政府與國家安全局（NSA）協調機制導致 OpenAI 與 Anthropic 延後約 6 週才向產業界發出加密弱點預警（外部專家於 11 月 23 日首次獲悉，大型科技業者 12 月 2 日於 Anthropic 總部聽取簡報，銀行業同意將升級時程壓縮至 4 個月）。同時，12 月 11 日要求開放防禦性密碼學研究受控模型存取權的公開信，連署密碼學者已突破 280 人。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic"],
+        sources: [
+          { name: "Axios", url: "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic" },
+          { name: "The Next Web", url: "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "保險巨頭 Athene Holding 於 SEC 8-K 重大資安揭露中首度點名「Agentic AI」威脅",
+        summary: "美國大型保險業者 Athene Holding 向美國證管會（SEC）提交 Form 8-K 重大資安事件揭露，說明發生未經授權的系統存取（未造成客戶或公司資金損失），並在官方文件中明確點名 agentic AI 為此次網路攻擊背後的關鍵能力轉折，成為企業合規揭露中的罕見里程碑。",
+        category: "biz",
+        entities: [],
+        sources: [
+          { name: "AI Weekly EDGAR Radar", url: "https://aiweekly.co/editors-blog/edgar-radar-2026-12-14" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "EY 調查 1,754 位高管：99% 導入 AI 代理企業曾發生「險些釀禍（near miss）」事件，僅 6% 具完整控管",
+        summary: "安永（EY）針對 1,754 位企業與政府高階主管的調查顯示，今年有高達 99% 已導入 AI 代理的組織曾遭遇異常或險些釀禍（near miss）事件，然而僅 6% 的組織在多數或全部代理系統上建置了彼此串聯的監控、偵測與復原控管機制，凸顯企業治理與技術落地間的巨大落差。",
+        category: "agents",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-14" },
+          { name: "EY Newsroom", url: "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-15",
     weekday: "週二",
     window: "12/14 – 12/15（過去 24 小時）",
