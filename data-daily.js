@@ -3,6 +3,269 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-18",
+    weekday: "週五",
+    window: "12/17 – 12/18（過去 24 小時）",
+    format: "deep-brief",
+    headline: "美光 Q1 營收暴衝 366% 至 $636.1 億並推 $250 億紐約 HBM 廠、Anthropic 洽 $170 億 GPU 舉債（費半飆 8.65%、NVDA 彈近 12%）；歐盟依 DSA 重罰 TikTok 19.1 億歐元、美眾院通過禁售中國車至 2042 年、盧特尼克推 GPU 防走私「軟體 GPS 變磚」；美商務部長參院揭 Megaspeed 案將起訴、美國務院批中引述川習台灣不準確，彭博爆中國以武器零件換胡塞紅海安全；超級央行週四三升一凍（台升息半碼至 2.125% 並鬆綁房市、ECB 升至 2.75%、英 5-4 意外凍結）、台股飆 1,400 點收 38,267 點、美股那指強漲 4.14%；波斯灣單日 8 油輪遇襲推升布蘭特逼近 $90，IEA 估今年全球燃煤衝 89 億噸新高。",
+    overview: {
+      summary: "過去 24 小時全球科技算力、跨國監管、地緣博弈、央行政策與能源市場迎來劇烈重估。AI 與半導體端，美光（Micron）盤後公布 FY2027 Q1 營收暴增 366% 至 636.1 億美元、毛利率躍上 86.7% 並宣告 2027 年 HBM 產能 100% 售罄，同步追加 360 億美元庫藏股與 250 億美元紐約 Marcy HBM 先進封裝廠；惟管理層示警出口管制與手機 PC 消費疲軟將壓抑 2027–2028 年 TAM，令股價盤後回吐逾 5%–6%。同日 Anthropic 傳洽談 170 億美元 GPU 抵押舉債，加上美國商務部長盧特尼克（Howard Lutnick）參院作證稱晶片未「直接」自輝達流向中國、財長貝森特畫出 H200 上限，激勵輝達狂飆 11.75%、費半暴漲 8.65% 站回 10,180 點。全球科技治理同步收緊：歐盟執委會 12 月 17 日依《數位服務法（DSA）》對 TikTok「無限捲動與成癮推薦」開出創紀錄 19.1 億歐元（約 20 億美元）罰單；美國國會以 405–7 壓倒性通過《2026 年連網汽車安全法》禁售中國連網汽車至至少 2042 年；盧特尼克並預告一個月內立法強制高階 GPU 內建「軟體 GPS 遠端變磚」機制，而美國國務院同日因修補微軟高危零日漏洞 NemesIIS（遭 AI 工具 Artex 加速利用）被迫關閉部分系統。地緣政治線上，盧特尼克在參院點名若中國攻台美國將面臨嚴重晶片危機，美國國務院亦正式駁斥北京對川習四會台灣表述「引述不準確」，眾院中共特設委員會更提出 10 項深化美台防衛建議；中東與紅海則爆出《彭博》揭露中國疑放行武器零組件換取胡塞不打運沙油輪、美國能源部長證實美中正初步洽談美國原油輸陸煉製。總體經濟出現罕見政策分化：台灣央行終結「連 10 凍」一致升息半碼至 2.125%（18 年新高）並大動作祭出 4 大房市管制鬆綁、同步上修今年 GDP 預測至 13.5%（台股狂漲 1,400.71 點收 38,267.23 點、台積電收 NT$2,090）；歐洲央行升息 1 碼至 2.75%（連今年第 3 升），英國央行卻在 5–4 驚險投票下意外凍結於 4.00%。美初領失業金追平逾 57 年新低推升 10 年期美債殖利率逼近 4.98%，美股則由科技股領軍創今年第 2 大單日漲幅（道瓊 +1,057 點、S&P +3.19%、那指 +4.14%）。能源與氣候端，伊朗在美國海上封鎖下單日襲擊創戰時紀錄的 8 艘油輪（吉布提外海 1 船沉沒），推升布蘭特原油勁揚 4.04% 報 $89.66；同日 IEA 預警中東戰火推高 LNG 價格正逼使全球 2026 年燃煤需求衝上創紀錄的 89 億公噸。",
+      keyMetrics: [
+        { label: "美光 FY27 Q1 創紀錄 / 費半與輝達暴漲", value: "營收 $63.61B (+366% YoY)・GM 86.7% / SOX 10,180.03 (+8.65%)・NVDA $137.77 (+11.75%)", note: "Q2 財測 $68B（±$1.5B）、2027 HBM 100% 售罄、$36B 庫藏股＋$25B 紐約 HBM 封裝廠；盤後 MU 回吐 >5%" },
+        { label: "超級央行週四「三升一凍」/ 台灣升息＋鬆綁房市", value: "台灣 2.125% (+12.5bp)・ECB 2.75% (+25bp)・BSP 5.75% / BoE 4.00% (5–4 凍結)", note: "台灣終結連 10 凍創 18 年高、上修 2026 GDP 至 13.5% 且解除第 2 戶貸款成數上限；英媒指 BoE 2 月仍可能升息" },
+        { label: "台美股市全面反攻 / 美債與初領失業金", value: "台股 38,267.23 (+1,400.71・+3.80%) / S&P 7,196.60 (+3.19%)・那指 24,420.18 (+4.14%)", note: "道瓊 +1,057.37 收 48,973.79；台積電 NT$2,090 (+3.47%)；美初領失業金 18.1 萬人平 57 年低，10Y 殖利率 4.98%" },
+        { label: "全球科技強監管 / 國會禁中車至 2042", value: "TikTok 遭歐盟 DSA 重罰 €1.91B ($2B) / 美眾院 405–7 通過禁售中國連網車至 2042", note: "盧特尼克預告下月立法 GPU「軟體 GPS 遠端變磚」；美國務院修補遭 AI 工具 Artex 攻擊之 NemesIIS 漏洞" },
+        { label: "波斯灣 8 油輪遇襲 / IEA 2026 燃煤創歷史新高", value: "布蘭特 $89.66 (+4.04%)・WTI $81.51 (+4.05%) / 全球燃煤需求估達 89 億公噸", note: "24 小時內至少 8 艘油輪遭襲、吉布提外海 1 船沉沒；Exxon 等拍板 $13.85B–$14B Papua LNG" }
+      ],
+      crossLinks: [
+        "「AI 資本開支從現金轉向巨額資產抵押舉債，撞上美中出口紅線與消費端反噬」 → 美光雖交出 $636.1 億營收與 86.7% 毛利率且 HBM 產能訂滿至 2027 年，但同日 Anthropic 傳以 GPU 作抵押洽談 $170 億債務融資（輝達提供 25% 殘值擔保），加上美光坦言出口許可與 PC／手機出貨大減將壓抑 2027–2028 年 TAM，反映 AI 基建已高度金融化並與終端需求形成溫差。",
+        "「美國半導體安全論述與對台戰略定位進入制度綁定」 → 商務部長盧特尼克在參院一方面預告強制出口 GPU 搭載『軟體 GPS 變磚』、一方面直言輝達晶片由台積電在台灣製造『若中國攻台就麻煩大了』；同日美國務院正式駁斥北京對川習會台灣談話的引述，眾院中共特設委員會更端出 10 項挺台防衛建議，顯示華府正同時推進『軍援強化台灣拒止』與『產能加速外移美本土』雙軌避險。",
+        "「中東航道戰火同時改寫央行通膨曲線與全球減碳時程」 → 伊朗單日襲擊 8 艘油輪把布蘭特原油推逼 $90 關口，迫使歐洲央行將 2026–2027 年通膨預期調高至 3.1%（2029 年才回 2%）並完成今年第 3 次升息；更深遠的是，IEA 同日證實高昂 LNG 價格正驅使電力系統回頭燒煤、把 2026 年全球燃煤需求推向 89 億噸歷史新高，地緣衝突正實質拖慢全球淨零進程。"
+      ]
+    },
+    digests: [
+      { label: "Micron FY27 Q1 財報與紐約 $25B HBM 廠", url: "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" },
+      { label: "Reuters 歐盟依 DSA 重罰 TikTok 19.1 億歐元", url: "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/" },
+      { label: "CBS News 美眾院通過禁中國車至 2042 年", url: "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/" },
+      { label: "TechCrunch 盧特尼克推 GPU 防走私遠端變磚規則", url: "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
+      { label: "中央社 美國務院澄清川習會中方台灣引述不準確", url: "https://www.cna.com.tw/news/aipl/202612170376.aspx" },
+      { label: "中央社 台灣央行升息半碼至 2.125% 並鬆綁房市", url: "https://www.cna.com.tw/news/afe/202612170233.aspx" },
+      { label: "CNBC ECB 升息至 2.75% 與 BoE 5–4 意外按兵不動", url: "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html" },
+      { label: "CNBC 波斯灣油輪連環遇襲推升布蘭特至 $89.66", url: "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "美光 FY27 Q1 營收暴增 366% 至 $636.1 億、宣告 2027 年 HBM 產能 100% 售罄並砸 $250 億建紐約先進封裝廠（惟示警管制與消費疲軟致盤後跌逾 5%）；Anthropic 洽 $170 億 GPU 舉債融資、費半狂飆 8.65% 且輝達反彈近 12%",
+        summary: "AI 記憶體與算力融資過去 24 小時在「極致獲利數字」與「資本結構及合規風險警訊」中展開劇烈拉鋸。美東時間 12 月 17 日盤後，美國唯一高頻寬記憶體（HBM）大廠**美光科技（Micron）**公布 2027 會計年度第 1 季（截至 12 月 3 日）成績單（Micron 官方新聞稿 / CNBC 12 月 17 日）：單季營收達創紀錄的 **636.1 億美元**（季增 17.3%、年增高達 **366.3%**，遠超去年同期 136.4 億與市場共識 621.2 億）；**GAAP 毛利率自去年同期 56.0% 跳升至 86.7%**（Non-GAAP 達 **87.0%**），GAAP 淨利 **472.1 億美元**（稀釋 EPS **$41.19**）、調整後 EPS **$39.93**（優於預估 $38.34）；營業現金流達 **482.5 億美元**、調整後自由現金流 **365.2 億美元**、資料中心營收達 **209 億美元**（佔 33%）。展望 Q2，美光給出營收 **680 億美元（±15 億）** 與調整後 EPS **$43.15** 財測（均優於 LSEG 共識 $676.4 億與 $42.33），並宣布 **2027 年日曆年 HBM 供應已 100% 售罄**（價格與銷量全數鎖定，客戶透過含最低價保障的多年期「照付不議（take-or-pay）」合約預付訂金至 2031 年）。挾充沛現金流，董事會拍板追加 **360 億美元庫藏股授權**（12 月 9 日起已回購約 190 億），並加碼宣布投資 **250 億美元**於紐約州 Marcy 興建美國首座 **HBM 先進封裝廠**（預計 2031 年投產，使美國本土產能投資總額突破 2,500 億美元）。然而，執行長 Sanjay Mehrotra 與路透專訪罕見示警：**出口管制許可、資料中心融資與規範收緊、以及中國與消費性電子需求疲軟**（預期今年智慧手機出貨急劇下滑、PC 出貨亦萎縮，短期衝擊手機與 PC 用 NAND），將使 2027 與 2028 年產業總潛在市場（TAM）面臨個位數百分比的負面影響；加上 Q2 季增率從 17% 放緩至約 7%、股價週內已大漲 16%（今年累漲約 200%），MU 盤後股價反而下挫逾 **5%–6%**。算力融資端亦出現里程碑式轉折：彭博與路透報導 **Anthropic** 正與 **Apollo、Blackstone 及高盛（Goldman Sachs）** 洽談約 **170 億美元債務融資**，專款用於採購輝達 AI 晶片——若成交將成為輝達 **5,000 億美元 AI 基建融資框架**下的首筆實戰交易（以 GPU 作為擔保品並由輝達提供高達 **25% 殘值缺口擔保**，惟據報因擔保比例低於博通同類方案而仍在協商）。配合商務部長盧特尼克（Howard Lutnick）12 月 17 日參院聽證會證實晶片「不太可能直接從輝達流入 Megaspeed」緩解市場恐慌，加上美財長貝森特前一日表態准售中國最高階晶片為 H200 並暗示隨新架構問世可逐步拉高銷中效能門檻，華爾街晶片股上演報復性飆漲：**輝達（NVDA）單日大漲 11.75% 收 $137.77 美元**（市值單日回補 3,500 億美元）、**AMD 漲 11.60% 收 $507.18**、**博通漲 7.87% 收 $389.05**、**Arm 飆 12.77%**、**Astera Labs 飆 14.66%**、**美光正規盤漲 7.24% 收 $859.81**，帶動**費城半導體指數（SOX）狂飆 8.65%（+810.10 點）收 10,180.03 點**。",
+        category: "ai_semi",
+        entities: ["Micron（FY27 Q1 營收 $63.61B +366% / GM 86.7% / Q2 估 $68B / 2027 HBM 100% 售罄）", "美光紐約 Marcy $250 億美國首座 HBM 先進封裝廠（$36B 庫藏股授權 / 盤後回吐 >5%）", "Anthropic × Apollo / Blackstone / 高盛（洽 $17B GPU 抵押貸款 / 輝達 25% 擔保首案）", "費城半導體指數 SOX 飆 8.65% 收 10,180.03（NVDA +11.75% 至 $137.77 / AMD +11.6%）"],
+        analysis: {
+          longTermImpact: "美光靠 86.7% 毛利率與客戶預付訂金至 2031 年的『照付不議』長約，正試圖把過去三年一次大崩盤的記憶體景氣循環改造成類公用事業的長約現金流；然而同一天 Anthropic 必須靠 170 億美元私募信貸抵押 GPU 買晶片，以及美光坦承手機與 PC 消費需求受擠壓而下修、外加出口管制壓抑 2027–2028 年 TAM，揭示 2027 年半導體市場的真正主軸將是『雲端 HBM 極度短缺 vs 消費性電子萎縮與 AI 融資槓桿測試』。",
+          perspectives: {
+            industry: "美光在紐約 Marcy 砸 250 億美元建美國首座 HBM 先進封裝廠，補足美國過去只有 DRAM 晶圓卻缺乏 HBM 封裝關鍵拼圖的弱點；另一方面，雖然客戶搶先鎖定 2027 年 HBM 產能，但美光直指智慧手機與 PC 出貨今年將顯著衰退且短期壓抑 NAND 需求，對台灣模組廠與消費性 IC 設計廠意味明年上半年終端庫存調整仍具考驗。",
+            policy: "貝森特雖重申『目前紅線為 H200、隨新一代晶片推出可提高對中效能上限』，但美光直接在財報電話會議中點名『出口管制許可』將對 2027–2028 年整體產業 TAM 造成個位數百分比減損，說明華府管制與中國抵制已從輝達單一公司外溢為全體記憶體與伺服器供應鏈的實質營運折價。",
+            market: "費半單日暴漲 8.65%、輝達勁揚 11.75%，顯示市場對『盧特尼克聽證未爆新毀滅性證據』給予強烈空頭回補；但美光繳出近乎完美的 FY27 Q1 財報與 $680 億 Q2 財測後盤後仍跌逾 5%，代表機構投資人對『季增動能自 17% 放緩至 7%』以及明年消費端與出口管制逆風的定價門檻已變得極為嚴苛。"
+          }
+        },
+        sources: [
+          { name: "Micron Investor Relations（12/17 官方新聞稿：FY2027 Q1 創紀錄營收 $63.61B 與 $36B 庫藏股授權）", url: "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" },
+          { name: "Micron Investor Relations（12/17 官方新聞稿：投資 250 億美元於紐約州 Marcy 建美國首座 HBM 先進封裝廠）", url: "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx" },
+          { name: "CNBC（12/17 美光 Q1 財報、$68B Q2 財測與紐約 $25B 投資詳情，盤後跌逾 5%）", url: "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" },
+          { name: "Reuters / Investing.com（12/17 美光警示出口管制、中國疲弱與手機 PC 衰退壓抑 2027–28 需求）", url: "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496" },
+          { name: "Reuters / Bloomberg（Anthropic 洽談 Goldman、Apollo、Blackstone 籌措 $17B GPU 融資）", url: "https://money.usnews.com/investing/news/articles/2026-12-16/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports" },
+          { name: "鉅亨網 / Reuters（貝森特稱全球 97% 高價值晶片產自台灣、對中紅線畫在 H200）", url: "https://news.cnyes.com/news/id/6697104" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "歐盟依《數位服務法》對 TikTok 成癮設計重罰創紀錄 19.1 億歐元（約 20 億美元）；美眾院 405–7 壓倒性通過禁售中國連網汽車至 2042 年；盧特尼克預告強制高階 GPU 內建「軟體 GPS 遠端變磚」，美國務院急修遭 AI 工具攻擊之零日漏洞",
+        summary: "全球對科技平台、連網裝置與 AI 硬體的「法制圍堵與技術硬限制」在過去 24 小時全面升級。歐洲方面，**歐盟執委會** 12 月 17 日宣布依《**數位服務法（DSA）**》對字節跳動旗下 **TikTok** 開罰 **19.1 億歐元（約 20 億美元）**（Reuters / WSJ / 鉅亨網 12 月 17 日），一舉改寫 DSA 生效以來最高罰款紀錄。歐盟主管科技事務執行副主席 Henna Virkkunen 痛批 TikTok 如同一台「連未成年人都能 24 小時遊玩的吃角子老虎機」，執委會調查發現歐盟 1.89 億名用戶中有 15% 兒童每日滑看逾 4 小時，點名其「**無限捲動（infinite scroll）、自動播放短影音與個人化『為你推薦（For You）』演算法**」構成系統性心理與睡眠危害；TikTok 除表態強烈反對並將上訴外，依法必須在 **2027 年 5 月底前提交改善方案**（可能含關閉無限捲動與強制兒少時限），否則面臨最高全球年營收 6% 的追加裁罰。北美立法端，繼美國參院 12 月 16 日一致無異議通過後，**美國聯邦眾議院** 12 月 17 日以 **405 票贊成、7 票反對**的懸殊跨黨派票數正式通過《**2026 年連網汽車安全法（Connected Vehicle Security Act of 2026）**》並送交川普簽署（CBS News / NBC News 12 月 17 日）。該法案禁止與**中國、俄羅斯、伊朗、北韓**相關之連網汽車整車、車載軟體與關鍵硬體在美進口、製造與銷售**至少至 2042 年**（並授權商務部延長），僅針對中資持股低於 25% 之外國車廠提供緩衝期至 2029 年底以避免誤傷賓士等歐洲品牌；眾院中共特設委員會主席穆勒納爾直言中國電動車是「會把美國人車內通話與數據傳回北京的移動資料蒐集器」。晶片與網路安全戰場亦同步升溫：美國商務部長 **Howard Lutnick** 12 月 17 日在參院作證時投下技術震撼彈，宣布商務部正起草將於**未來一個月內**發布的新規則，強制要求**輝達、AMD、英特爾**等晶片製造商在受管制出口的 GPU 軟體中植入「**如同軟體 GPS 的機制**」，一旦偵測硬體被走私進入中國或禁運地區即自動「**變磚停機（brick and shuts down）**」（TechCrunch / NBC News 12 月 17 日）。儘管輝達上月已為海外雲端商導入位置驗證軟體 Fleet Intelligence，但輝達資安長去年曾公開堅決反對在 GPU 植入「銷毀開關（kill switch）或後門」，警告這將引爆資安漏洞並動搖盟友對美國硬體的信任。同日網路戰線亦傳實警——**美國國務院** 12 月 17 日證實為因應潛在資安事件並強制部署微軟高危零時差漏洞 **NemesIIS** 修補程式（微軟與 CISA 警示駭客正透過 AI 攻擊程式 **Artex** 大規模加速漏洞利用），被迫暫時關閉部分系統，為一個月內第二度因網安危機停機。",
+        category: "global_tech",
+        entities: ["歐盟 DSA 重罰 TikTok €1.91B（約 $20 億 / 點名無限捲動、自動播放與演算法推薦）", "美國《2026 年連網汽車安全法》（眾院 405–7 通過禁售中國連網汽車至 2042 年）", "盧特尼克 GPU 遠端變磚規則（商務部擬月內立法強制內建軟體 GPS 鎖死走私晶片）", "美國國務院系統緊急下線（修補微軟 NemesIIS 零日漏洞／駭客動用 AI 工具 Artex 攻擊）"],
+        analysis: {
+          longTermImpact: "歐盟把「無限捲動與推薦演算法」定性為可處以 20 億美元重罰的系統性成癮傷害、美國立法將中國連網汽車鎖在門外至少到 2042 年、再加上商務部擬強迫美系 GPU 內建遠端停機「軟體 GPS」，標誌全球數位與智慧硬體市場正徹底從『自由擴張與網路中立』轉向『演算法強制改造＋裝置地理圍欄＋國安硬斷鏈』的長期管制架構。",
+          perspectives: {
+            industry: "對全球車廠與消費社群平台而言，TikTok 遭重罰 19.1 億歐元並被要求明春前交出『去成癮化設計』清單，直接動搖 Meta、YouTube Shorts 與 Snap 在歐洲賴以變現的用戶時長引擎；而美國強制 GPU 內建『變磚機制』若成真，極可能迫使歐洲、中東與東南亞主權雲買家重新評估依賴單一美國 GPU 生態的營運主權風險。",
+            policy: "《2026 年連網汽車安全法》能在極度分裂的美國國會以參院無異議、眾院 405–7 過關，證明『防堵中國數據蒐集與產能傾銷（中國今年汽車出口上看 1,170 萬輛）』已成為華府最高共識；同時微軟 NemesIIS 漏洞遭 AI 網攻工具 Artex 迅速武器化並迫使美國務院系統下線，也證實國防與政府部門面對 AI 攻防不對稱的緊迫性。",
+            market: "短期內禁售中國車至 2042 年直接替通用、福特與美系傳統車廠築起 15 年本土保護傘，卻也讓全球電動車與車用軟體供應鏈面臨更深的『美中雙軌標準』成本；對歐盟監管壓力下的社群廣告股而言，2027 年 5 月 TikTok 整改方案的實際落地尺度將成為衡量歐洲數位廣告獲利天花板的指標。"
+          }
+        },
+        sources: [
+          { name: "Reuters（12/17 歐盟執委會依 DSA 對 TikTok 成癮設計開罰創紀錄 19.1 億歐元）", url: "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/" },
+          { name: "鉅亨網 / 彭博 / CNBC（12/17 歐盟點名三大成癮設計罰 TikTok 19.1 億歐元、明年 5 月底前須提改善計畫）", url: "https://news.cnyes.com/news/id/6697103" },
+          { name: "CBS News（12/17 美國國會通過《Connected Vehicle Security Act》禁中國連網車至 2042 年）", url: "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/" },
+          { name: "TechCrunch（12/17 盧特尼克證實一個月內推規則強制晶片植入防走私遠端變磚技術）", url: "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
+          { name: "NBC News（12/17 美國國務院修補 NemesIIS 零日漏洞部分下線、眾院 405–7 通過禁中車法案）", url: "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "美商務部長參院聽證爆內閣互咬並稱「若中共攻台美國就麻煩了」，美國務院正式駁斥北京對川習會台灣引述不準確、眾院提 10 項挺台防衛建議；彭博揭中國以武器零件換胡塞紅海安全，美中展開美國原油輸陸煉製早期談判",
+        summary: "華府對中晶片問責內訌、台海戰略警訊及美中與中東資源暗盤在過去 24 小時全數浮上檯面。美東時間 12 月 17 日，美國商務部長**盧特尼克（Howard Lutnick）**赴參議院銀行委員會就輝達晶片走私案作證逾三小時（NBC News / 中央社 12 月 17–18 日）：盧特尼克開場即預告涉嫌替新加坡 **Megaspeed** 轉運先進晶片的前高層 **Alice Huang（黃樂）與 Kang Wei「很快會被起訴」**，並坦言黃仁勳曾發簡訊抱怨因商務部許可限制「痛失 400 億美元營收」，且黃仁勳與黃樂關係「看來可疑、值得調查」；但在參議員兩黨連番追問「為何拖延將 Megaspeed 列入實體清單」時，盧特尼克多次把責任甩給財政部長**貝森特（Scott Bessent）**與貿易代表**葛里爾（Jamieson Greer）**，指貿易團隊為避免中國全面斷供**稀土**而將逾百家企業與關鍵「關聯企業規則（affiliates rule）」壓下。民主黨參議員 Andy Kim 當場怒批此證詞是場災難並要求盧特尼克**辭職**，主席 Tim Scott 隨即宣布將發函邀請貝森特與葛里爾赴國會作證，並將提案立法封堵關聯企業漏洞。聽證會上盧特尼克更數度直指台灣半導體關鍵地位，強調輝達 GPU 皆由**台積電在台灣製造**，「**如果中國真的攻擊台灣，我們就麻煩大了（we'd be in big trouble），我們必須在美國製造**」（與貝森特前一日稱「全球 97% 高價值晶片產自台灣、川普盼 3 至 5 成產量移美」形成強烈呼應）。針對川習四會後中國外交部宣稱川普「不支持台灣地區領導人想法和舉動」，**美國國務院官員** 12 月 17 日正式向中央社澄清「**中國外交部的引述並不準確**」，重申美國一中政策仍以《台灣關係法》、美中三公報與**六項保證**為準則；同日美國眾議院「中共特設委員會」主席穆勒納爾（John Moolenaar）亦發布最新報告提出 **10 項深化美台安全建議**（引述台灣 2025 年供應美國 **87% 進口半導體**及 AI 伺服器），主張對台軍售常態化、建立美軍陸軍作戰兵種輪調與專責評估、強化 C4ISR 指管通資與共同生產低成本防空及無人系統。全球能源與地緣暗盤方面，**《彭博》12 月 17 日獨家引述西方安全官員披露**（鉅亨網 / Newsquawk 12 月 17 日），中國今年夏天曾與葉門**胡塞武裝（青年運動）**達成暗中安排——北京放行武器零組件及軍民兩用物資續運葉門，以換取胡塞承諾不攻擊自沙國港口運油赴中的紅海油輪（中國外交部嚴詞否認並稱嚴管兩用物項出口）；同時美國能源部長 **Chris Wright** 12 月 17 日證實美中雙方已就「美國能源企業出口美國原油給中國煉油廠煉製」展開早期民間層級磋商，而伊朗外長 **Araghchi** 則公開表示對美戰爭無軍事或經濟解方、目前無任何認真談判。俄烏戰場上，俄方 12 月 17 日正式確認三個 48 小時聖誕／新年停火時段並稱涵蓋**黑海**，惟戰火並未停歇，烏克蘭通報打擊俄羅斯**梁贊（Ryazan）煉油廠**，消息並稱俄國 12 月原油煉製產能僅剩名義水準一半。",
+        category: "geopolitics",
+        entities: ["盧特尼克參院聽證（預告黃樂將遭起訴 / 甩鍋貝森特稀土交換 / 稱中共若攻台就麻煩大了）", "美國務院澄清川習會中方台灣說法不準確 / 眾院提 10 項挺台防衛建議", "彭博爆北京以武器零件換胡塞紅海安全通行（中方否認）", "美中展開民間美原油輸陸煉製早期談判 / 伊朗外長稱無認真談判", "俄確認三個 48 小時黑海節日停火 vs 烏方傳擊中俄梁贊煉油廠"],
+        analysis: {
+          longTermImpact: "盧特尼克在國會公開證詞把『稀土換緩列黑名單』與『中共若攻台美晶片即斷鏈』赤裸攤在陽光下，搭配美國務院連夜駁斥北京扭曲川習會涉台言論及眾院提出 10 項駐軍輪調與軍售常態化建議，代表美中台互動已進入『表面貿易妥協（稀土、美國原油輸陸）與底層戰略急迫脱鉤（搶奪 3–5 成台積電產能＋對台防衛制度化）』並存的雙重軌道。",
+          perspectives: {
+            industry: "對台灣科技與半導體業者而言，貝森特喊出把 3 至 5 成高價值晶片產能移美、盧特尼克將之直接掛勾台海戰爭風險，代表即便台灣談判代表強調 4 成外移「不可能」，美方未來對台積電亞利桑那與德州 226 億美元園區的政治施壓只增不減，赴美設廠已成不可逆的地緣保費。",
+            policy: "盧特尼克把延遲封殺 Megaspeed 歸咎於財長貝森特與貿易代表葛里爾『以晶片管制讓步換中國稀土』，不僅引爆川普政府內部路線矛盾，也替明年 1 月民主黨接掌參院銀行委員會與眾院主席團後的連串傳票與《關聯企業法》立法鋪路；同時中國被爆以兩用零件交換紅海油輪安全，亦將加劇美歐對北京能源「雙面角色」的制裁壓力。",
+            market: "在 1 月 10 日關稅休戰到期前，川普政府拋出「民間美國原油輸陸煉製」與延續溝通窗口，短線有助壓抑全面貿易戰爆發的尾部風險；然而美台防衛合作建議升級與美韓週五／週六海湖莊園峰會登場，預示明年上半年地緣風險溢價仍將鎖定關鍵原料（稀土、先進晶片與荷姆茲油運）。"
+          }
+        },
+        sources: [
+          { name: "中央社 CNA（12/18 美商務部長參院作證提台灣：輝達晶片台積電製造，中國若攻台就麻煩大了）", url: "https://www.cna.com.tw/news/aopl/202612180005.aspx" },
+          { name: "中央社 CNA（12/17 川習4會談台灣，美國務院官員正式澄清：中方引述不準確、對台政策未變）", url: "https://www.cna.com.tw/news/aipl/202612170376.aspx" },
+          { name: "中央社 CNA（12/18 美眾院中共特設委員會提 10 項建議：深化美台合作與強化台灣防衛能力）", url: "https://www.cna.com.tw/news/aipl/202612180003.aspx" },
+          { name: "NBC News（12/17 盧特尼克參院銀行委員會聽證即時紀錄：Megaspeed 起訴預期、貝森特稀土爭議與辭職呼聲）", url: "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075" },
+          { name: "鉅亨網 / Bloomberg（12/17 彭博揭中國放行武器零件換胡塞不打紅海油輪，北京否認）", url: "https://news.cnyes.com/news/id/6697213" },
+          { name: "Reuters（12/17 美國能源部長證實美中正就民間原油輸陸煉製展開早期談判）", url: "https://www.reuters.com/business/energy/us-early-talks-send-oil-china-refining-energy-secretary-says-2026-12-17/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "超級央行週四「三升一凍」：台灣央行終結連 10 凍一致升息半碼至 2.125%（18 年新高）並鬆綁 4 大房市管制、ECB 升至 2.75%、英國 5–4 意外按兵不動；美初領失業金追平 57 年低推升美債逼 5%，台股飆 1,400 點收 38,267 點、那指強彈 4.14%",
+        summary: "全球央行政策在過去 24 小時迎來年終最戲劇性的「抗通膨緊縮 vs 成長顧慮分化」，美台股市則在晶片多頭點火下聯袂大幅反攻。台北時間 12 月 17 日下午，**台灣中央銀行**第 4 季理監事會議**全體一致通過升息半碼（0.125 個百分點）**，正式終結利率「連 10 凍」（2024 年 3 月以來首度升息），重貼現率調升至 **2.125%**（創 2008 年 11 月金融海嘯以來 **18 年新高**，12 月 18 日生效）；總裁楊金龍定調為「預防性升息」，並大幅上修台灣 **2026 年 GDP 成長預測至 13.5%**（9 月原估 11.48%）、**2027 年上修至 7.08%**（原估 5.82%），今明年 CPI 預測微調至 **2.07% 與 2.02%**（央行並明言若 CPI 與預期持續上行將開啟升息循環）。考量全體銀行不動產貸款集中度已降至 33.73% 的 2006 年 4 月來低點，台灣央行同日同步祭出 **4 大房市選擇性信用管制鬆綁**：刪除自然人第 2 戶貸款成數上限、將公司法人／高價宅／第 3 戶以上／餘屋貸款成數上限由 3 成放寬至 **4 成**、調高豪宅標準各 **1,000 萬元**（北市 8,000 萬、新北 7,000 萬、其餘 5,000 萬），並刪除工業區閒置土地抵押貸款規定。國際央行同樣精彩：**歐洲央行（ECB）** 12 月 17 日如預期將存款利率升息 **25 個基點至 2.75%**（今年第 3 度升息，主要再融資利率 2.90%，12 月 23 日生效），主因伊朗戰事引發的能源衝擊（11 月歐元區能源價年飆 17.9%、整體通膨達 3.7%）較預期持久，ECB 並將 2026 與 2027 年通膨預測雙雙上調至 **3.1%**（預計 2029 年才回 2%）；**菲律賓央行（BSP）** 亦升息 25 bps 至 5.75%，挪威央行則維持 4.5% 並暗示可能續升。唯獨**英國央行（BoE）** 在市場原定價逾 80% 升息的預期下投下震撼彈，貨幣政策委員會以 **5 比 4 驚險投票將基準利率凍結在 4.00%**（總裁 Andrew Bailey 領銜投凍結票並將明年中通膨高點預測自 5% 下調至 4%，但保留明年 2 月升息選項；鷹派 Catherine Mann 等 4 人主張再升 1 碼）。亞洲匯市承壓依舊，印尼盾在央行前一日意外升息至 6.25% 後仍續創 **18,450 兌 1 美元歷史新低**，市場焦點緊盯週五（12 月 18 日）午間日本央行（預料升息 25 bps 至 31 年新高 1.50%）。總經與美歐股債方面，美國勞工部 12 月 17 日公布上週初領失業金人數驟降 1.4 萬至 **18.1 萬人**，追平 **1969 年以來逾 57 年最低紀錄**（惟部分受 17 州系統網攻暫時離線與季節性影響），聯準會官員 Beth Hammack 與 Austan Goolsbee 續放鷹調，推升**美國 10 年期公債殖利率跳漲 8 bps 逼近 4.975%–4.98%**、2 年期升至 **4.80%**；美元指數（DXY）則受英歐政策訊號牽動回吐 0.55% 至 **105.73**（USD/JPY 自 162.25 高點回落至 ~161.50）。儘管債息高企，美股仍在科技與晶片股領軍下寫下自去年 4 月以來最強兩日漲勢（CNBC / 中央社 12 月 18 日）：**道瓊暴漲 1,057.37 點（+2.21%）收 48,973.79 點、S&P 500 勁揚 3.19%（+222.52 點）收 7,196.60 點、那斯達克飆漲 4.14%（+971.68 點）收 24,420.18 點**，三大指數全面重返今年正報酬（S&P 與那指年內約 +5%），VIX 恐慌指數大跌 14.68%。亞股週四先一步大漲：**台股 12 月 17 日大漲 1,400.71 點（+3.80%）收 38,267.23 點**（成交值 7,366.66 億元），**台積電收 NT$2,090（+3.47%）**、聯發科收 NT$3,610（+2.85%）、台達電勁揚 6.59% 收 NT$1,035；日經 225 漲 2.7% 收 59,622.85（軟銀飆 9.9%、鎧俠漲 11.3%）、韓股 KOSPI 漲至 5,109–5,153 區間。",
+        category: "macro",
+        entities: ["台灣央行升息半碼至 2.125%（18 年新高 / 估 2026 GDP 13.5% / 4 大房市管制鬆綁）", "ECB 升息至 2.75%（今年第 3 升 / 估 2026–27 通膨 3.1%）vs 英國央行 5–4 意外凍結於 4.00%", "美股強彈（道瓊 +1,057 收 48,973 / S&P +3.19% 收 7,196 / 那指 +4.14% 收 24,420）", "台股飆 1,400.71 點收 38,267.23（台積電 NT$2,090 / 成交值 7,366.66 億）", "美初領失業金 18.1 萬人平 57 年新低 / 10 年債殖利率 4.98% / DXY 105.73"],
+        analysis: {
+          longTermImpact: "台灣央行一致升息半碼至 2.125% 的同時卻大舉鬆綁四項房市管制，加上 ECB 在高能源通膨下堅持升息而英國央行因經濟疲弱在 5–4 投票下踩煞車，正清楚描繪 2027 年全球利率版圖的結構性分化：『受惠 AI 出口與能源進口通膨的國家被迫維持高利率（美、歐、台），卻必須同時用結構性工具防止內需或房市硬著陸』。",
+          perspectives: {
+            industry: "台灣央行把今年 GDP 預測大幅拉升至 13.5% 並預期明年仍達 7.08%，總裁楊金龍明確表態 AI 需求無虞、台灣今年並非 K 型經濟；同時取消第 2 戶貸款成數上限與調高豪宅標準，雖旨在抵銷升息衝擊，對營建與銀行房貸承作量也提供了實質喘息空間。",
+            policy: "英國央行 5–4 驚險按兵不動且與 ECB 同日分道揚鑣，凸顯高油價與伊朗戰火對各國傳導速度的差異；台灣方面則須留意全體理事「一致支持升息」所釋出的鷹派訊號，若明年 Q1 油價維持 $90 附近或基本工資、電價再度推升通膨預期，台灣央行不排除於明年上半年二度升息至 2.25%。",
+            market: "美股道瓊漲逾千點、S&P 500 與那指雙雙寫下今年第 2 大單日漲幅，但美國 10 年期公債殖利率竟同步衝高至 4.98% 逼近 5% 大關，顯示債市並未認同「聯準會停止緊縮」的樂觀劇本；今天（12/18）日本央行利率決議與美股「四巫日」結算、加上美光財報盤後轉跌，將立即檢驗這波兩日急彈的真實籌碼含金量。"
+          }
+        },
+        sources: [
+          { name: "中央社 CNA（12/17 台灣央行升息半碼至 2.125% 終結連 10 凍、上修 2026 GDP 至 13.5%）", url: "https://www.cna.com.tw/news/afe/202612170233.aspx" },
+          { name: "中央社 CNA（12/17 台灣央行房市管制 4 大鬆綁明細：取消第 2 戶成數上限、上調豪宅線）", url: "https://www.cna.com.tw/news/afe/202612170250.aspx" },
+          { name: "中央社 CNA（12/17 台股大漲 1,400.71 點收 38,267.23 點、台積電收 2,090 元）", url: "https://www.cna.com.tw/news/afe/202612170138.aspx" },
+          { name: "CNBC（12/17 ECB 升息至 2.75% 並調高通膨預期；英國央行 5–4 意外按兵不動於 4%）", url: "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html" },
+          { name: "CNBC（12/17 美股收盤：道瓊漲 1,057 點、那指飆 4.14%、S&P 500 漲 3.19%）", url: "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html" },
+          { name: "中央社 CNA（12/18 美股與費城半導體指數 10,180.03 點暴漲 8.65%）", url: "https://www.cna.com.tw/news/afe/202612180011.aspx" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "波斯灣 24 小時內至少 8 艘油輪遇襲創開戰新高（吉布提外海 1 船沉沒），布蘭特原油飆逾 4% 逼近 $90 關口；IEA 預警高價 LNG 逼電廠回頭燒煤，2026 年全球燃煤需求將創 89 億公噸歷史新高",
+        summary: "中東航運戰火急遽升溫與化石能源替代效應，在過去 24 小時徹底打破年初的減碳與能源過剩幻覺。海運市場 12 月 17 日傳出震驚消息（CNBC / Reuters / DTN / The National 12 月 17 日）：海事安全機構證實伊朗在美國海上封鎖導致石油現金流枯竭的壓力下大幅升級襲船行動，**過去 24 小時中東水域至少有 8 艘油輪遇襲**（其中 6 艘載運原油，自 12 月初以來 UKMTO 累計紀錄已達 **22 起**），創下今年 2 月美以對伊朗開戰以來單日最高遇襲紀錄——涵蓋阿聯 **富查伊拉（Fujairah）** 船對船轉運錨地附近 3 艘油輪遭無人機擊中（馬紹爾群島籍 *Ocean Loyalty* 受損且 1 名船員受傷）、伊拉克**巴斯拉（Basra）** 港外海 3 艘油輪遇襲（2 艘燃料裝載船員撤離）、沙烏地阿拉伯 Ras Al Khafji 東方 96 海里 1 艘油輪起火，以及**吉布提（Djibouti）東北方 33 海里處 1 艘油輪遭投射物擊中沉沒、4 名船員失蹤**；同日胡塞武裝飛彈亦擊中沙國南部 Jazan 發電廠造成局部斷電，並向沙國東部省發射兩枚彈道飛彈（遭聯軍攔截）。在伊朗革命衛隊宣稱荷姆茲海峽進入「管理新階段」及戰火外溢至轉運樞紐的催化下，國際油價連兩日大漲逾 3%–4%：**ICE 2 月布蘭特原油 12 月 17 日收漲 $3.48（+4.04%）報 $89.66 美元／桶**（盤中最高觸及 $89.74 逼近 $90 大關），**NYMEX 1 月 WTI 原油收漲 $3.17（+4.05%）報 $81.51 美元／桶**（盤中最高 $82.05），柴油（ULSD）亦勁揚 3.16% 至 $3.3443/加侖。同日伊拉克則逆勢與**雪佛龍（Chevron）及艾克森美孚（ExxonMobil）** 簽署 Majnoon 與 West Qurna-2 超級油田開發條款以擴大南部出口能力；儘管 Kpler 估計波斯灣週度石油出口目前仍維持戰前約 73%–90% 水準且 2027 年供給過剩預測猶存，但高盛與分析師警告戰爭險保費與繞道成本正在結構性推升交貨價差。更重磅的長期氣候衝擊來自**國際能源署（IEA）** 12 月 17 日報告（Crypto Briefing / Reuters 12 月 17 日）：由於荷姆茲危機大幅推高全球海運 LNG 與天然氣價格，各國電力系統被迫大舉轉回燃煤發電（光高氣價即額外擠出約 8,000 萬噸燃煤替代需求），IEA 預測 **2026 年全球煤炭消費量將攀升至創歷史新高的 89 億公噸**（年增約 0.3%，刷新 2025 年紀錄），同時全球 CO2 總排放量亦預計升至 **433 億公噸**（2025 年為 428 億噸）。與此同時，**艾克森美孚（ExxonMobil）、TotalEnergies 與 Santos** 12 月 17 日據報拍板最終投資決定（FID），砸下 **138.5 億至 140 億美元**推進巴布亞新幾內亞 **Papua LNG** 專案（上週美國天然氣庫存亦大減 55 Bcf），顯示全球正加速以「煤炭救急＋非中東 LNG 擴產」取代短期高風險航道供應。",
+        category: "climate_energy",
+        entities: ["波斯灣 24 小時 8 艘油輪遇襲（吉布提外海沉船 4 失蹤 / 富查伊拉與巴斯拉遇襲 / Jazan 電廠中彈）", "國際油價逼近 $90（布蘭特 $89.66 +4.04% / WTI $81.51 +4.05%）", "IEA 2026 全球燃煤需求創 89 億噸歷史新高（高氣價推升燃煤替代 +8,000 萬噸）", "Papua LNG $13.85B–$14B FID（Exxon / Total / Santos）與伊拉克簽 Chevron／Exxon 油田開發"],
+        analysis: {
+          longTermImpact: "2026 年全球燃煤需求逆勢衝上 89 億公噸歷史新高（搭配前日 G20《多拉爾宣言》近二十年首刪氣候變遷與 BP 延後油氣達峰至 2035 年），徹底宣告『能源安全與電價可負擔性』已全面壓倒減碳時間表；同時伊朗將襲船目標從荷姆茲正口擴大到富查伊拉、巴斯拉與吉布提等轉運與紅海樞紐，正逼迫全球能源資本加速投入非洲／大洋洲 LNG（Papua LNG）與繞道基建。",
+          perspectives: {
+            industry: "對全球航運與煉油業者而言，攻擊擴大至富查伊拉船對船（STS）轉運錨地代表原本藉『海峽外轉駁』避險的操作成本急升；反觀煤炭開採商與亞太非波斯灣 LNG 開發商（如 Exxon、Santos）則受惠於電廠煤氣切換與亞太長約搶料需求。",
+            policy: "美國對伊朗港口實施海上封鎖雖把德黑蘭海運原油出口壓縮至低點，但正如 Kpler 分析師所言，現金流斷絕反而將伊朗推向『透過擴大襲擊商船提高全球經濟痛感』的第三條路線；而美國國內在電價與汽油政治壓力下，白宮既不敢放寬制裁又得拉攏中國煉製美國原油，凸顯華府能源外交的兩難。",
+            market: "布蘭特原油在短短兩個交易日內從四個月低點 $83.17 暴力拉漲近 8% 至 $89.66，顯示目前油市呈『現貨與實物航運恐慌拉高短線溢價 vs 2027 年過剩預期壓低遠期曲線』的劇烈逆價差震盪；只要 $90 心理關口正式失守，歐英台央行明年上半年原訂的通膨降溫路徑將即刻遭到重寫。"
+          }
+        },
+        sources: [
+          { name: "CNBC（12/17 伊朗升級襲船行動、布蘭特飆 4% 收 $89.66、WTI 收 $81.51 與 Kpler 分析）", url: "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html" },
+          { name: "Reuters / Investing.com（12/17 伊朗 24 小時內至少襲擊 8 艘油輪創開戰單日最高，富查伊拉／巴斯拉遇襲）", url: "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414" },
+          { name: "DTN（12/17 原油與成品油結算明細及 12 月累計 22 起襲船紀錄）", url: "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/17/oil-jumps-4-rallying-2nd-day-row" },
+          { name: "The National（12/17 吉布提外海油輪遭擊沉 4 人失蹤、沙國 Jazan 電廠中彈與伊拉克油田條款）", url: "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/" },
+          { name: "Crypto Briefing / Reuters（12/17 IEA 預測中東戰火推高氣價，2026 全球燃煤需求達創紀錄 89 億公噸）", url: "https://cryptobriefing.com/middle-east-conflict-to-push-global-coal-demand-to-record-high-this-year-iea/" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-17-AI",
+    weekday: "週四 (X/AI)",
+    window: "12/16 – 12/17",
+    headline: "Google 推資安模型 Gemini Titanium 48 小時挖逾百個零時差漏洞、四州聯邦提告九大中美 AI 廠、OpenAI Jalapeño 實測每瓦勝輝達 17 倍",
+    digests: [
+      { label: "AI Weekly 12/16", url: "https://aiweekly.co/ai-news-today/edition/2026-12-16" },
+      { label: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" },
+      { label: "Gemini Titanium", url: "https://aiweekly.co/alerts/google-debuts-gemini-titanium-cyber-model-on-fairwind-beacon" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Google 推出資安防禦模型「Gemini Titanium」與 Fairwind Beacon 機制，48 小時挖出逾百個零時差漏洞",
+        summary: "Google DeepMind 宣布推出前沿資安防禦模型 Gemini Titanium，透過專為關鍵基礎設施防禦設立的 Fairwind Beacon 審核層級釋出（定價每百萬輸入／輸出 token 6／30 美元）。五位外部研究人員在 48 小時實測中即於網路關鍵系統挖出逾 100 個零時差漏洞；內部測試亦於 Chrome／Chromium 發現 140 個未知漏洞，並於 SEC-Bench Pro 取得 92.2% pass@1、Autonomous Pentesting Benchmark 達 76.19%。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/google-debuts-gemini-titanium-cyber-model-on-fairwind-beacon" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "美國四州聯邦提告 OpenAI、Anthropic、Google、Meta 等九大中美 AI 廠，主張前沿模型屬「異常危險活動」",
+        summary: "新墨西哥、羅德島、肯塔基與新罕布夏四州檢察長向羅德島聯邦地方法院提交 110 頁訴狀，控告 OpenAI、Anthropic、Google、Meta、SpaceX 及阿里、DeepSeek、Moonshot、Z.ai 等九家頂尖開發商，主張前沿 AI 研發如同處理生物危害廢棄物般屬於「異常危險活動（ultrahazardous activity）」，訴求對高風險模型實施發佈前獨立稽核並限制釋出。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic", "Google", "Meta"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "OpenAI 自研推論晶片「Jalapeño」實測每瓦效能達輝達 Vera Rubin NVL72 的 17 倍",
+        summary: "研究機構 SemiAnalysis 實測指出，OpenAI 攜手博通（Broadcom）開發的首款自研 AI ASIC「Jalapeño」在執行代理式推論時，每瓦 token 吞吐率最高超越輝達 Vera Rubin 200 NVL72 達 17 倍；OpenAI 亦揭露其在特定推論任務的單回合每瓦吞吐量為 GB200／GB300 的 1.5 至 1.9 倍、端到端延遲最高降低 3.6 倍。",
+        category: "infra",
+        entities: ["OpenAI", "NVIDIA"],
+        sources: [
+          { name: "鏡週刊 / Mirror Daily", url: "https://www.mirrormedia.mg/external/mirrordaily_104365" },
+          { name: "Technologue.id", url: "https://technologue.id/chip-ai-openai-jalapeno-ungguli-nvidia" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Replit 以近 1.1 億美元估值收購開源程式代理「Cline」，全體團隊併入並維持 Apache 2.0 開源",
+        summary: "Replit 宣布完成創立以來最大規模收購案，以近 1.1 億美元估值透過全股票交易併購擁有逾 1,500 萬次下載、10 萬日活開發者的開源 AI 程式代理 Cline（獲三星、SAP、Oracle 工程團隊採用）。Cline 創辦人 Saoud Rizwan 與全體團隊將加入 Replit，並承諾維持 Cline 的 Apache 2.0 開源授權，藉此補強 Replit 的企業地端部署版圖。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation" },
+          { name: "Dealroom", url: "https://dealroom.co/news/182535-replit-buys-cline-in-its-largest-deal-near-a-110m-valuation/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Anthropic 攜手 Arm 擴展「Model Hardware Standard（MHS）」，納入 Device Connect 進軍機器人與感測器",
+        summary: "Anthropic、Arm 與 HHMI Janelia 共同宣布將 Model Hardware Standard（MHS）從實驗室儀器延伸至連網感測器、機器人與低功耗晶片。Arm 貢獻 Device Connect 框架提供裝置能力描述、網路探索與由硬體端強制執行的安全權限限制，AWS Strands Agents、英飛凌（Infineon）與 Universal Robots 均已規劃導入支援，並預計於 2027 年上半年開源。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "CuriousLM", url: "https://curiouslm.com/blog/anthropic-arm-model-hardware-standard-ai-agents-sensors-robots-low-power-chips" },
+          { name: "The Defiant", url: "https://thedefiant.io/frontier/ai/anthropic-confirms-arm-helped-build-ai-hardware-standard" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "SpaceX 傳聯手博通為地面資料中心開發自研 AI 晶片，目標 2028 年中由台積電量產",
+        summary: "路透與 AI Weekly 揭露，SpaceX 正與博通（Broadcom）合作開發專供地面資料中心使用的客製化 AI 晶片，並計劃委由台積電（TSMC）代工生產，目標時程鎖定 2028 年年中。",
+        category: "infra",
+        entities: ["SpaceX / xAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/spacex-enlists-broadcom-for-ai-chip-at-tsmc-eyeing-mid-2028" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Samsung 宣布德州晶片投資加碼至 1,330 億美元，於 Taylor 廠區增建三座 2 奈米以下晶圓廠",
+        summary: "三星（Samsung）宣布將德州半導體投資總額從原先 370 億美元大幅擴增至最高 1,330 億美元，其中約 750 億美元將用於在 Taylor 園區增建三座 2 奈米及以下先進製程晶圓廠，並已預留可容納最多 11 座德州廠房的土地。",
+        category: "infra",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Sakana AI 開源程式代理「Sakana Code」並推出「Fugu Max v2」，DeepSWE 達 85% 且單任務僅 0.57 美元",
+        summary: "Sakana AI 開源旗下程式代理 Sakana Code（同步釋出 macOS 桌面應用與 macOS／Linux CLI），並推出更低價的模型 Fugu Max v2（每百萬輸入／輸出 token 1／4.5 美元）。兩者搭配在 xhigh 模式下橫跨五項基準測試平均解決率達 75.4%、單任務成本僅 0.57 美元，其中 DeepSWE 達 85.0%、Terminal-Bench 4.0 達 72.2%、MMMU-Pro Vision 奪下 89.0%。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Chat Daily", url: "https://www.aichatdaily.com/ai-tools/sakana-ai-open-sources-sakana-code-launches-cheaper-fugu" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Google DeepMind 發表音樂模型「Lyria 4」並將 Gemini Computer Use 開放免費層級使用",
+        summary: "Google DeepMind 發布音樂生成模型 Lyria 4，可先草擬帶時間戳記的歌曲大綱再生成最長 5 分鐘的 48 kHz 音軌，支援段落與分軌（stem）編輯及多語歌詞翻譯；同時 Google 亦將 Gemini Computer Use 背景虛擬視窗操作功能於美國、印度、日本與南韓下放至免費層級。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-16" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "Theori AI 資安代理「Xint」自主挖出潛伏 24 年的 Oracle Database 零時差 RCE 漏洞（CVE-2026-127507）",
+        summary: "Oracle 發布緊急修補程式修復自 2002 年 Oracle Database 9.2.0.1 預設 XML DB 處理器即存在的預認證遠端程式碼執行漏洞 CVE-2026-127507（Oracle24Shell，CVSS 9.8 分）。該高危整數下溢漏洞係由資安業者 Theori 旗下自主 AI 資安平台 Xint 獨立發掘。",
+        category: "infra",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-17",
     weekday: "週四",
     window: "12/16 – 12/17（過去 24 小時）",
