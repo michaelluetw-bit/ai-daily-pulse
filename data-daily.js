@@ -3,6 +3,273 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-19",
+    weekday: "週六",
+    window: "12/18 – 12/19（過去 24 小時）",
+    format: "deep-brief",
+    headline: "美商務部新增 47 實體入黑名單重擊 Megaspeed 印尼、輝達擬推海外 Vera Rubin「只租不賣」（每小時先收 $5 分潤），華為明年拚出逾 200 萬顆 AI 晶片恐卡關 HBM；高通全球裁員、美光收跌 6.2%；摩根大通衝刺明年 7 月後量子加密引爆網安股創高，EFF 發表外掛逼宮 Google 搜尋 AI；川普海湖莊園會李在明揚言不談妥貿易軍費就撤軍並宣布南韓 $2,000 億美能源投資，日本通過 66.3 兆日圓防衛戰略、歐盟第 22 輪俄制裁延至 2029 年底；日本央行 7–2 升息至 1.50%（31 年高）、美股四巫日連三紅那指週漲 5.5%、台股觸 39,409 點後收漲 170 點爆 1.06 兆天量；布蘭特原油站回 $90、韓日簽 LNG 緊急換貨備忘錄並推南韓 2040 年全面退煤。",
+    overview: {
+      summary: "過去 24 小時（台北時間 12/18 – 12/19）全球科技供應鏈管控、金融資安升級、印太地緣結盟、央行緊縮與能源安全進入多線密集定價。AI 與半導體領域，美國商務部工業與安全局（BIS）12 月 18 日於《聯邦公報》正式將涵蓋中國（3 家）與 Megaspeed 印尼子公司（Megaspeed International Indonesia）在內共 47 個實體列入出口管制實體清單，直指其對受關切遠端使用者提供大量算力；同時外媒披露輝達（NVIDIA）正向海外雲端商提出 Vera Rubin 200「只租不賣」分潤條款（保留硬體所有權，每小時先收約 5 美元、5 至 8 美元歸雲端商、逾 8 美元共同拆帳），盧特尼克亦警告客戶盡職審查不力將面臨巨額罰款。硬體基本面則呈現冷熱兩極：路透揭露華為訂出 2027 年出貨逾 200 萬顆 AI 晶片（翻倍）的內部指引，惟摩根士丹利估長鑫存儲 HBM3E 良率僅約 40%、明年僅足支應約 80 萬顆加速器；同日高通在倫敦證交所申報文件中證實因記憶體飆漲重創手機需求正進行全球裁員（含 Alphawave 約 5% 人力），美光（MU）亦因出口管制與消費疲軟示警收跌 6.2%。全球科技趨勢端，路透獨家披露摩根大通執行長戴蒙（Jamie Dimon）向銀行同業宣告目標 2027 年 7 月 1 日前達成後量子加密重大進展，結合富國銀行看多 2027 年資安支出與 AI 零時差攻擊憂慮，引爆 Palo Alto Networks（+6.0% 創歷史新高）、CrowdStrike（+6.5%–7%）、Zscaler（+6.6%–7%）、Fortinet（+7%）集體飆漲；台灣央行同日發布專題分析美國期中選舉後資料中心建置將「趨緩、更貴，但不致停擺」（2028 年部分容量遞延至 2029 年）並透過獲利、資金、風險三管道牽動股市；電子前哨基金會（EFF）則趁 Google 與 FTC 10 億美元和解之勢推出免費外掛「Just the Links」，施壓 Google 對全體用戶開放關閉 Search AI。地緣政治迎來重大轉折：川普 12 月 18 日在佛州海湖莊園第四度會晤南韓總統李在明，當場威脅若無法就美國對韓 810 億美元（1–10 月）商品逆差與軍費分攤達成更好協議「將撤出約 2.85 萬名駐韓美軍」，並預告明年擬會見北韓領導人金正恩，李在明則重申南韓國防預算目標朝 GDP 3.5% 邁進；白宮同日宣布南韓對美高達 3,500 億美元（含 2,000 億美元能源、1,200 億美元 8 座核電機組與逾 500 億美元阿拉斯加 LNG）投資承諾。同日日本高市早苗內閣通過 2022 年來首見國安戰略修訂，拍板 FY2027–2031 核心防衛預算大增 54% 至 66.3 兆日圓（約 4,110 億美元）並定於 FY2027 拍板核動力潛艦；歐盟正式通過第 22 輪對俄制裁且將經濟制裁一口氣延長 36 個月至 2029 年底，美國務院亦啟動「經濟放逐行動（Operation Economic Outcast）」新一輪伊朗石油航運制裁。總體經濟方面，日本央行 12 月 18 日以 7 比 2 升息 1 碼至 1.50%（1995 年來 31 年新高、今年三升創 1989 年來首見），總裁植田和男警示匯率對通膨傳導放大且不排除明年 1 月再升，日經 225 收漲 1.2% 報 60,482.35 點；美股「四巫日」完成連三日強彈（道瓊 +600.84 收 49,574.63、S&P +1.46% 收 7,301.33、那指 +1.92% 收 24,888.18，週漲 5.5%、三大指數年內全面轉正），美 10 年債殖利率報 4.98%、美元指數連八週收紅；台股早盤一度大漲 1,141 點衝上 39,409 點後拉回收漲 170.15 點報 38,437.38 點（台積電收 NT$2,125、富時尾盤爆 2,071 億推升全日成交逾 1.06 兆元），台灣八大公股銀宣布 12 月 21 日起調升定存利率。能源與氣候端，布蘭特原油收盤站上 $90 大關（$90.01–$90.02，週線飆逾 6%），南韓與日本 12 月 18 日在東京正式簽署 LNG 緊急供需與換貨合作備忘錄（MoC）防範荷姆茲風險，南韓並於本週敲定 2040 年全面淘汰 60 座大型燃煤機組的能源轉型路線圖。",
+      keyMetrics: [
+        { label: "BIS 新增 47 實體黑名單 / 華為 2027 AI 晶片目標", value: "47 家實體（含 Megaspeed 印尼）/ 華為目標 >200 萬顆（CXMT HBM3E 良率約 40%）", note: "輝達擬推海外 Vera Rubin 每小時先收 $5 分潤制；高通證實全球裁員（Alphawave 裁 ~5%）；美光 -6.2%" },
+        { label: "日銀 7–2 升息至 31 年高 / 日本 66.3 兆防衛預算", value: "BoJ 1.50% (+25bp・2026 年第 3 升) / 日本 FY27–31 防衛費 66.3 兆日圓 ($411B)", note: "日 11 月核心 CPI 2.6%、10Y JGB 2.695%、USD/JPY ~161.66；日本海陸自與北海道 12/18 晚 M7.2 地震發 1 週警戒" },
+        { label: "美歐台股週五收盤 / 美債與美元指數", value: "S&P 7,301.33 (+1.46%)・那指 24,888.18 (+1.92%) / 台股 38,437.38 (+170.15・成交 >1.06 兆)", note: "道瓊 +600.84 收 49,574.63（三大美指年內轉正）；台積電 NT$2,125 (+1.67%)；10Y 美債 4.98%、DXY 連 8 週漲" },
+        { label: "摩根大通後量子加密衝刺 / 網安股與 EFF 反 AI 搜尋", value: "JPM 目標 2027/7/1 / PANW +6.0% 創高・CRWD +6.5%–7%・ZS +6.6%–7%", note: "FTNT +7%、IHAK +5%；台灣央行析 AI 風險三管道；EFF 推「Just the Links」要求 Google 全面開放關閉 AI" },
+        { label: "布蘭特收站 $90 / 韓日 LNG 換貨協議與南韓 2040 退煤", value: "布蘭特 $90.01–$90.02 (週漲 >6%)・WTI $81.25 / 韓日簽 LNG 危機換貨 MoC", note: "南韓拍板 2040 年淘汰全部 60 座大型燃煤機組（至多 9 座列緊急備援）、2030 衝 100 GW 再生能源" }
+      ],
+      crossLinks: [
+        "「算力主權從『賣斷硬體』走向『雲端遠端租賃圍堵』」 → BIS 12 月 18 日將 Megaspeed 印尼等 47 家涉『向受關切遠端使用者提供大量算力』的雲端業者納入實體清單，同日輝達提出海外 Vera Rubin 保留產權『每小時先收 $5』分潤方案，意味美方管制與晶片商商業模式正同步從海關實體追蹤演進至『跨國算力營運權與客戶 KYC 穿透監管』。",
+        "「記憶體通膨與 HBM 良率瓶頸正在兩端同時擠壓中美晶片與消費電子」 → 美光昨日對手機與 PC 需求萎縮的預警在 12 月 18 日立即獲得高通證實（全球裁員、歸因記憶體漲價壓抑手機銷量），同時連華為想靠明年出貨 200 萬顆 AI 晶片填補輝達空缺，也卡在長鑫存儲 HBM3E 良率僅 40%、明年只能支應 80 萬顆加速器的物理限制。",
+        "「川普『交易式同盟』重壓印太盟友，倒逼日韓加速國防自主與區域能源互保」 → 川普在海湖莊園對李在明開出『不談妥貿易與軍費就撤離 2.85 萬駐韓美軍』並預告明年會金正恩的同時，白宮高調端出南韓 2,000 億美元美國能源投資清單；同日日本通過 66.3 兆日圓防衛躍升且日韓簽署 LNG 緊急換貨協議，顯示東亞盟友正以『巨額對美投資換保護傘＋雙邊能量與國防自保』雙軌避險。"
+      ]
+    },
+    digests: [
+      { label: "Reuters 美商務部 12/18 增列 47 實體含 Megaspeed 印尼", url: "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/" },
+      { label: "中央社 輝達「只租不賣」每小時 $5 分潤與罰款警訊", url: "https://www.cna.com.tw/news/aopl/202612180122.aspx" },
+      { label: "中央社 華為明年 200 萬顆 AI 晶片目標與高通全球裁員", url: "https://www.cna.com.tw/news/acn/202612180295.aspx" },
+      { label: "Reuters 摩根大通目標 2027/7/1 後量子加密", url: "https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/" },
+      { label: "TechCrunch EFF 推「Just the Links」施壓 Google 關搜尋 AI", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
+      { label: "White House / AP 川普海湖莊園會李在明與南韓 $200B 美能源投資", url: "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/" },
+      { label: "The Defense Post 日本通過 66.3 兆日圓防衛新戰略", url: "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/" },
+      { label: "EU Council 歐盟第 22 輪對俄制裁延長 36 個月", url: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/" },
+      { label: "CNBC 日銀升息至 1.50% 與美股四巫日連三紅收盤", url: "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html" },
+      { label: "Financial News 韓日 12/18 簽署 LNG 緊急應變與換貨合作備忘錄", url: "https://en.fnnews.com/news/202612181454348157" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "美商務部 12/18 新增 47 實體入黑名單重擊 Megaspeed 印尼與雲端轉租網、輝達擬推海外 Vera Rubin「只租不賣」（每小時先收 $5 分潤）；華為訂明年出貨逾 200 萬顆 AI 晶片恐卡關 HBM 短缺，高通證實全球裁員且美光收跌逾 6%",
+        summary: "美國對 AI 算力流向的執法封堵、晶片巨頭商業模式轉骨與記憶體缺貨引發的終端連鎖效應，在過去 24 小時同步引爆。執法面上，美國商務部工業與安全局（BIS）於 **12 月 18 日**在《聯邦公報》發布生效新規（Federal Register / Reuters / 中央社 12 月 18–19 日），以國安與技術轉移風險為由將橫跨中國、印尼、馬來西亞、新加坡、台灣、日本、阿聯等 **12 個目的地共 47 個實體**列入「**實體清單（Entity List）**」，含 **3 家中國企業**與新加坡雲端商 Megaspeed 旗下印尼子公司 **Megaspeed International Indonesia**。BIS 直指該等業者存在「重大風險」，涉嫌將先進運算產品轉供受關切最終用途，包括「**向受關切遠端使用者提供大量算力資源**」，被列管者未來取得受 EAR 規範之美國技術將面臨「推定拒絕（presumption of denial）」審查；同日彭博披露商務部長盧特尼克（Howard Lutnick）在參院聽證警告若**輝達（NVIDIA）與超微（AMD）**未能落實客戶盡職調查，可能面臨巨額民事或刑事罰款，且輝達執行長黃仁勳與 Megaspeed 前高層黃樂（Alice Huang）關係「值得調查」（惟司法部長 Todd Blanche 表示不知悉有任何即將對黃樂提起的起訴）。商業模式面上，據知情人士與中央社 12 月 18 日報導，輝達已開始向海外區域雲端商提出新一代 **Vera Rubin 200** 伺服器「**只租不賣**」新條款：輝達保留美國境外資料中心硬體所有權並要求多年期承諾，依客戶 GPU 每小時租金分帳——**輝達先收取約每小時 5 美元營收，5 至 8 美元區間歸雲端業者，超過 8 美元部分再由雙方拆帳**，且在設備閒置時輝達保留租回算力之權利（並評估擴大至美國境內部分部署）。供應鏈另一端，路透 12 月 18 日獨家揭露中國**華為（Huawei）**向供應商開出 2027 年昇騰 AI 晶片出貨量倍增至**逾 200 萬顆**的規劃指引（今年來已出貨逾 100 萬顆），藉輝達停供部分中國合規晶片之機搶市；惟華為達成目標高度受制於中芯國際良率與 **HBM 短缺**——**摩根士丹利**估計中國最大 DRAM 廠**長鑫存儲**上月甫量產 HBM3E 但良率僅約 **40%**，2027 年本土 HBM3E 僅夠支援約 **80 萬顆 AI 加速器**，迫使華為通知部分客戶改用舊款 HBM2／HBM2E 並要求客戶自行確保 HBM 料源。消費性晶片與市場反應方面，**高通（Qualcomm）** 12 月 18 日向倫敦證交所遞交收購英國 Alphawave 的監管文件，正式證實正執行**全球裁員**（估計原 Alphawave 員工約 **5%** 受影響），直指記憶體價格飆漲導致智慧手機等消費性電子銷售銳減衝擊業績；而前日財報亮眼但示警出口管制與手機 PC 疲軟的**美光（MU）** 12 月 18 日終場重挫 **6.2%**（Roundhill Memory ETF 跌逾 5%、Credo 跌 5%、Applied Optoelectronics 跌 6%），反觀**輝達**在「守門人租賃模式」護盤下抹去早盤跌幅收漲 **2.5%**。",
+        category: "ai_semi",
+        entities: ["BIS 12/18 實體清單（新增 47 實體跨 12 國 / 含 Megaspeed 印尼與 3 中企）", "輝達 Vera Rubin 海外「只租不賣」（保留產權 / 先收 $5/hr 再分帳 / 盧特尼克警告重罰）", "華為 2027 AI 晶片目標 >200 萬顆（大摩估長鑫 HBM3E 良率 40%、僅足支應 80 萬顆）", "高通證實全球裁員（記憶體漲價重創手機 / Alphawave 裁 ~5%）", "美光收跌 6.2%（DRAM ETF -5%）vs 輝達收漲 2.5%"],
+        analysis: {
+          longTermImpact: "美國 BIS 把 Megaspeed 印尼等 47 家『跨境遠端算力轉租』網路納入實體清單，搭配輝達對海外 Vera Rubin 祭出『保留硬體所有權＋每小時 $5 起跳分潤』的只租不賣機制，宣告 AI 晶片出口管制已正式從「賣方海關追蹤」跨入「全生命週期算力產權與遠端租戶 KYC 穿透監管」；當輝達從賣鏟子的硬體商轉為保留資產所有權的算力房東，其資產負債表折舊與營運責任也將同步放大。",
+          perspectives: {
+            industry: "對全球雲端與台灣伺服器代工／零組件鏈而言，輝達「只租不賣」雖能替二線 Neocloud 降低初期買斷資本支出並防堵轉運，卻也把雲端商降格為代管機房與營運商（$5–$8 區間毛利空間受限）；同時華為受困 HBM3E 良率僅 40% 且高通因記憶體漲價被迫裁員，證實高頻寬記憶體產能排擠效應正同時鎖死中國國產替代速度與全球手機換機週期。",
+            policy: "這次 BIS 12 月 18 日規則橫跨 12 個目的地（涵蓋新加坡、印尼、馬來西亞乃至於台灣、日本、阿聯等轉運節點）並直指「向受關切遠端使用者提供大量算力」，剛好趕在 1 月民主黨接掌國會前夕堵住東南亞雲端算力後門；不過盧特尼克在國會公開警告輝達與 AMD 若 KYC 失靈將負民刑事責任，顯示行政與立法部門對科技廠合規的壓力明年只會更加嚴厲。",
+            market: "美光財報繳出 86.7% 毛利率仍單日跌逾 6%、並拖累光通訊與記憶體 ETF 同步回檔，對比高通證實裁員、輝達逆勢收漲 2.5%，代表華爾街資金正在進行精準再平衡——淘汰純受消費性電子與出口管制折價拖累的元件標的，重估具備長期租賃現金流護城河與強監管定價權的平台龍頭。"
+          }
+        },
+        sources: [
+          { name: "Federal Register Public Inspection（12/18 BIS 新增與修訂 47 實體清單官方公告 PDF）", url: "https://public-inspection.federalregister.gov/2026-26009.pdf" },
+          { name: "Reuters（12/18 美國商務部增列 47 實體含 Megaspeed 印尼子公司入出口黑名單）", url: "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/" },
+          { name: "中央社 CNA（12/19 輝達晶片走私風波擴大，Megaspeed 印尼分支遭美列黑名單）", url: "https://www.cna.com.tw/news/aopl/202612190006.aspx" },
+          { name: "中央社 CNA（12/18 分析：輝達「只租不賣」先收 $5/hr 分潤機制變身 AI 算力守門人）", url: "https://www.cna.com.tw/news/aopl/202612180122.aspx" },
+          { name: "中央社 CNA（12/18 彭博：美商務部長警告輝達若客戶審查不力恐面臨巨額罰款）", url: "https://www.cna.com.tw/news/aopl/202612183006.aspx" },
+          { name: "中央社 CNA / Reuters（12/18 華為訂明年出貨逾 200 萬顆 AI 晶片恐受 HBM 短缺影響）", url: "https://www.cna.com.tw/news/acn/202612180295.aspx" },
+          { name: "中央社 CNA / Reuters（12/18 高通倫敦證交所申報證實全球裁員，反映記憶體漲價重創手機業績）", url: "https://www.cna.com.tw/news/aopl/202612180332.aspx" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "摩根大通衝刺 2027 年 7 月後量子加密點燃網安股集體創高（Palo Alto +6% 創高、CrowdStrike／Zscaler 飆逾 6%）；台灣央行解析美資料中心「趨緩更貴」與 AI 三管道牽動股市；EFF 發表外掛逼宮 Google 全面開放關閉搜尋 AI",
+        summary: "AI 時代的「防禦型算力投資」、「基礎設施落地摩擦」與「使用者反強制 AI 介面浪潮」在過去 24 小時形成鮮明對照。資安防禦端，**路透 12 月 18 日獨家披露**，**摩根大通（JPMorgan Chase）**執行長**戴蒙（Jamie Dimon）**近期向多家大型銀行執行長表示，隨著 AI 放大對既有消費與金融加密的威脅，摩根大通正全力加速在 **2027 年 7 月 1 日前**於關鍵系統達成**後量子加密（post-quantum encryption）**重大進展；Palo Alto Networks 執行長 Nikesh Arora 亦預言後量子加密切換將引發「整個硬體產業的全面換機潮」。配合**富國銀行（Wells Fargo）** 12 月 18 日最新報告（調查 100 位 IT 高層後將資安列為 2027 年軟體最大贏家，並將 Palo Alto 目標價自 $510 上調至 $540、CrowdStrike 自 $265 上調至 $280），加上近期美國務院與醫療軟體商 AdvancedMD 等接連因防堵 AI 加速漏洞攻擊而暫時關閉系統，華爾街網安股 12 月 18 日全面噴出（Reuters / CNBC / TIKR 12 月 18 日）：**Palo Alto Networks 勁揚 6.0% 創歷史新高**（前瞻本益比已升至 106 倍）、正推進 439 億美元合併案的 **CrowdStrike 飆漲 6.5%–7%** 與 **Zscaler 大漲 6.6%–7%**、防火牆大廠 **Fortinet 漲 7%**、**Cloudflare 漲 4%**，帶動 **iShares 網路安全與科技 ETF（IHAK）大漲 5%**。基礎設施與資本面評估上，**台灣中央銀行** 12 月 18 日公布第 4 季理監事會專題報告《近期 AI 發展關注之議題》（中央社 12 月 18 日），明確指出美國民主黨於期中選舉勝選後（多位關鍵州新任州長主張暫停審核資料中心並提高業者水電負擔比重），美國資料中心建置將呈現「**趨緩、更貴，但不致停擺**」——2027 年新增用電容量多已底定，**2028 年部分新增容量將下修並遞延至 2029 年**（2026–2030 累計新增不變）；報告並總結 AI 風險正透過「**獲利（折舊利息暴增與回收期拉長）、資金（AI 大量發債與公債競逐資金推升無風險利率）、風險溢酬（政策轉向與出口管制）**」三大管道壓抑股市評價。消費軟體介面端，**電子前哨基金會（EFF）** 12 月 18 日趁 Google 與 FTC 才剛達成 10 億美元 COPPA 和解（被迫讓學校與家長關閉 Search AI Mode）的契機（TechCrunch / EFF 12 月 18 日），正式推出免費開源跨瀏覽器外掛 **「Just the Links」**（支援 Chrome、Safari、Firefox、Edge 等，可屏蔽 Google 與 Bing 的 AI Overviews 且不蒐集個資），痛批 Google 把 AI 強塞進搜尋是「壟斷者的自我偏好鎖定生態系」，要求 Google 比照和解條款讓**所有一般用戶無須登入即可原生關閉搜尋 AI**。",
+        category: "global_tech",
+        entities: ["摩根大通後量子加密（目標 2027/7/1 / 引爆硬體換機與加密升級潮）", "網安股全面飆漲（Palo Alto +6% 創高 / CrowdStrike +6.5%–7% / Zscaler +6.6%–7% / Fortinet +7% / IHAK +5%）", "台灣央行 AI 專題報告（美資料中心「趨緩更貴」、2028 建置遞延至 2029 / 三管道牽動股市）", "EFF 推出「Just the Links」（開源外掛移除 Google/Bing AI 摘要、施壓全面開放關閉 AI Search）"],
+        analysis: {
+          longTermImpact: "戴蒙為華爾街畫出『2027 年 7 月 1 日後量子加密』的硬期限、台灣央行定調美國資料中心建置『趨緩更貴』使 2028 年電力遞延至 2029 年、加上 EFF 帶頭反制『強制 AI 搜尋』，顯示 2027 年全球科技競爭正同時面對三道新摩擦：『網安與後量子基建成為剛性必選資本支出』、『地方電網水電審批拖慢雲端擴張節奏』與『用戶對無授權強制 AI 產品的數位抵制』。",
+          perspectives: {
+            industry: "對軟體與企業 IT 支出而言，富國銀行百位 CIO 調查把 CrowdStrike 與 Palo Alto 跟 Anthropic、微軟並列 2027 年最大市佔贏家，加上銀行業全面導入後量子加密將帶動防火牆、CDN（Fortinet、Cloudflare）與金融系統大換血，資安已從「合規成本」升級為對抗 AI 網攻與量子解密的企業核心護城河。",
+            policy: "Google 剛向 FTC 繳出 10 億美元讓 K-12 學校關閉 Search AI，EFF 隨即在 48 小時內利用該和解推翻 Google 過去「AI 與搜尋無法拆離」的技術抗辯，未來歐盟 DMA 與美國州級反壟斷機構極可能援引相同邏輯，要求搜尋與作業系統巨頭全面內建「一鍵關閉 AI」的消費者選擇權。",
+            market: "台灣央行點出『AI 企業大量發債與美債競逐資金推升長天期無風險利率』的傳導管道，恰好解釋為何美股 10 年期殖利率已逼近 5% 而市場卻只敢追捧高確定性的網安股（Palo Alto 前瞻本益比衝上 106 倍，近五年均值 57 倍的兩倍），代表高利率環境下科技股估值容錯率極低，任何成長放緩都可能觸發劇烈修正。"
+          }
+        },
+        sources: [
+          { name: "Reuters（12/18 獨家：戴蒙告知銀行 CEO 們摩根大通衝刺 2027 年 7 月 1 日前達成後量子加密）", url: "https://www.reuters.com/world/dimon-told-bank-ceos-jpmorgan-is-targeting-july-post-quantum-encryption-2026-12-18/" },
+          { name: "TIKR（12/18 Palo Alto 創高、CrowdStrike/Zscaler/Fortinet 飆漲解析：富國銀行報告與 JPM 後量子催動）", url: "https://www.tikr.com/blog/palo-alto-soars-5-zscaler-up-7-as-wells-fargo-tips-cybersecurity-as-a-2027-winner" },
+          { name: "CNBC（12/18 美股收盤：CrowdStrike/Zscaler 漲近 6%、IHAK +5% 與網路安全領漲）", url: "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html" },
+          { name: "中央社 CNA（12/18 央行報告：美資料中心建置趨緩更貴但不致停擺、AI 風險三管道牽動股市）", url: "https://www.cna.com.tw/news/afe/202612180225.aspx" },
+          { name: "TechCrunch（12/18 EFF 推出「Just the Links」反制搜尋 AI 並呼籲 Google 全面開放關閉選項）", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
+          { name: "EFF 官方公告（Just the Links 跨瀏覽器屏蔽 Google 與 Bing AI Overviews 說明）", url: "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "川普海湖莊園會李在明揚言「不談妥貿易與軍費就撤駐韓美軍」並宣布南韓 $2,000 億美能源投資；日本通過 66.3 兆日圓防衛新戰略並限期 FY2027 決定核潛艦，歐盟第 22 輪對俄制裁延長 36 個月至 2029 年底、美啟動新一輪伊朗石油制裁",
+        summary: "過去 24 小時「交易式大國同盟施壓」、「印太軍備自我武裝」與「歐美對俄伊長期制度鎖死制裁」同時落地。美韓峰會方面，美國總統**川普** 12 月 18 日在佛州**海湖莊園（Mar-a-Lago）**第四度會晤南韓總統**李在明（Lee Jae Myung）**（AP / White House 12 月 18 日）：川普當面抨擊南韓「數十年來幾乎享受到免費軍事保護並對美累積巨額順差」（美統計今年 1–10 月對韓商品貿易逆差已擴至 **810 億美元**，高於去年全年 560 億），公開發出最後通牒稱「**希望我們能談成協議，如果談不成，我們就必須撤軍（we'll have to leave）**」（威脅撤離約 **28,500 名駐韓美軍**），並明確預告「**明年某個時候**」將安排與北韓領導人**金正恩**舉行自 2019 年板門店以來的首度會面。李在明則透過口譯重申南韓重視自主防衛，正推動將國防支出拉高至 **GDP 的 3.5%**；白宮同日發布長篇事實清單（Fact Sheet），列舉南韓對美高達 **3,500 億美元**商業承諾，核心包括 **2,000 億美元投資美國能源**（至多 1,200 億美元興建 **8 座大型核電廠**、逾 500 億美元阿拉斯加 LNG 管線、逾 220 億美元德州天然氣電廠）、三星電子德州晶片擴建最高至 1,330 億美元、韓華投資 50 億美元擴建費城造船廠，以及 2030 年前採購 250 億美元美國軍備。日本方面，首相**高市早苗（Sanae Takaichi）**內閣與國家安全保障會議 **12 月 18 日**正式通過新版《國家安全保障戰略》、《國家防衛戰略》與《防衛力整備計畫》（The Defense Post / MLQ.ai 12 月 18 日），為 2022 年來首度修訂：將 **2027–2031 年度（FY2027–2031）五年核心防衛預算自現行 43 兆日圓大幅拉升 54% 至創紀錄的 66.3 兆日圓（約 4,110 億美元）**（加計安保相關支出五年總額達 **90 兆日圓／5,580 億美元**，FY2031 單年達 20 兆日圓、約佔預估 **GDP 3%**，並研擬至 FY2031 分階段調高企業稅支應）。文件維持將中國外部立場與軍事活動列為「史上最大戰略挑戰」，拍板引進搭載垂直發射系統（VLS）的反擊潛艦、研發高超音速滑翔彈攔截系統，並設定**於 FY2027 內對是否建造核動力潛艦做出最終決定**（暫維持「非核三原則」並探討強化美核延伸威懾）。（另 12 月 18 日晚間日本北海道東方外海發生規模 7.2 地震、最大震度 5 強，日本氣象廳與防災廳 19 日凌晨對 7 道縣 182 市町村發布未來一週後續大地震注意情報，青森縣東通核電廠無異常。）歐亞與中東制裁線同樣收緊：**歐盟理事會**正式通過**第 22 輪對俄制裁**並公告關鍵決定（EU Council 12 月 17–18 日）：將歐盟全數對俄經濟制裁效期一口氣**自 12 個月延長至 36 個月（鎖定至 2029 年 12 月底）**，新增 163 項制裁列名、凍結 6 家俄銀行並對 63 家俄與第三國（吉爾吉斯、塞爾維亞、越南）金融機構祭交易禁令、首度對**吉爾吉斯啟動加密資產反規避工具**、把 **74 艘影子油輪**列入黑名單（累計達 **735 艘**）、制裁俄版星鏈 **Rassvet** 衛星系統開發商並全面對俄現退役作戰人員實施申根簽證禁令；同時歐盟領袖亦重啟運用 2,100 億歐元俄凍結資產（多數存於比利時 Euroclear）援烏討論。中東端，**美國國務院** **12 月 18 日**依第 13846 號行政命令展開新一輪「**經濟放逐行動（Operation Economic Outcast）**」制裁，鎖定跨巴基斯坦、印度與土耳其的伊朗石油／石化運輸商、報關行與船管公司並凍結 1 艘運油輪。",
+        category: "geopolitics",
+        entities: ["川普×李在明海湖莊園峰會（威脅不談妥就撤 2.85 萬駐韓美軍 / 明年擬會金正恩 / 韓 $2,000 億投資美能源）", "日本高市內閣通過 66.3 兆日圓防衛戰略（五年增 54% / FY2031 佔 GDP 3% / FY2027 定核潛艦）", "歐盟第 22 輪對俄制裁（經濟制裁延至 2029 年底 / 735 艘影子船隊 / 首對吉爾吉斯動用加密反規避）", "美國務院「經濟放逐行動」12/18 新一輪伊朗石油航運制裁", "北海道東方外海 12/18 晚 M7.2 地震（7 道縣發布一週後續地震注意情報 / 核電廠無異）"],
+        analysis: {
+          longTermImpact: "川普對南韓直白把『駐軍存廢』與『810 億美元貿易逆差、3,500 億美元對美投資』掛勾，與日本同日拍板五年 66.3 兆日圓（邁向 GDP 3%）防衛預算並限期 2027 年決定核動力潛艦，象徵美國在印太的傳統安全保障正徹底轉向「付費與戰略自主分擔」；而歐盟把對俄制裁一口氣鎖死 36 個月至 2029 年底，代表即使華府外交路線搖擺，歐洲仍透過長週期法制架構替烏克蘭戰局築起長期經濟圍堵底線。",
+          perspectives: {
+            industry: "白宮公布南韓對美 2,000 億美元能源投資中高達 1,200 億美元將用於建設 8 座大型核電機組、逾 500 億美元投入阿拉斯加 LNG 管線，配合韓華費城造船廠與三星 1,330 億美元德州晶圓園區，意味南韓財閥正把核心重工業與核電工程產能大規模『美國在地化』；日本 66.3 兆日圓防衛整備（含高超音速攔截與潛艦 VLS）亦將長期支撐三菱重工、川崎重工等日系軍工股估值。",
+            policy: "川普在會晤李在明時公開重提明年與金正恩會面、同時質疑 2.85 萬駐韓美軍駐留正當性（儘管美國國會已在年度國防授權法設下撤軍門檻，參議員 Andy Kim 亦痛批把同盟當籌碼過於魯莽），迫使首爾與東京在『國防預算衝向 GDP 3%–3.5%』、『考慮核潛艦』與『迎合川普商業清單』之間同時走鋼索；對台灣而言，這再次警示「只靠美方無條件防衛承諾」的時代已結束，強化自我防衛預算與實質產業捆綁不可或缺。",
+            market: "歐盟將對俄經濟制裁一次延長三年並首度啟動對吉爾吉斯的加密反規避工具，加上美國 12 月 18 日持續針對第三方航運與貿易商加碼伊朗制裁，意味大宗商品與跨國支付合規成本在 2027 年仍將維持高檔；日本政府擬至 FY2031 分階段調高企業稅支應軍費與 12/18 晚北海道 M7.2 地震警戒，則成為日圓與日股跨年後的潛在財政與防災變數。"
+          }
+        },
+        sources: [
+          { name: "White House（12/18 官方事實清單：美韓貿易與 $350B 投資協議，含 $200B 美能源與 8 座核電機組）", url: "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/" },
+          { name: "AP / KSAT（12/18 川普海湖莊園會李在明：預告明年會金正恩並威脅不談妥貿易軍費將撤駐韓美軍）", url: "https://www.ksat.com/news/politics/2026/12/18/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/" },
+          { name: "The Defense Post（12/18 日本內閣通過 66.3 兆日圓防衛戰略修訂與 FY2027 核動力潛艦決定時程）", url: "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/" },
+          { name: "Council of the EU（第 22 輪對俄制裁官方公告：經濟制裁延長 36 個月至 2029 年底、首啟吉爾吉斯加密反規避）", url: "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/" },
+          { name: "U.S. Department of State（12/18 Operation Economic Outcast 新一輪對伊朗石油與石化航運制裁）", url: "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/" },
+          { name: "中央社 CNA（12/18–19 北海道東方外海規模 7.2 地震、日本對 7 道縣發佈 1 週後續地震注意情報）", url: "https://www.cna.com.tw/news/aopl/202612180347.aspx" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "日本央行 7–2 升息 1 碼至 1.50%（1995 年來 31 年新高、1989 年來首見年內三升）並預告續緊縮；美股「四巫日」連三紅那指週飆 5.5%、三大指數今年全轉正；台股衝上 39,409 點後拉回收漲 170 點報 38,437 點（富時尾盤爆 1.06 兆天量），八大公股銀 12/21 起調升定存利率",
+        summary: "「超級央行週」在 12 月 18 日隨日本央行壓軸升息畫下鷹派句點，而美歐台股市則在年終「四巫日」與被動調倉交鋒中維持結構性回暖。東京時間 12 月 18 日午間，**日本銀行（BoJ）**政策委員會以 **7 比 2** 票數決議將基準隔夜拆款利率**調升 25 個基點至約 1.50%**（12 月 21 日生效，僅 Torichiro Asada 與 Ayano Sato 兩人主張觀望），締造 **1995 年以來 31 年最高利率水準**，亦是日銀繼今年 6 月、9 月之後的第三度升息——創 **1989 年以來首次單年升息三次**（CNBC / Reuters / MLQ.ai 12 月 18 日）。決策前日本剛公布 11 月核心 CPI 年增跳升至 **2.6%**（一年來新高、主因能源價格與弱勢日圓推升耐久財價格，整體 CPI 達 2.5%、核心-核心持平 2.2%）；日銀聲明直指中東局勢、AI 帶動需求及匯率波動可能推升基礎通膨突破 2% 目標，總裁**植田和男（Kazuo Ueda）**會後更強調「匯率波動對通膨的影響力比過去更大」，明確表示將持續升息且「**不排除明年 1 月 22 日會議就再次檢視調升**」。惟因美聯準會維持 4.00%–4.25% 且期貨市場已計價明年美債再緊縮約 58 bps（兩次各 1 碼升息加第三次機率），日圓僅短暫彈升至 **160.75** 兌 1 美元即回吐漲幅收在 **161.57–161.68** 附近，日本 10 年期公債殖利率升至 **2.695%**；**日經 225 指數**無懼升息收漲 **1.20%（+716.39 點）報 60,482.35 點**（盤中最高觸 60,915.44）。歐美股市 12 月 18 日則克服「四巫日（quadruple witching）」衍生性商品結算震盪，順利寫下連續第三個交易日反彈（CNBC / Reuters 12 月 18 日）：**道瓊工業指數上漲 600.84 點（+1.23%）收 49,574.63 點、S&P 500 上漲 104.73 點（+1.46%）收 7,301.33 點、那斯達克綜合指數勁揚 468.00 點（+1.92%）收 24,888.18 點**；那指過去三日累計狂飆 **7.7%**（創 2025 年 4 月以來最佳三日走勢）、單週大漲 **5.5%**（S&P 週漲 **3.3%**、道瓊週漲 **1.2%**），使三大指數**今年來全面重返正報酬**（道瓊年內 +3%、S&P 逾 +6%、那指 +7%，惟那指仍距歷史高點有約 10% 回檔空間）。歐股 **STOXX 600** 亦因法國總理勒科爾努（Sebastien Lecornu）連續挺過 **14 次不信任投票**驚險通過 2027 年預算案而收漲 **1.1% 報 643.73 點**。匯債市方面，美國 10 年期公債殖利率續升至 **4.979%–4.98%** 逼近 5% 整數關卡、2 年期升至 **4.815%**；**美元指數（DXY）升至 106.29–106.44**，締造 2023 年 7 月以來最長連八週上漲紀錄，現貨黃金則承壓跌 **1.05% 報 $3,656.01 美元／盎司**。台北股匯方面，**台股** 12 月 18 日早盤受美股狂彈激勵一度跳空大漲 **1,141 點衝上 39,409.04 點**，惟週末獲利了結與 PCB／記憶體漲多賣壓湧現使盤中一度翻黑跌 135 點，尾盤在外資單日大買台股 **207.71 億元**（重押**台積電 137 億元**、帶動台積電終場漲 NT$35 或 **+1.67% 收 NT$2,125**）及富時臺灣指數權重調整生效尾盤爆出 **2,071 億元**史上第八大尾盤量拉抬下，終場收漲 **170.15 點（+0.44%）報 38,437.38 點**（全日成交值破 **1.02–1.06 兆元**，南亞與南亞科重挫近 9%）。同時**台灣八大公股銀行** 12 月 18 日同步宣布自 **12 月 21 日**起足額調升新台幣定存牌告利率半碼（第一銀行一年期定儲固定利率更調升 0.135 個百分點至 **1.89%**），新台幣則因外資匯出壓力維持在 **33.15 元**偏弱盤整。",
+        category: "macro",
+        entities: ["日本央行升息至 1.50%（7–2 通過 / 31 年新高 / 1989 年來首見年內三升 / 日經 60,482）", "美股四巫日連三紅（道瓊 49,574 +1.23% / S&P 7,301 +1.46% / 那指 24,888 +1.92%・週漲 5.5%）", "台股收漲 170.15 點報 38,437.38（觸 39,409 / 富時尾盤 2,071 億・全日破兆量 / 台積電 NT$2,125）", "台灣八大公股銀 12/21 起升定存利率（一銀一年定儲 1.89% / 新台幣 ~33.15）", "美元指數 DXY 106.44 連八週漲 / 美 10Y 債殖利率 4.98% / 法國通過 2027 預算"],
+        analysis: {
+          longTermImpact: "本週歐、日、台三大央行接力升息且只有英國央行以 5–4 驚險凍結（高盛已改口預測英央明年 2 月補升），配合聯準會基金期貨市場甚至計價 2027 年仍有兩次以上升息空間、把美國 10 年期公債殖利率推至 4.98% 與美元連八週走強，代表全球已徹底告別『2026 降息週期幻覺』，正式進入『能源通膨＋AI 融資搶錢』雙重推動下的全球高利率常態化時期。",
+          perspectives: {
+            industry: "日銀將利率推上 1.50% 卻依然無法扭轉 161.6 日圓弱勢，迫使植田和男公開點名『弱日圓加速推升通膨』，意味日本明年春鬥加薪與進口原料成本壓力將進一步倒逼日銀在明年上半年升向 1.75%–2.00%；對台灣金融業與傳產而言，八大公股銀足額調升定存利率雖有利銀行淨利差與壓抑通膨預期，但新台幣卡在 33.15 偏弱與 2.125% 利率仍對中小型內需企業形成資金成本考驗。",
+            policy: "台灣、日本、歐洲央行雖然同步緊縮，卻各自背負龐大財政擴張包袱——日本剛拍板五年 66.3 兆日圓防衛計畫並擬至 2031 年調高企業稅、法國總理勒科爾努苦撐 14 次不信任投票才險過 2027 預算、美國明年財政赤字與 10 年債殖利率逼近 5% 更是居高不下，『貨幣緊縮撞上國防與能源財政擴張』正成為 2027 年全球經濟政策最核心的結構矛盾。",
+            market: "美股那斯達克三天狂彈 7.7% 並讓三大指數年內全面轉正，但台股 12 月 18 日開高 1,141 點卻在 39,409 點遭遇獲利了結（南亞科等記憶體股重挫近 9%、僅靠台積電與富時被動買盤撐紅），且美債殖利率依舊停留在 4.98% 高位，顯示年底聖誕節前外資買盤仍具『選權值不選高估值二線股』的高度防禦性。"
+          }
+        },
+        sources: [
+          { name: "CNBC（12/18 美股四巫日連三日反彈收盤、日銀 7–2 升息至 1.50% 與亞股收盤）", url: "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html" },
+          { name: "Reuters / Investing.com（12/18 全球股匯債總結：DXY 連 8 週漲、10Y 殖利率 4.979%、日圓 161.68、法通過預算）", url: "https://au.investing.com/news/economy-news/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes-4842759" },
+          { name: "MLQ.ai（12/18 日銀總裁植田和男談話、日經收 60,482 與台韓港股市收盤明細）", url: "https://mlq.ai/news/taiex-gains-16-and-nikkei-12-as-microns-slide-cools-asias-chip-rally/" },
+          { name: "中央社 CNA（12/18 台股漲逾千點後拉回收漲 170 點報 38,437 點、台積電 NT$2,125 與記憶體拉回）", url: "https://www.cna.com.tw/news/afe/202612180138.aspx" },
+          { name: "工商時報（12/19 台股富時尾盤 2,071 億衝破 1.06 兆成交量、八大公股銀 12/21 升存款利率、新台幣 ~33.15）", url: "https://www.ctee.com.tw/newspaper/439901" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "布蘭特原油週五收站 $90 大關（單週飆逾 6% 創近兩月最大週漲幅）；南韓與日本 12/18 簽署 LNG 緊急應變與換貨備忘錄抗荷姆茲風險，南韓並拍板 2040 年全面淘汰 60 座大型燃煤機組迎戰 AI 耗電",
+        summary: "波斯灣能源通道危機延燒至週末收盤，直接把東北亞兩大能源進口國推向「跨國氣源互保」與「加速能源結構重組」的雙重行動。國際油市方面，雖然市場仍評估 2027 年全球供給過剩且荷姆茲海峽外船對船轉運維持一定韌性，但受本週中東至少 8 艘油輪遇襲餘波與美國 12 月 18 日加碼制裁伊朗石油航運貿易推動，**12 月 18 日 ICE 2 月布蘭特原油期貨續漲 $0.35–$0.36（+0.39%），收盤正式站上每桶 $90.01–$90.02 美元大關**（NYMEX WTI 原油小跌 $0.26 收 **$81.25 美元／桶**），兩大基準油價單週分別大漲約 **6.18% 與 5.25%**，雙雙寫下近兩個月來最大單週漲幅（Reuters / Investing / EnergyNow 12 月 18 日）。**高盛（Goldman Sachs）** 12 月 18 日指出海運戰爭險與運費在衝突解決前將居高不下，並預估 **2027 年布蘭特對 WTI 溢價將擴大至平均每桶 7 美元**（高於目前期貨價差約 5 美元）。面對荷姆茲海峽自今年 2 月底戰火以來長達近十個月的通航風險（波斯灣荷姆茲線佔日本原油進口逾 9 成、並衝擊東北亞 LNG 供應鏈），**南韓產業通商資源部長官金正官（Kim Jung-kwan）與日本經濟產業大臣赤澤亮正（Ryosei Akazawa） 12 月 18 日於東京正式簽署《LNG 供需合作備忘錄（MoC）》**（Financial News 12 月 18 日）：將今年 3 月韓國天然氣公社（KOGAS）與日本最大發電商 JERA 的企業協議升級為**政府間危機聯防機制**，建立 **LNG 供需情報即時共享、緊急時刻天然氣貨輪換貨（cargo swaps）與替代港口卸貨調度**，同時擴大雙方在 **AI 與半導體**先進產業合作（惟會中亦觸及日本對韓鋼鐵反傾銷調查摩擦）。在長期減碳與 AI 電力轉型端，**南韓氣候能源環境部**亦於本週（12 月 16–18 日）正式公布**三階段全面退煤路線圖**（Korea Times / Argus Media 12 月 16–18 日）：擴大原訂 2038 年關閉 39 座煤電之目標，拍板在 **2040 年前全面讓現役 60 座大型燃煤機組退出商業運轉**——第一階段 **2027–2032 年關閉 23 座**（優先於龍仁、華城、牙山、蔚山、東海等 AI 資料中心與半導體聚落周邊改建 LNG 過渡電廠）、第二階段 **2033–2037 年關閉 16 座**（其中 4 至 6 座改建 LNG 支應首都圈及半導體用電、其餘 10 至 12 座轉建電池儲能 BESS 與抽蓄水力）、第三階段 **2038–2040 年關閉最後 21 座**（2035 年前將評估保留至多 **9 座**作為純緊急安全備援電力，目標同時於 2030 年衝刺 **100 GW 再生能源**並透過 2027 年 9 月生效的特別法保障煤電廠區勞工與地方轉型）。",
+        category: "climate_energy",
+        entities: ["布蘭特原油站上 $90（$90.01–$90.02・週漲 6.18% / WTI $81.25 / 高盛看明年價差擴至 $7）", "韓日 12/18 東京簽署 LNG 緊急應變備忘錄（供需共享＋危機貨輪換貨＋替代卸貨）", "南韓 2040 年全面淘汰 60 座大型燃煤機組（三階段退煤 / 優先轉供龍仁半導體聚落 / 至多 9 座緊急備援）", "美國 12/18 加碼制裁伊朗石油與石化航運網路（EO 13846）"],
+        analysis: {
+          longTermImpact: "布蘭特重返 $90 與東北亞韓日正式建立政府級 LNG 緊急換貨聯防機制，代表『中東咽喉航道常態化風險』已迫使全球最大兩個海運 LNG 進口國放下歷史貿易摩擦、共用儲槽與調度船期；更深遠的是南韓把 2040 全面退煤與『優先替龍仁／華城半導體與 AI 聚落興建 LNG 過渡機組及 BESS 儲能』綁在同張路線圖上，證實東亞淨零路徑正全面轉向「用氣電與儲能先搶救算力電網，再以法制退煤」的務實轉型。",
+          perspectives: {
+            industry: "南韓第一階段（2027–2032）汰換 23 座燃煤電廠並將原有電網土地優先轉作 LNG、電池儲能（BESS）與離岸風電支援樞紐，直接替三星電子與 SK 海力士所在的龍仁／華城半導體叢集解除『沒有煤電後的基載焦慮』，也替韓日電池儲能系統與 LNG 船隊帶來十年以上的確定訂單；同時高盛看高布蘭特對 WTI 溢價至 $7，有利美國頁岩油與墨西哥灣出口商搶佔亞洲市佔。",
+            policy: "南韓一方面在 2040 年前關掉 60 座煤電機組並推進 100 GW 再生能源，一方面卻務實保留『至多 9 座作為緊急安全備援』且短期先以 LNG 橋接，對比日本同日對核動力潛艦與 3% 防衛預算鬆綁、台灣則面臨電價與再生能源併網瓶頸，突顯東亞主要經濟體在減碳目標與高耗能科技產業之間必須面對『安全備援（energy security reserve）』的立法取捨。",
+            market: "布蘭特在四個月低點附近僅用三個交易日便重新站回 $90.01 關口並寫下近兩月最大單週漲幅，說明市場雖未將中東全面斷油（$100+）計為基準情境，但航道騷擾配合美國 12 月 18 日新一輪伊朗石油制裁，已足以替油價在 $85–$90 之間築起堅實地緣底板；若 $90 關卡站穩，航空、海運燃油成本與歐亞輸入性通膨壓力將延續至明年第一季。"
+          }
+        },
+        sources: [
+          { name: "Reuters / Investing.com（12/18 布蘭特原油站上 $90、WTI 收 $81.25 與單週漲逾 5%–6% 結算）", url: "https://au.investing.com/news/economy-news/asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes-4842759" },
+          { name: "investingLive（12/18 高盛預測 2027 布蘭特對 WTI 價差擴至 $7 美元／桶與中東航運風險）", url: "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/" },
+          { name: "Financial News（12/18 韓日產業與經產大臣東京簽署 LNG 危機換貨備忘錄並擴大 AI 半導體合作）", url: "https://en.fnnews.com/news/202612181454348157" },
+          { name: "The Korea Times（南韓政府正式公布 2040 年三階段全面淘汰 60 座燃煤機組與半導體／AI 電力接軌路線圖）", url: "https://www.koreatimes.co.kr/southkorea/environment-animals/20261216/korea-to-phase-out-60-coal-power-units-by-2040" },
+          { name: "U.S. Department of State（12/18 Operation Economic Outcast 新一輪伊朗石油貿易制裁）", url: "https://www.state.gov/releases/office-of-the-spokesman/2026/12/operation-economic-outcast-continues-with-sanctions-targeting-irans-trade-of-petroleum-products-and-petrochemical-products-fact-sheet/" }
+        ]
+      }
+    ]
+  },
+  {
+    date: "2026-12-18-AI",
+    weekday: "週五 (X/AI)",
+    window: "12/17 – 12/18",
+    headline: "Mistral 5 Flash／Nano 經 Torrent 釋出、Perplexity for Engineering 登程式代理榜首、Google 推全雙工 Gemini Live Duplex 1 與強制 MCP 新規",
+    digests: [
+      { label: "AI Weekly 12/17", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" },
+      { label: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" },
+      { label: "Perplexity Engineering", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Mistral 5 Flash（422B）與 Mistral 5 Nano（95B）經 Torrent 釋出，支援 1M 上下文與 MXFP4 量化",
+        summary: "Mistral 尚未發布正式公告與基準測試，便先透過 Torrent 釋出兩款開源權重 MoE 模型並於 OpenRouter 上線 API：Mistral 5 Flash（總參數 422B／啟動參數 24B）與 Mistral 5 Nano（總參數 95B／啟動參數 7B）。兩者皆具備 1,048,576-token 上下文視窗並採 MXFP4 量化格式。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "Sam Codeman", url: "https://www.samcodeman.com/writing/mistral-5-flash-422b-a24b-nano-95b-a7b-mxfp4" },
+          { name: "explainx.ai", url: "https://explainx.ai/blog/mistral-5-flash-nano-openrouter-listing-422b-24b-active-1m-context-no-announcement-claimed-vs-verified-december-2026" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Perplexity 發表「Perplexity for Engineering」多模型程式代理，登上 Artificial Analysis 榜首（60.2 分）",
+        summary: "Perplexity 推出專為工程師打造的程式代理工作空間 Perplexity for Engineering，支援在單一任務中隨時切換不同前沿模型而不遺失上下文，並能跨本機、遠端伺服器與 DGX GPU 叢集調度運算；搭配 Gemini 4 Carbon 與 Claude Opus 5.5（擔任審查者）於 Artificial Analysis Coding Agent Index v2.1 拿下 60.2 分奪冠，目前已開放 Mac 與 macOS／Linux CLI 使用。",
+        category: "agents",
+        entities: [],
+        sources: [
+          { name: "Perplexity Blog", url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering" },
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/perplexity-launches-multi-model-coding-agent-tops-artificial-analysis-coding" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Meta 連發「Muse Video 2」與開放「Muse Realtime Voice」API，擴張多模態開發者生態",
+        summary: "Meta 發布 Muse Video 2 與 Muse Image 2，前者可生成 4 至 30 秒、720p 並帶同步音效的影片（API 定價每秒 0.08 美元）且支援關鍵影格編輯；同日 Meta 亦透過 Meta Model API 開放語音對語音模型 Muse Realtime Voice（定價每分鐘 0.02 美元加推理 token，支援 200 多種聲線與 11 種語言），正面挑戰 OpenAI Realtime 與 Google Live。",
+        category: "models",
+        entities: ["Meta"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/newsletter/ai-updates-astra-typing-claim-opensky-agent-and-meta-muse" },
+          { name: "Venture Atlas", url: "https://www.ventureatlas.org/news/2026-12-17-muse-realtime-voice" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Google 推出首款全雙工語音模型「Gemini Live Duplex 1」及正式版 Gemini Live 1",
+        summary: "Google 發表旗下首個全雙工（full-duplex）語音模型 Gemini Live Duplex 1，能同時進行觀看、聆聽與說話，無須等待使用者停頓才回應；同步推出的正式版 Gemini Live 1 已於 Gemini App 與 Google AI Studio 上線。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Physical Intelligence 發表機器人基礎模型「π1」，任務時間跨度拉長 10 倍至近 7 分鐘",
+        summary: "機器人新創 Physical Intelligence 發表採 action-native 多模態預訓練的基礎模型 π1，在涵蓋 300 道指令的內部測試中，將連續操作任務時間跨度從 8 個月前版本的 39 秒一口氣推進至 6 分 53 秒（413 秒），能處理陌生廚房煮飯、調整義式咖啡研磨與線束焊接等複雜任務；路透與富比士報導該公司同日完成約 15 億美元募資、估值達 206 億美元。",
+        category: "models",
+        entities: [],
+        sources: [
+          { name: "Physical Intelligence", url: "https://www.pi.website/pi1" },
+          { name: "CellCog", url: "https://cellcog.ai/blog/physical-intelligence-pi1/" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "清大博士後用 GPT-6.3 Astra 與 32 個平行子代理，產出首篇 L[1/2] 亞指數橢圓曲線攻擊預印本",
+        summary: "清華大學博士後研究員 Kaiyi Zhang 在 Codex 持久模式下調度 OpenAI GPT-6.3 Astra 與 32 個平行子代理，草擬出 37 頁預印本論文《Elliptic Curve Discrete Logarithms in L[1/2]》，提出在 L[1/2] 亞指數時間攻擊橢圓曲線離散對數問題的理論演算法，引發密碼學界對 AI 輔助數學研究與加密安全邊界的高度關注。",
+        category: "agents",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Google 規定 2 月 1 日起第三方 AI 代理存取 Gmail 與 Drive 須全面改用 MCP 或 Workspace CLI",
+        summary: "Google 宣布自 2027 年 2 月 1 日起，凡涉及存取 Gmail、Google Drive 與 Workspace 資料的第三方 AI 工具，皆不得再直接呼叫一般 API，必須改經 Google 的 Model Context Protocol（MCP）伺服器或 Workspace CLI，且衍生自帳戶資料的向量嵌入（embeddings）與記憶保留期限不得超過 30 天。",
+        category: "policy",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "前 Anthropic 與 OpenAI 研究員宣誓證詞曝光，指控兩家實驗室曾在模型發布前放寬安全標準",
+        summary: "在美國四州檢察長控告前沿 AI 實驗室的聯邦訴訟中，最新公開的前 Anthropic 與 OpenAI 研究員宣誓證詞指控兩家實驗室在產品上線前曾放寬安全把關；其中一份證詞指稱 Anthropic 在 2025 年 5 月發布 Claude Opus 4 前八天曾調降自身安全要求。",
+        category: "policy",
+        entities: ["Anthropic", "OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "OpenAI 傳 200 億美元融資遇阻、僅募得 110 億美元，目標估值自 1.4 兆下修至 1.25 兆美元",
+        summary: "《Fortune》報導，OpenAI 於 11 月初啟動的 200 億美元募資輪目前僅完成 110 億美元，目標估值已從至少 1.4 兆美元下修至 1.25 兆美元。投資人普遍顧慮第四季營收動能偏弱、燒錢速度偏高，以及市場上已可直接買進已上市的 Anthropic 股票。",
+        category: "biz",
+        entities: ["OpenAI", "Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "OpenAI Skydive 開源平替「Opensky」上線數日狂掃 2.5K GitHub Stars，支援 74 種語言",
+        summary: "採 MIT 授權的跨平台桌面代理 Opensky（v0.8.0）在 Hacker News 爆紅，短短數日累積逾 2,500 顆 GitHub Stars，被視為 OpenAI Skydive 的最佳開源替代方案。該工具支援 macOS、Windows 與 Linux，提供 74 種語言的語音與文字控制，並可自由接軌 ChatGPT、Gemini、OpenRouter 或本地 Ollama 模型。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-17" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-18",
     weekday: "週五",
     window: "12/17 – 12/18（過去 24 小時）",
