@@ -3,6 +3,126 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-19-AI",
+    weekday: "週六 (X/AI)",
+    window: "12/18 – 12/19",
+    headline: "OpenAI 發表全雙工視訊語音 GPT-Live-1.2、Google 推高速主力 Gemini Helium、Anthropic 撥 1 億美元驗證 Claude 生物學猜想",
+    digests: [
+      { label: "AI Weekly 12/18", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" },
+      { label: "GPT-Live-1.2", url: "https://aiweekly.co/alerts/openai-launches-gpt-live-12-with-native-full-duplex-video-in-chatgpt-and-api" },
+      { label: "Claude Conjectures", url: "https://www.anthropic.com/conjectures" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI 發表「GPT-Live-1.2」，支援原生全雙工即時視訊串流與 API 開放",
+        summary: "OpenAI 推出 GPT-Live-1.2 語音模型，支援同時聽、說與透過鏡頭或螢幕分享進行即時全雙工（full-duplex）視訊串流，提供 11 種語言與 41 種聲線（API 提供 40 種）。該模型已成為 ChatGPT Plus、Pro、Business 與 Enterprise 預設語音模型（免費與 Go 用戶預設使用純音訊 Quip 變體）；官方稱其在 5 項視訊基準中領先 4 項，且幻覺率較 GPT-Live-1.1 降低一個數量級。",
+        category: "models",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/openai-launches-gpt-live-12-with-native-full-duplex-video-in-chatgpt-and-api" },
+          { name: "Venture Atlas", url: "https://www.ventureatlas.org/company/openai" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Google 發布高速主力模型「Gemini Helium」，Artificial Analysis 得分 55 匹敵 Opus 5.5 且單價僅約 1/3",
+        summary: "Google DeepMind 推出 Gemini Helium（api ID：gemini-helium）取代上個月剛發布的 Gemini 4 Hydrogen，維持每百萬輸入／輸出 token 1.50／7.50 美元定價（Flex 與 Batch 層級減半至 0.75／3.75 美元）與 1M 共享上下文視窗，輸出速度達 251 tokens/s。其在 Artificial Analysis Intelligence Index v5.1（xhigh 模式）拿下 55 分，直逼 Claude Opus 5.5（55.1），且幻覺率僅 18.1%。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "VentureBeat", url: "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second" },
+          { name: "Aleksei Aleinikov", url: "https://www.alekseialeinikov.com/en/blog/topics/ai/gemini-helium-explained-benchmarks-pricing-vs-claude-opus-5-5" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Mistral 與 NVIDIA 正式開源「Mistral 5（NemoChonk）」Flash／Nano 雙模型，支援 1M 上下文與單卡運行",
+        summary: "Mistral 攜手 NVIDIA Nemotron 團隊於 Hugging Face 正式釋出代號 NemoChonk 的 Mistral 5 開放權重預覽版：NemoChonk-Nano-95B-A7B-Preview（95B 總參數／7B 啟動，可於單張 GPU 運行）與 NemoChonk-Flash-422B-A24B-Preview（422B 總參數／24B 啟動），雙雙支援圖文多模態輸入與 100 萬 token 上下文視窗。",
+        category: "models",
+        entities: ["NVIDIA", "Open Source"],
+        sources: [
+          { name: "Axentia", url: "https://axentia.in/blog/mistral-5-flash-nano-model-size-vram-pricing" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Anthropic 公開「Claude Conjectures」數百項生物學猜想，並撥款最高 1 億美元資助實驗室驗證",
+        summary: "Anthropic 分子生物學團隊發表開放目錄 Claude Conjectures，釋出 Claude 代理在兩個月內透過「基因體凝視（genome gazing）」等方法自公開基因體資料梳理出的數百項候選生物學發現（如部分生物可能以八個字母為一組讀取 DNA）。Anthropic 同時啟動最高 1 億美元補助計畫，每案提供 12 萬美元現金與 10 萬美元 Claude 額度，協助外部科學家進行溼實驗室驗證。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "Anthropic", url: "https://www.anthropic.com/conjectures" },
+          { name: "TechNews 科技新報", url: "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Anthropic 推出 Claude「Quick Write」跨 App 語音擬稿與即時翻譯測試，支援語言擴增至 60 種",
+        summary: "Anthropic 針對 Mac、Windows 與 Linux 版 Claude Desktop 開放 Quick Write 測試版，用戶按住快捷鍵即可在任何應用程式中透過語音口述或指派 Claude 擬稿；語音辨識支援語言自 23 種大增至 60 種，iOS／Android 並為 Pro、Max、Ultra 訂閱戶推出 Live Translation 即時翻譯測試版，且付費用戶可在語音對話中將簡報與試算表建立指派至背景執行。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Meta 傳 2027 上半年推「Muse 企業版」，自建業務團隊並結盟 Accenture、Deloitte 與 IBM",
+        summary: "外媒揭露 Meta 產品長 Chris Cox 內部備忘錄指出，Meta 計畫於 2027 年上半年推出「Muse for Enterprise」搶攻大型企業商用 AI 軟體市場。除了自建專責企業業務團隊直接接觸大客戶外，亦規劃與 Accenture（埃森哲）、Deloitte（德勤）、IBM 等顧問與系統整合夥伴合作推動銷售與導入。",
+        category: "biz",
+        entities: ["Meta"],
+        sources: [
+          { name: "TechNews 科技新報", url: "https://technews.tw/2026/12/18/meta-enterprise-ai-strategy/" },
+          { name: "TechOrange 科技報橘", url: "https://techorange.com/2026/12/18/meta-takes-muse-to-enterprises/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "美國司法部與 FTC 聯手收緊監管：部分「反向人才收購（reverse acquihires）」須依法申報",
+        summary: "美國司法部（DOJ）與聯邦貿易委員會（FTC）發表聲明指出，凡同時涉及技術權利移轉與關鍵員工聘僱的「反向人才收購（reverse acquihire）」交易，原則上將被視為資產收購（asset purchase）；若達到 Hart-Scott-Rodino 法案門檻即須依法申報，否則將面臨法院命令或罰鍰。",
+        category: "policy",
+        entities: ["Google", "Microsoft", "Meta", "Amazon / AWS"],
+        sources: [
+          { name: "Venture Atlas", url: "https://www.ventureatlas.org/company/openai" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Signal 總裁 Meredith Whittaker 警告：AI 代理索取存取權恐在兩年內終結私人加密通訊",
+        summary: "Signal 總裁 Meredith Whittaker 於《The Verge》Decoder 播客節目中示警，隨著各類 AI 代理不斷要求取得電子郵件、行事曆與 Signal 訊息的存取權限，端對端加密應用程式恐在未來一至兩年內難以維持具實質意義的通訊隱私。",
+        category: "policy",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "《SF Standard》統計：2022 年以來至少 211 位頂尖 AI 學者離開學界加入 AI 實驗室",
+        summary: "《San Francisco Standard》調查統計指出，自 2022 年起已有至少 211 位頂尖 AI 學者離開大學教職轉投 AI 企業，普林斯頓大學教授 Arvind Narayanan 更透露單週即有兩名博士生宣布離校投入產業界，凸顯學界與前沿實驗室之間的人才虹吸加劇。",
+        category: "biz",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "OpenAI 傳因供應商倒戈蘋果延後 300 美元 AI 音箱；《The Verge》實測破除 GPT-6.3 Astra 監控誇大傳聞",
+        summary: "據 AI Weekly 報導，OpenAI 原規劃售價逾 300 美元的 AI 智慧音箱因關鍵供應商轉單蘋果（Apple）而延後推出；另一方面，《The Verge》實測近期病毒式瘋傳的 GPT-6.3 Astra 監控影片，發現讀唇、碎紙還原與透過模糊畫面猜密碼大多屬於誇大渲染，唯獨「在未看見紙張下憑筆桿動作判讀手寫內容」確實可行。",
+        category: "biz",
+        entities: ["OpenAI", "Apple"],
+        sources: [
+          { name: "AI Weekly Alert", url: "https://aiweekly.co/alerts/openai-delays-300-ai-speaker-after-supplier-chooses-apple" },
+          { name: "AI Weekly 12/18", url: "https://aiweekly.co/ai-news-today/edition/2026-12-18" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-19",
     weekday: "週六",
     window: "12/18 – 12/19（過去 24 小時）",
