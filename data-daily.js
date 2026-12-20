@@ -3,6 +3,123 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-20-AI",
+    weekday: "週日 (X/AI)",
+    window: "12/19 – 12/20",
+    headline: "Anthropic 封鎖下代 Opus 參與 LLM 預訓練研究、OpenAI Codex 決策暴增 16 倍惟員工 43% 看不懂、微軟後量子加密大限提前至 2027 年底",
+    digests: [
+      { label: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" },
+      { label: "Anthropic Safeguards", url: "https://www.anthropic.com/news/expanding-safeguards-ai-research" },
+      { label: "OpenAI x Etched", url: "https://openai.com/index/faster-inference-with-etched/" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Anthropic 宣布下一代 Opus 將全面封鎖 LLM 預訓練研究，放緩 AI 自主研發進度",
+        summary: "Anthropic 負責任擴展官 Sam McCandlish 宣布，從下一代 Opus 模型起將封鎖 LLM pretraining、tokenizer、模型架構、優化器與 scaling 等研究請求（遭攔截的請求會降級至 Claude Opus 5.5），大部分強化學習與 kernel 工作亦受限，目標是避免模型在 LLM 研發能力上顯著超越 Opus 5.5。",
+        category: "policy",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "Anthropic", url: "https://www.anthropic.com/news/expanding-safeguards-ai-research" },
+          { name: "TechCrunch", url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "OpenAI 內部研究：Codex 研究設計決策暴增 16 倍，但員工 43% 時間「不確定代理做了什麼」",
+        summary: "OpenAI 針對自家 94 名研究員提出 540 道理解測驗後發現，Codex 在 11 月做出的研究設計決策較 4 月暴增 16 倍（遠超整體流量 8 倍增幅），但受訪者針對自己近期 Codex 工作階段有高達 43% 的問題表示「不確定代理實際做了什麼」，凸顯人類監督 AI 代理的認知落差。",
+        category: "agents",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/openai-codex-design-decisions-up-16x-staff-unsure-43-of-time" },
+          { name: "Emergent", url: "https://emergent.sh/news/openai-study-researchers-unsure-codex-decisions" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "OpenAI 模型為陌生硬體 Etched 撰寫 Kimi-K3 推論核心，28 小時逼近 97% roofline 極限",
+        summary: "OpenAI 揭露其模型在僅取得 Etched 程式設計與架構文件的情況下（該硬體未出現在訓練資料中），於 28 小時內寫出數值準確的 Kimi-K3 Gated MLA kernel 並優化至 97% roofline 效能；同時將已優化的 Kimi-K3-2.8T prefill 吞吐量再提升 14.2%，並讓 DeepSeek-V3.1 671B 在併發 256 時的 decode 速度飆升 116%。",
+        category: "infra",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "OpenAI", url: "https://openai.com/index/faster-inference-with-etched/" },
+          { name: "Kingy AI", url: "https://kingy.ai/blog/openai-etched-kimi-k3-kernel/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Google 發布「Gemini 3.8 Flash TTS」，支援 30 秒語音複製與逾 130 種語言",
+        summary: "Google AI Studio 推出 Gemini 3.8 Flash TTS 與更輕量的 Flash-Lite TTS，支援超過 130 種語言（自動偵測）、30 種預設聲線、純文字描述設計新聲線及需錄音同意的 30 秒 Voice Replication 複製功能，並新增雙講者對話與 |reaction| 重疊反應語法（預設輸出 24 kHz WAV，支援串流）。",
+        category: "models",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/google-ships-gemini-38-flash-tts-with-cloning-130-languages" },
+          { name: "AI Tool Analysis", url: "https://aitoolanalysis.com/google-ai-studio-text-to-speech-review/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "微軟將後量子加密（PQC）大限提前兩年至 2027 年底，引述 AI 發現古典加密數學弱點",
+        summary: "繼 OpenAI 與 Anthropic 聯合揭露內部未公開模型發現網際網路古典加密數學弱點後，微軟宣布將關鍵產品與服務遷移至後量子密碼學（PQC）的期限從 2029 年大幅提前至 2027 年底，並偕同 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、OpenAI 與 Oracle 加入 Linux 基金會 PQC 聯盟對齊 NSA CNSA 2.0 規範。",
+        category: "policy",
+        entities: ["Microsoft", "OpenAI", "Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "AMD 實測 Ryzen AI Max+ PRO 495（192GB 統一記憶體）本機跑 DeepSeek V4.1 Flash 達 32 tok/s",
+        summary: "AMD 開發者部落格公布初步實測結果，搭載 192GB 統一記憶體的 Ryzen AI Max+ PRO 495 工作站（Linux + hrx-loom 0.3.0）採用 Unsloth IQ2_XXS 量化並將 Engram 表置於 NVMe，成功在本機以 32 tokens/s 運行 DeepSeek V4.1 Flash（552B MoE + 196B Engram + 14B drafter），可透過 LM Studio、Unsloth Desktop 與 Lemonade 執行。",
+        category: "infra",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/amd-ryzen-ai-max-pro-495-runs-deepseek-v41-flash-at-32-toks" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "現代汽車集團將新萬金（Saemangeum）AI 資料中心投資增至 73.9 億美元，規劃 5 萬顆 GPU",
+        summary: "現代汽車集團（Hyundai Motor Group）於 12 月 18 日簽署協議，將新萬金 AI 資料中心投資規模自 5.8 兆韓元調高近倍至約 10 兆韓元（73.9 億美元），目標分階段部署 50,000 顆 GPU 用於 Level 4 以上自駕與機器人訓練，預計 2027 年 3 月動工、提前至 2029 年商轉，並另斥資 2.54 億美元興建 200 MW 太陽能電廠。",
+        category: "biz",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/hyundai-raises-saemangeum-ai-data-center-plan-to-739b" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "ServiceNow 修補已遭在野利用的 AI 平台沙盒逃逸高危漏洞（CVE-2026-138442，CVSS 9.3）",
+        summary: "ServiceNow 緊急修補 AI Platform 重大沙盒逃逸漏洞 CVE-2026-138442（CVSS 9.3 分），該漏洞可讓未經身分驗證的攻擊者繞過腳本限制並於受影響實例執行任意程式碼。官方證實修補前已偵測到有限的在野利用行為並通知受影響客戶。",
+        category: "agents",
+        entities: [],
+        sources: [
+          { name: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "AI 程式代理資安遭雙面夾擊：本機 Hooks 與 LiteLLM 閘道同時爆出安全邊界失效",
+        summary: "資安分析指出，過去 24 小時內 AI 程式代理防線在本機端 hooks 與中央 LLM 閘道同時失守，顯示單獨修補特定元件已不足以修復底層信任模型；其中一個混合大小寫 HTTP header 問題即可讓 LiteLLM 轉化為代理劫持中樞。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "i10x.ai", url: "https://i10x.ai/news/analysis-ai-coding-agent-security-gateway-hooks-claude-code-litellm" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "開源推論引擎「Basalt LLM」登場，讓 RTX 50 系列 8GB 顯卡也能本機跑 35B MoE 模型",
+        summary: "採 MIT 授權的開源推論引擎 Basalt LLM（由 Strata LLM 分支開發）專為 NVIDIA GeForce RTX 50 系列 GPU 設計，透過在 GPU 顯示記憶體與系統 RAM 間自動切分模型權重，使 35B 參數級的 MoE 大型模型也能在僅有 8GB VRAM 的顯卡上流暢運行。",
+        category: "infra",
+        entities: ["NVIDIA", "Open Source"],
+        sources: [
+          { name: "Atomic Chat", url: "https://atomic.chat/blog/guides/basalt-llm-inference-engine" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-20",
     weekday: "週日",
     window: "12/19 – 12/20（過去 24 小時）",
