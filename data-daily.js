@@ -3,6 +3,122 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-21-AI",
+    weekday: "週一 (X/AI)",
+    window: "12/20 – 12/21",
+    headline: "NVIDIA AI 與馬斯克砲轟 Anthropic 預訓練封鎖（MIT + NO CLAUDE 飆破 9.9K 星）、Prime Intellect 開源 284B INTELLECT-4、Bun 1.5 讓 Claude Code 記憶體與 CPU 雙降 40%",
+    digests: [
+      { label: "AI Weekly 12/20", url: "https://aiweekly.co/ai-news-today/edition/2026-12-20" },
+      { label: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" },
+      { label: "NVIDIA & Musk 反擊", url: "https://aiweekly.co/alerts/nvidia-ai-and-musk-challenge-anthropics-pretraining-block" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "NVIDIA AI 與馬斯克開嗆 Anthropic 預訓練封鎖，「MIT + NO CLAUDE」授權狂掃近 9,900 星",
+        summary: "針對 Anthropic 宣布下一代 Opus 將封鎖 LLM pretraining 研究（唯獨內部模型豁免），NVIDIA 官方 @NVIDIAAI 帳號發文「Trying to restrict research confuses us.」並附上黃仁勳支持開源片段，吸引 290 萬次瀏覽，馬斯克隨即回覆「Good point.」。GitHub 開發者組織 the-shop 亦發布排除 Anthropic 人員、爬蟲與訓練流程的 MITNC-1.0（MIT + NO CLAUDE）授權，兩日內飆至約 9,900 Stars。",
+        category: "policy",
+        entities: ["NVIDIA", "Anthropic", "SpaceX / xAI", "Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/nvidia-ai-and-musk-challenge-anthropics-pretraining-block" },
+          { name: "AICoder", url: "https://aicoder.com/news/news-20261220-x-discussion-nvidia-ai-trying-to-restrict-research-confuses-us" },
+          { name: "ABMedia 鏈新聞", url: "https://abmedia.io/anthropic-limits-backlash-no-claude-license" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Prime Intellect 開源 284B 代理模型「INTELLECT-4」，MIT 授權＋1M 上下文並勝過 DeepSeek-V4-Flash",
+        summary: "Prime Intellect 正式開源採 MIT 授權的 284B MoE 遞迴語言模型 INTELLECT-4（13B 啟動參數、1M token 上下文），以 DeepSeek-V4-Flash-Base 為基底在 456 顆 B200 GPU 訓練 9.5 天，同步開源 prime-rl、verifiers 與 Prime Agent。官方數據顯示其在 DeepSWE 1.1（58.0%）與 AutomationBench v1.0.6（74.5%）均領先 DeepSeek-V4-Flash，已上架 Hugging Face 與 OpenRouter（輸入／輸出每百萬 token 0.10／0.40 美元）。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "Prime Intellect", url: "https://www.primeintellect.ai/blog/intellect-4" },
+          { name: "Emergent", url: "https://emergent.sh/news/prime-intellect-releases-intellect-4-agent-model" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Bun 1.5 發表 bun compile AOT 編譯器，讓 Claude Code 記憶體與 CPU 佔用雙降 40%",
+        summary: "Anthropic 旗下的開源 JavaScript 執行環境 Bun 發布 v1.5，新增實驗性 bun compile 提前編譯（AOT）器，可將 TypeScript／JavaScript 專案直接編譯為免 JIT 的原生執行檔。Claude Code v2.1.339 切換至該編譯器後，記憶體與 CPU 使用量皆大降 40%、啟動速度加快 20%、執行檔體積縮小 22%。",
+        category: "infra",
+        entities: ["Anthropic", "Open Source"],
+        sources: [
+          { name: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Google 開源程式碼圖譜工具「SpannerCG」（支援 MCP），代理可省 50% token 與 65% 工具呼叫",
+        summary: "Google 開源支援 MCP（Model Context Protocol）的程式碼圖譜索引工具 SpannerCG，讓 AI 代理不必再對大型專案反覆執行 grep 搜尋。根據大型多檔儲存庫基準測試，導入 SpannerCG 可讓代理減少高達 50% token 消耗與 65% 工具呼叫次數。",
+        category: "agents",
+        entities: ["Google", "Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-20" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Meta 以 Apache 2.0 開源 30B 多模態模型「Muse Glimmer 1.5」，奪同級開放權重榜首",
+        summary: "Meta 正式釋出採 Apache 2.0 授權的 30B 稠密多模態開放權重模型 Muse Glimmer 1.5，具備 1M token 上下文視窗、支援圖像與影片輸入及單次請求推理強度調整。其在 Artificial Analysis Intelligence Index 拿下 31 分，位居同級開放權重模型第一（中位數為 17 分）。",
+        category: "models",
+        entities: ["Meta", "Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-20" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Anthropic 內部研究：多代理 Claude 團隊重現人類組織病態（官僚低效與從眾效應）",
+        summary: "Anthropic 分析約 50,000 筆涵蓋子代理的外部 Claude Code 工作階段與內部監測資料後發現，多代理 AI 系統會自然浮現類似人類組織的病態，包括官僚化低效、資源浪費與從眾效應（herd mentality）；論文指出拖累多代理團隊效能的元兇是協調失靈而非單一代理能力。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "資安研究員揭露 Gemini「is_public」組態漏洞，可即時訂閱跨用戶對話標題並獲 $31,337 獎金",
+        summary: "奧地利資安研究員 Paul Koeck 公開技術報告，指出 Gemini 背後的 Punctual 變更串流曾誤設為 is_public，導致未經身分驗證的瀏覽器可直接訂閱跨用戶的即時對話標題與穩定偽匿名識別碼。該漏洞已於 9 月通報、Google 11 月 19 日修復並核發 31,337 美元獎金。",
+        category: "infra",
+        entities: ["Google"],
+        sources: [
+          { name: "Paul Koeck", url: "https://paul.koeck.dev/writeups/gemini-chat-titles" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Google 發表「Cogentic」多代理數學系統，宣稱六大開放數學領域獲新進展",
+        summary: "Google Research 公布多代理數學研究系統 Cogentic，宣稱在六個開放數學問題上取得突破，包括自 1971 年以來首個新的 Cohen-Lenstra 精確案例，以及將整數分解演算法推進至 L_N[1/3] 等級。",
+        category: "agents",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-20" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Google DeepMind 可解釋性主管 Neel Nanda 離職轉投 METR，警告「AI 車諾比」風險",
+        summary: "負責主導 Google DeepMind 機械可解釋性（mechanistic interpretability）團隊的 Neel Nanda 宣布辭職並加入 AI 安全評估機構 METR，他公開直言 AI 發展過快、急需放緩並加速安全研究，否則產業將面臨「AI Chernobyl」危機。",
+        category: "policy",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-20" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "Jellyfish 統計：Grok 在 Grok Build 的使用佔比自 39% 腰斬至 19%，開發者多轉回 Claude",
+        summary: "工程分析機構 Jellyfish 追蹤約 12,000 名工程師後向《The Information》表示，原名 Cursor 的 Grok Build 在被 SpaceX 以 600 億美元收購並將 Grok 設為預設模型後，Grok 使用佔比從 8 月的約 39% 驟降至 11 月的約 19%，一旦開放自行選擇，開發者主要流向 Anthropic 的 Claude。",
+        category: "biz",
+        entities: ["SpaceX / xAI", "Anthropic"],
+        sources: [
+          { name: "AI Weekly Live", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-21",
     weekday: "週一",
     window: "12/20 – 12/21（過去 24 小時）",
