@@ -3,6 +3,122 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-22-AI",
+    weekday: "週二 (X/AI)",
+    window: "12/21 – 12/22",
+    headline: "Anthropic 發表 Claude Opus 5.6／Sonnet 5.6（原價登頂 AA 65 分）與憲法 v2、OpenAI 啟動 Voyager 首發 GPT-Ada 與 GPT-6.2 Cyber、Google 免費開放 Antigravity /swarm",
+    digests: [
+      { label: "AI Weekly 12/21", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" },
+      { label: "Claude 5.6 發表", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+      { label: "GPT-6.2 Cyber", url: "https://aiweekly.co/alerts/openai-ships-gpt-62-cyber-to-daybreak-partners-for-exploit-work" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Anthropic 發表「Claude Opus 5.6」與「Sonnet 5.6」，維持原價登頂 AA 指數（65 分）並支援 3D 建模",
+        summary: "Anthropic 正式推出 Claude Opus 5.6（$4/$20）與 Sonnet 5.6（$2/$10），維持前代 API 定價但大幅強化程式設計、空間推理與 3D 動畫生成能力。Opus 5.6 在 Artificial Analysis Intelligence Index v5.1（Max）以 65 分奪冠，High 模式即追平 GPT-6.3 Astra（61 分）且成本僅約三分之一，Terminal-Bench 4.1 達 73.0%、FrontierCode 2.0 達 57.6%，已同步上架 GitHub Copilot。",
+        category: "models",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "Anthropic", url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" },
+          { name: "VentureBeat", url: "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution" },
+          { name: "GitHub Blog", url: "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "OpenAI 啟動「Voyager」早期存取計畫並首發「GPT-Ada」，兩週造出兩款 3D 遊戲與 RISC-V 核心",
+        summary: "OpenAI 宣布啟動 Voyager 邀請制早期計畫，首款模型 GPT-Ada 鎖定晶片設計、機器人與遊戲開發，早期測試不僅從文字規格設計並實作可開機 Linux 的 RISC-V CPU 核心，更讓小團隊在兩週內打造出 CRITTERZ（改編電影的可遊玩 3D 世界，1.8 GB 研究預覽版）與 Unreal Engine 5.9 原創遊戲 Bite Size Town。",
+        category: "models",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/blog/gpt-ada-built-two-games-critterz-bite-size-town-unreal-engine-december-2026" },
+          { name: "OpenAI Community", url: "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "OpenAI 釋出資安專武「GPT-6.2 Cyber」，ExploitBench Plus 任意程式碼執行達 82.7%",
+        summary: "OpenAI 向 Daybreak Red 合作夥伴（涵蓋 Calif、Cathedral、Method Security、NETGEAR、Intel 與 Trail of Bits）釋出最強攻防資安模型 GPT-6.2 Cyber，在 ExploitBench Plus 達成 82.7% 任意程式碼執行率（遠超 Gemini Titanium 的 63.5% 與 Mythos 5.2 的 36.5%），並於英國 AISI Zero Energy 評測取得 12/12 滿分。",
+        category: "agents",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/openai-ships-gpt-62-cyber-to-daybreak-partners-for-exploit-work" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Anthropic 發布「Claude's Constitution v2」，新增多代理協作規範與「AI 協作者」角色定位",
+        summary: "Anthropic 配合 Claude 5.6 釋出 CC0 授權的 Constitution v2，架構由四大排序價值重組為「角色（AI collaborator）」與「品格」，首度納入多代理協作專章，要求 Claude 如同負責任的同事般拒絕參與非法行為並適時向人類回報，同時明確禁止未經授權的單邊舉報（whistleblowing）。",
+        category: "policy",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Parabellum", url: "https://aiparabellum.com/anthropic-publishes-claude-constitution-v2-ai-collaborator/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Google 免費開放「Antigravity Remote Agents」與 /swarm 多代理工作流（Gemini Helium 驅動）",
+        summary: "Google 將原先限 AI Pro 與 Ultra 付費用戶使用的 Antigravity Remote Agents 下放至所有免費、Plus 與 Pro 試用帳戶，並同步開放由 Gemini Helium 驅動的 /swarm 多代理工作流，宣稱配額消耗較 Hydrogen 減少 30%。",
+        category: "agents",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "柏克萊教授 Ben Recht 僅花 $36.71 算力開源 AI 偵測器「Wizard Boxer」，偽陽性僅 0.07%",
+        summary: "加州大學柏克萊分校教授 Ben Recht 僅耗費 36.71 美元的 Google Neon 算力，便訓練並開源（含程式碼、資料配方與權重）仿商用 Pangram 的 AI 文本偵測器 Wizard Boxer，預設運作點偽陽性率低至 0.07%，逼近 Pangram 4.1 宣稱的 0.009%。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Anthropic 追蹤 5 萬筆 Claude Code 紀錄：多代理團隊出現吃光配額、堆疊規則與從眾三大失靈",
+        summary: "Anthropic Societal Impacts 團隊分析約 50,000 筆涵蓋子代理的外部 Claude Code 紀錄與內部事件後指出，多代理團隊反覆出現三大協調病態：迅速耗盡共享配額、官僚式規則膨脹（每 5 場就有 1 場新增規則，但僅百分之一會刪除規則），以及在共用看板時集體盲從錯誤答案。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "NVIDIA 遭爆要求東南亞雲端商撤換中國籍高層與中資股東，Aolani Cloud 已更換 CEO／COO",
+        summary: "《華爾街日報》報導，NVIDIA 已向東南亞 AI 雲端客戶（neoclouds）施壓，要求將中國籍主管移出高層管理團隊並排除中國投資人；曾服務字節跳動的新加坡雲端商 Aolani Cloud 隨後已更換其中國籍 CEO 與 COO。",
+        category: "infra",
+        entities: ["NVIDIA"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "SemiAnalysis 實地調查：中國內蒙古承諾 34 GW AI 資料中心僅交付 4 GW",
+        summary: "SemiAnalysis 實地走訪烏蘭察布與和林格爾等中國最大 AI 資料中心聚落後指出，內蒙古累計承諾約 34 GW 容量但目前僅交付 4 GW（4 GW 在建、7 GW 有時程）；其中烏蘭察布單城承諾達 25 GW，已佔全市用電量 9% 且機櫃利用率逾 65%。",
+        category: "infra",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "史丹佛研究：1,538 份現行軟體授權條款（ToS）限制獨立 AI 安全測試與結果發布",
+        summary: "史丹佛大學研究人員檢視 30,003 份現行服務條款與授權合約及 229,368 份歷史版本後發現，多達 1,538 份現行條款包含可能阻撓獨立軟體品質或安全測試、乃至限制發布評測結果的規定。",
+        category: "policy",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-21" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-22",
     weekday: "週二",
     window: "12/21 – 12/22（過去 24 小時）",
