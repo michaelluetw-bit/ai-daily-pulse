@@ -3,6 +3,160 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-23",
+    weekday: "週三",
+    window: "12/22 – 12/23（過去 24 小時）",
+    format: "deep-brief",
+    headline: "標普下調輝達信評至 AA- 拖累那指跌 1.08%、字節阿里騰訊傳承諾掃貨逾 200 萬顆 Intel AI 晶片、ASML 與歐盟反彈 MATCH 法案；SpaceX 星艦 16 號首度完成雙節夾回、Apple 急補 iOS 27.3.1 零日漏洞且 FTC 起訴 Roblox；川普海湖莊園晤艾森科特稱「無立即攻伊計畫」；台灣 11 月外銷訂單 $1,309.8 億創史高卻遇台韓晶片股重挫逾 2%；荷姆茲襲船推升布蘭特原油飆近 $94、中國太陽能裝機首超煤電。",
+    overview: {
+      summary: "過去 24 小時（台北時間 12/22 – 12/23）美國晶片管制法案 S.6088 進入白宮簽署倒數，引發跨太平洋科技供應鏈與金融市場劇烈震盪。AI 與半導體領域，標普全球評級（S&P Global Ratings）12 月 22 日因內控重大缺失與出口調查風險將輝達（NVIDIA）長期信評自 AA 下調至 AA-（展望負向），衝擊輝達收跌 4.60% 並拖累全球晶片股；路透同日揭露字節跳動、阿里巴巴與騰訊已對 Intel 下世代推理晶片 Crescent Island（GPU D-Series）開出逾 200 萬顆、估值上看 220 億美元的採購承諾以填補輝達斷供缺口，而 ASML、荷蘭與歐盟則齊聲反彈具域外效力的《MATCH Act》，北京月之暗面亦同步發布適配華為與阿里國產晶片的 Kimi K3.2 Flash。全球科技趨勢迎來航太工程與資安監管雙重里程碑：SpaceX 星艦第 16 次試飛（Flight 16）首度在單次軌道任務同時以發射塔機械臂夾回超重型推進器與上級飛船；Apple 緊急釋出 iOS 27.3.1 修補由 OpenAI 與 Citizen Lab 揭露、疑遭用於高度精密針對性攻擊的 MobileBackup 零日漏洞（CVE-2026-145459）；美國 FTC 聯手猶他與賓州起訴 Roblox 涉兒童安全欺騙與違反 COPPA，印度競爭委員會（CCI）則立案審查 Meta 於 WhatsApp 封鎖競業 AI 代理。地緣政治方面，川普於佛州海湖莊園首度與以色列新任總理艾森科特（Gadi Eisenkot）閉門會談並釋出「無立即攻打伊朗計畫」訊號，惟同時表示將討論終止對以新軍援；伊朗則因伊拉克南部空襲揚言報復並擴大荷姆茲海峽襲船，烏克蘭亦首度動用國產 FP-7 彈道飛彈打擊俄佔目標。總體經濟出現「基本面狂飆 vs 金融估值承壓」背離：台灣經濟部 12 月 22 日公布 11 月外銷訂單年增 79.4% 至 1,309.8 億美元再創單月新高（電子與資通訊佔 82%），但台股與韓股仍重挫逾 2%（外資單日賣超韓股 1.13 兆韓元）；美股終止四連紅（S&P 500 跌 0.42%、那指跌 1.08%），10 年期美債殖利率站穩 5% 上方，加上美國 12 月消費者信心驟降 10.2 點至 92.2，市場屏息等待週三 PCE 通膨數據。氣候能源方面，荷姆茲海峽一日再傳四艘油輪起火推升布蘭特原油勁揚 3.6% 收 $93.90／桶（五日累漲約 13%），伊朗因天然氣短缺與大停電執行 12 月第三次全國停班停課；中國國家能源局則公布 2026 年能源總產量創 52 億噸標煤新高且太陽能裝機容量首度超越煤電，MIT 亦發表僅靠 AI 控制軟體即減少綠氫電解槽 60% 磨損的研究突破。",
+      keyMetrics: [
+        { label: "輝達信評遭降至 AA- / Intel 傳獲中國 $220 億訂單", value: "NVDA 收 $134.93 (-4.60%)・Intel >200 萬顆 ($16B–$22B)", note: "ASML 示警 MATCH Act 衝擊中國維運（年營收曝險約 €45 億）；Moonshot 推國產晶片版 Kimi K3.2 Flash" },
+        { label: "SpaceX 星艦雙回收里程碑 / Apple 急補零日漏洞", value: "Flight 16 2/2 節火箭全回收・部署 24 顆 Starlink V3", note: "Apple iOS 27.3.1 修補 CVE-2026-145459；FTC 起訴 Roblox；印度查 Meta WhatsApp 排他" },
+        { label: "川普晤艾森科特降溫攻伊 / 俄烏前線持續升級", value: "川普稱「無立即攻伊計畫」・伊朗稱 4 油輪起火", note: "艾森科特聚焦阻伊核武與交出 440kg 濃縮鈾；烏克蘭首射國產 FP-7 彈道飛彈" },
+        { label: "台灣外銷訂單連五月破紀錄 vs 亞美科技股拉回", value: "台灣 11 月訂單 $130.98B (+79.4% YoY) / 美國消費者信心 92.2", note: "台股 -2.16%、KOSPI -2.21%、那指 -1.08%、10Y 美債 >5.0%；黃金 ~$3,615、BTC ~$45.1K" },
+        { label: "布蘭特原油飆近 $94 / 中國太陽能裝機首超煤電", value: "Brent 收 $93.90 (+3.6%)・WTI 收 $84.34 (+3.3%)", note: "伊朗 12 月第 3 次全國停擺；中國 2026 新能源裝機逾 2.1 TW；MIT AI 降電解槽磨損 60%" }
+      ],
+      crossLinks: [
+        "「S.6088／MATCH Act 的外溢效應正同時撕裂美歐同盟並加速中國供應鏈去美化」 → 美國國會試圖透過 150 天期限強迫荷蘭與日本同步管制設備維運，卻在 24 小時內同時引發歐盟執委會主席馮德萊恩與 ASML 公開抗議「域外管轄」，並促使中國三大雲端巨頭轉向 Intel 尋求合規替代（$16B–$22B 承諾）及北京 Moonshot 加速適配華為／阿里國產晶片；封鎖與反封鎖正在把全球半導體推向「兩套設備與軟體生態」。",
+        "「台灣 1,309.8 億美元外銷訂單證實 AI 實體需求未歇，卻敵不過 5% 美債殖利率與地緣油價的雙重折現壓力」 → 台灣電子與資通訊訂單年增均近倍、美國採購佔比衝上 42.8%，證明全球資料中心建置仍在高峰；但荷姆茲海峽襲船把布蘭特原油推升至 $93.90 並帶動通膨預期，加上美消費者信心驟降 10.2 點且 10 年美債站穩 5% 上方，使股市資金對高估值半導體採取「利多不漲、逢高減碼」策略。",
+        "「物理世界基礎設施的『極致複用』與『AI 延壽』正成為突破能源與資本瓶頸的關鍵」 → 無論是 SpaceX 星艦 Flight 16 首度實現雙節全回收、大幅壓低近地軌道算力與衛星部署邊際成本，抑或 MIT 利用 AI 強化學習延長綠氫電解槽壽命 60%、對沖波動再生能源電價衝擊，顯示當算力與地緣推高能源與硬體成本時，工程自動化與物理 AI 正成為降本增效的新突破口。"
+      ]
+    },
+    digests: [
+      { label: "S&P Global / StockTitan 12/22 標普下調輝達信評至 AA-（展望負向）", url: "https://www.stocktitan.net/articles/nvidia-credit-rating-cut-sp-aa-minus-december-2026" },
+      { label: "Reuters 12/22 字節、阿里與騰訊承諾採購逾 200 萬顆 Intel AI 晶片", url: "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/" },
+      { label: "Euronews 12/22 馮德萊恩呼籲美方重思晶片法案、Moonshot 推國產晶片模型", url: "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink" },
+      { label: "CNBC 12/22 SpaceX 星艦 Flight 16 首度完成兩節火箭雙回收", url: "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html" },
+      { label: "BleepingComputer / Apple 12/22 iOS 27.3.1 修補遭針對性攻擊之零日漏洞", url: "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/" },
+      { label: "FTC 12/22 聯邦貿易委員會聯手兩州起訴 Roblox 危害兒童安全", url: "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety" },
+      { label: "The Guardian / Times of Israel 12/22 川普與艾森科特海湖莊園峰會直擊", url: "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago" },
+      { label: "經濟部統計處 / VLSI Korea 12/22 台灣 11 月外銷訂單 $130.98B 創史高", url: "https://www.vlsi.kr/en/taiwan-export-orders-nov26-mb-en/" },
+      { label: "CNBC 12/22 美股終止四連紅、那指跌 1.08% 與美債殖利率站穩 5%", url: "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" },
+      { label: "Rigzone / Bloomberg 12/22 荷姆茲襲船推升布蘭特原油收 $93.90 (+3.6%)", url: "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "標普下調輝達信評至「AA-」拖累股價跌 4.6%！字節、阿里與騰訊傳承諾掃貨逾 200 萬顆 Intel Crescent Island 晶片（上看 220 億美元）；ASML 與歐盟齊批美國 MATCH 法案、Moonshot 推國產晶片專用模型",
+        summary: "美國國會通過《2026 年出口管制現代化法案（S.6088）》後的 24 小時內，從信用評等、美中歐外交角力到中國算力替代鏈同步發生劇烈連鎖反應。**信用與股價衝擊**方面，**標普全球評級（S&P Global Ratings）**於 12 月 22 日正式將**輝達（NVIDIA）**長期發行人信評由 **AA** 下調一級至 **AA-**，並給予**負向展望（negative outlook）**，距離 11 月 25 日列入負向信用觀察僅 27 天。標普指出，雖肯定輝達本業與現金流仍強（截至 10 月 25 日現金與有價證券高出帳面負債 211 億美元），但將其「管理與治理（M&G）」評估降至「中等負向」，主因輝達在 12 月 9 日補交的 Q3 財報（10-Q）揭露**內部財務與揭露控制存在重大缺失**——包含高階主管未立下適當表率、未依公司政策申報特定關係，以及吹哨熱線部分回報未上呈——同時美國證交會（SEC）、司法部（DOJ）、商務部及大陪審團傳票仍就出口合規展開調查，輝達自身亦在清查部分輸往台灣特定客戶的出貨是否合規，且其對資料中心夥伴的履約擔保最高曝險達 **1,180 億美元**。執行長黃仁勳則於年終內部信中罕見為「個人過失（personal failings）」致歉並強調美國國家安全與技術防護的重要性；受雙重利空夾擊，**輝達（NVDA）週二收跌 4.60% 至 $134.93**（10 月初以來累計市值蒸發逾 40%），並拖累 AMD 跌逾 5%、Marvell 跌逾 6%、台積電 ADR 盤前一度跌 4.1%（台北現股跌約 2.3%）。**競爭版圖重組**方面，路透 12 月 22 日獨家披露，在輝達本月暫停對中國出貨合規版 RTX Pro 5500（此前字節、阿里、騰訊已下單逾 300 萬顆）之際，**字節跳動、阿里巴巴與騰訊**已對 **Intel** 即將量產的推理專用晶片 **Crescent Island（Intel GPU D-Series）** 開出逾 **200 萬顆**採購承諾，以每顆 $8,000–$11,000 美元估算，總價值高達 **160 億至 220 億美元**（相當於 Intel 第三季資料中心與 AI 部門營收 $73 億的 2 至 3 倍）；該晶片預計 **2027 年 Q2** 量產，Intel 初期年產能約 50 萬至 100 萬顆，交付週期恐拉長至 2–4 年且仍受限於美國後續法規變數。與此同時，北京 **Moonshot AI（月之暗面）**12 月 22 日發表輕量模型 **Kimi K3.2 Flash**，主打可在**華為昇騰 950DT（Ascend 950DT）**與**阿里真武 M890（Zhenwu M890）**等中國國產晶片上零品質減損運行。**跨大西洋外交衝突**方面，因 S.6088 內含《**MATCH Act**》限期荷蘭與日本等盟友在 **150 天**內對齊設備禁令否則祭出域外管制，**歐盟執委會主席馮德萊恩（Ursula von der Leyen）**12 月 22 日公開表態「遺憾」並呼籲華府在生效前懸崖勒馬；荷蘭政府痛批法案「欠缺深思且侵害主權」，**ASML** 則發布正式聲明警告新規將削弱其中國已裝機設備維運能力（分析師估計影響其約 20% 中國營收的一半、年約 **45 億歐元**）、危及智慧財產權並加劇全球晶片短缺，惟仍維持 2027 年浸潤式 DUV 產能擴張 **30%** 之計畫；**中國商務部**同日亦嚴詞警告若法案生效將「堅決採取反制措施」。",
+        category: "ai_semi",
+        entities: ["標普 12/22 降評輝達至 AA-（展望負向 / 揭露內控缺失與大陪審團出口調查，NVDA 跌 4.60%）", "字節、阿里、騰訊傳承諾採購逾 200 萬顆 Intel Crescent Island 晶片（$16B–$22B）", "歐盟馮德萊恩、荷蘭與 ASML 齊批《MATCH Act》域外管制（ASML 年營收曝險約 €45 億）", "中國商務部警告反制 / 北京 Moonshot AI 發表適配華為 950DT 與阿里 M890 的 Kimi K3.2 Flash"],
+        analysis: {
+          longTermImpact: "標普罕見以「管理與治理（M&G）」為由將全球市值龍頭之一的輝達降評並列入負向展望，標誌華爾街與信評機構對 AI 巨頭的審視焦點，已從單純的「GPU 需求與毛利率」擴展到「合規治理、大客戶／夥伴擔保槓桿（$1,180 億表外風險）與執行長領導風險」；同時，Intel 以推理晶片搶下中國巨頭高達 220 億美元承諾、Moonshot 適配華為與阿里晶片、以及歐盟抗拒美國域外條款，正加速把全球半導體拆解為「美國高階封閉鏈」、「中資去美化國產鏈」與「歐亞夾縫尋求自主」的三極架構。",
+          perspectives: {
+            industry: "對 Intel 而言，Crescent Island 若能順利跨越出口審查與產能瓶頸，將成為晶圓代工與資料中心事業翻身的關鍵現金牛；對 ASML 與設備商而言，被迫切斷中國機台維運服務不僅損失高毛利售後收入，更等於把龐大中國市場的設備改良需求拱手讓給中國本土微影機研發商。而軟體模型端 Moonshot Kimi K3.2 Flash 針對國產算力架構最佳化，證明演算法與編譯器正在繞過製程世代差距。",
+            policy: "S.6088 雖在美國國會以 331–0 獲得壓倒性共識，但《MATCH Act》設定 150 天「不對齊即二次制裁」的最後通牒，反而激起歐盟與荷蘭、日本罕見的集體主權反彈；目前法案尚未經川普總統簽署，白宮將不得不在「對華鷹派國會壓力」、「1 月 10 日到期的美中貿易休兵延長談判」以及「跨大西洋盟友裂痕」之間權衡是否簽署或保留豁免條款。",
+            market: "資本市場正以劇烈波動為政治與合規風險定價：Jefferies 統計顯示，費城／iShares 半導體 ETF（SOXX）今年單日波動逾 5% 的次數已高達 38 次（2025 年僅 9 次），顯示晶片股已從「長多成長股」變成高度受法規與利率牽動的「高 Beta 政策敏感資產」；若輝達調查進一步惡化導致再降評，將直接墊高其未來發債與夥伴融資擔保成本。"
+          }
+        },
+        sources: [
+          { name: "S&P Global Ratings（12/22 正式新聞稿：下調 NVIDIA 長期信評至 AA-，展望負向）", url: "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945" },
+          { name: "StockTitan（12/22 標普降評輝達完整財務解析：內控缺失、10-Q 調查與 $1,180 億夥伴擔保）", url: "https://www.stocktitan.net/articles/nvidia-credit-rating-cut-sp-aa-minus-december-2026" },
+          { name: "Yahoo Finance（12/22 輝達收跌 4.60% 至 $134.93 與半導體類股賣壓）", url: "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html" },
+          { name: "Reuters（12/22 獨家：Intel 奪中國巨頭逾 200 萬顆 Crescent Island AI 晶片承諾）", url: "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/" },
+          { name: "ASML Investor Relations（12/22 ASML 針對美國 MATCH Act 發布官方聲明）", url: "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act" },
+          { name: "Euronews（12/22 歐盟主席馮德萊恩對美晶片法案表態遺憾並促重思）", url: "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink" },
+          { name: "Euronews（12/22 中國 Moonshot AI 發表適配華為／阿里國產晶片之 Kimi K3.2 Flash）", url: "https://www.euronews.com/2026/12/22/chinas-moonshot-unveils-ai-model-built-for-homegrown-chips" },
+          { name: "中國商務部（12/22 回應美國國會通過《2026 年出口管制現代化法案》談話）", url: "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "SpaceX 星艦第 16 飛首度完成「兩節全夾回」寫下航太史；Apple 急釋 iOS 27.3.1 修補 OpenAI 與 Citizen Lab 聯手揪出的針對性零日漏洞；FTC 聯手兩州告 Roblox 且印度立案查 Meta 封鎖競業 AI 代理",
+        summary: "過去 24 小時全球科技界在硬體航太與軟體資安監管兩端雙雙寫下歷史節點。航太工程端，CNBC 與 TechCrunch 12 月 22 日報導，今年 6 月甫公開上市的 **SpaceX（NASDAQ: SPCX）** 在德州星艦基地（Starbase）成功締造被馬斯克稱為「火箭技術聖杯」的壯舉：**星艦第 16 次試飛（Starship Flight 16）**首度在單一任務內完成「全系統 100% 回收」——繼週一升空約 6 分鐘後由發射塔機械臂（「筷子」）夾回配備 33 具猛禽發動機的 **Super Heavy 推進器**（儘管下降時有 1 具發動機未成功重啟），上級飛船 **Ship 43** 在繞行地球約 22 小時並成功部署 **24 顆新一代 Starlink V3 衛星**後，於美東週二下午 2 時 45 分重返大氣層、翻轉減速並精準降落於同一座發射塔機械臂中，成為人類史上首個雙節均被接回的軌道級重型運載火箭（馬斯克證實兩節箭體狀態良好且將再次複飛，惟尚未公布首趟複飛時程與實際近地軌道 100 公噸目標載重進度）。資安防護端，**Apple** 於美東 12 月 21 日晚間至 22 日緊急釋出 **iOS 27.3.1 與 iPadOS 27.3.1**，修補 3 項安全缺陷，其中最受矚目的是由 **OpenAI 資安研究員 Maddie Stone** 與多倫多大學 **Citizen Lab 的 Bill Marczak** 聯手發現的 **CVE-2026-145459**——該漏洞存在於 `MobileBackup` 元件中，可透過惡意 SQLite 資料庫檔案達成任意程式碼執行；Apple 坦言獲報該漏洞可能已被用於針對特定人士的「極度精密攻擊（extremely sophisticated attack）」，成為 Apple 今年修補的第 3 個在野利用零日漏洞（本次更新亦一併修復會洩漏用戶 IP 的 Private Relay 回歸漏洞 CVE-2026-145443 與憑證攔截漏洞 CVE-2026-114015）。歐美公私部門亦同步拉高資安警報：法國最大消費電子零售商 **Fnac Darty**、兩家**波蘭能源企業**與**美國郵政署（USPS）**接連通報遭駭客入侵，香港多家金融機構員工甚至取消聖誕休假嚴陣戒備，**微軟執行長納德拉（Satya Nadella）**更發表專文警告 AI 已大幅拉低網攻門檻，呼籲頂尖 AI 實驗室應以更低價格並提早向防禦方開放資安模型。平台監管與 AI 代理競合方面，**美國聯邦貿易委員會（FTC）**12 月 22 日以 2–0 投票聯手賓州與猶他州於聯邦法院起訴擁有逾 **1.3 億日活躍用戶**的遊戲平台 **Roblox** 及執行長 David Baszucki，指控其長年誤導家長關於文字／語音聊天過濾的有效性並違反《兒童線上隱私保護法（COPPA）》（Roblox 稱指控有誤且已於今年 1 月全面導入聊天前年齡驗證）；同日**印度競爭委員會（CCI）**決定受理非營利組織 Together We Fight Society 檢舉，審查 **Meta** 是否濫用 **WhatsApp** 主導地位封鎖第三方 AI 代理以圖利自家收費版（月費 1,599 盧比起）**Muse** 代理——諷刺的是，Meta 前一日才剛宣布推出讓好友代理互約行程與協作的 **Muse Network**（資安媒體 The Decoder 警告該功能雖加入第二模型審查外發訊息，仍顯著擴大代理攻擊面），而 **Google DeepMind** 22 日則發表即時監控 AI 代理安全邊界的專屬監督代理（security oversight agent），**OpenAI** 亦將旗下金融服務版 ChatGPT 升級至 **GPT-6.3 Astra**。",
+        category: "global_tech",
+        entities: ["SpaceX 星艦 Flight 16 首度雙節全回收（推進器＋Ship 43 並部署 24 顆 Starlink V3）", "Apple 急推 iOS 27.3.1 修補 OpenAI 與 Citizen Lab 揭露之 MobileBackup 零日漏洞 CVE-2026-145459", "FTC 聯手賓州、猶他州起訴 Roblox（涉 COPPA 與兒少聊天過濾不實）", "印度 CCI 立案查 Meta WhatsApp 封殺競業 AI 代理 / Meta 推 Muse Network、DeepMind 推代理安全監督"],
+        analysis: {
+          longTermImpact: "SpaceX Starship Flight 16 完成雙節回收，使航太運輸從「推進器複用（Falcon 9）」跨入「全系統 100% 複用」的經濟學奇點——一旦複飛整修週期驗證成功，未來低軌衛星、太空資料中心與深空酬載的單位發射成本將呈數量級下降，也解釋了為何 SpaceX 敢於據報自 2028 年底停收 Falcon 9 商業訂單。另一方面，從 OpenAI 研究員協助抓出 iPhone 針對性間諜零日漏洞，到多國企業與公部門遭遇連環網攻，顯示前沿 AI 同時在「高階漏洞挖掘」與「自動化攻擊規模化」兩側重塑資安攻防對比。",
+          perspectives: {
+            industry: "航太與衛星產業將加速被迫跟進重型可重複使用火箭的規格門檻，傳統一次性火箭與中小發射商在 Starlink V3 單趟 24 顆級別的部署速度下面臨結構性邊緣化；軟體與平台產業則面臨雙重合規擠壓——兒童保護（FTC 告 Roblox）與 AI 代理互通權（印度查 Meta WhatsApp）正成為封閉平台流量變現的最大法律阻力。",
+            policy: "從 Apple 零日漏洞由私人 AI 實驗室（OpenAI）與公民實驗室（Citizen Lab）聯合揭露，到 FTC 聯手州政府起訴 Roblox、印度 CCI 迅速介入 WhatsApp AI 代理壟斷爭議，各國監管機構正從「事後懲罰數據外洩」轉向「事前審查演算法過濾真實性」與「保護超級通訊 App 上的第三方 AI 代理接入權」。",
+            market: "在科技硬體股因出口管制重挫之際，CNBC 指出網路資安 ETF（BUG、HACK、CIBR）12 月以來逆勢大漲逾 15%、創下歷史新高，反映市場資金在企業遭遇歐洲與北美連環網攻及納德拉警告下，正積極加碼「AI 時代資安剛需」題材；而 SpaceX 在盤前小跌後憑實質雙回收驗證技術底氣，將支撐其 2027 年 Starlink 頻譜與商業發射估值。"
+          }
+        },
+        sources: [
+          { name: "CNBC（12/22 SpaceX 星艦 Flight 16 首度同時回收助推器與上級飛船）", url: "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html" },
+          { name: "TechCrunch（12/22 SpaceX 完成雙回收與後續複飛整修挑戰分析）", url: "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" },
+          { name: "Apple Support（iOS 27.3.1 / iPadOS 27.3.1 安全性更新官方公告）", url: "https://support.apple.com/en-us/150281" },
+          { name: "BleepingComputer（12/22 Apple 緊急修補遭在野攻擊之 MobileBackup 零日漏洞）", url: "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/" },
+          { name: "FTC Press Release（12/22 FTC 與賓州、猶他州正式起訴 Roblox 及執行長）", url: "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety" },
+          { name: "The Verge（12/22 Meta 推出 Muse Network 串聯個人 AI 代理與共享空間）", url: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" },
+          { name: "Deccan Chronicle（12/22 印度 CCI 審查 Meta 於 WhatsApp 封鎖競業 AI 代理）", url: "https://www.deccanchronicle.com/technology/india-to-examine-meta-over-alleged-blocking-of-rival-ai-agents-on-whatsapp-2016405" },
+          { name: "Google DeepMind Blog（12/22 發表 AI 代理即時安全監督架構）", url: "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "川普海湖莊園首晤以色列新總理艾森科特：表態「無立即攻打伊朗計畫」並重申討論終止對以軍援；伊朗揚言報復伊拉克空襲並稱荷姆茲四艘油輪起火；烏克蘭首度發射國產 FP-7 彈道飛彈反擊俄佔區",
+        summary: "過去 24 小時美以峰會為持續近 10 個月的中東衝突定調出「以極限圍堵取代立即全面開戰」的新方向，但波斯灣與東歐戰區前線火力依舊猛烈。美東 12 月 22 日傍晚 5 時（台北時間今晨 6 時），美國總統**川普**在佛州**海湖莊園（Mar-a-Lago）**首度會晤上任未滿兩週的以色列新任總理**艾森科特（Gadi Eisenkot）**，雙方先舉行約 30 分鐘一對一會談，隨後納入幕僚擴大磋商。艾森科特（其子於 2023 年在加薩陣亡）特地贈送一尊取材自加薩賈巴利亞（Jabalia）的石雕橄欖樹象徵人質歸還使命，並在會後以英語簡短盛讚川普為「以色列最好的朋友」。川普雖盛讚艾森科特「看起來是個好人、聽說也相當強硬」，同時不忘提及與遭選舉拉下馬的前總理納坦雅胡交情仍深、但白宮不願理會納坦雅胡針對新政府的抗議與伊朗言論；針對核心的對伊戰略，川普於會後向媒體明確表態：**「目前沒有立即攻打伊朗的計畫（there is no immediate plan）」**，並稱伊朗處境極為艱困，顯示華府現階段傾向維持海上港口封鎖與金融制裁而非在年底前發動新一輪大規模空襲。相較於納坦雅胡過去執意推動伊朗「政權更迭」，前參謀總長出身的艾森科特採取更務實的戰略收斂，聚焦於阻斷伊朗核武能力（包含透過談判收繳伊朗約 **440 公斤**濃縮鈾）、壓制飛彈與代理人威脅、穩定加薩與敘利亞局勢，以及爭取維持預定 2028 年底到期的美以軍事援助備忘錄（MOU）——對此川普重申納坦雅胡一年前曾提議逐步結束美國對以新軍援，雙方正在討論中；川普另宣稱沙烏地阿拉伯與以色列關係正常化「非常接近」，惟沙方仍堅持必須先有不可逆的巴勒斯坦建國路徑。然而中東現場衝突並未停歇：伊朗指責美方於 12 月 21 日在伊拉克南部發動無人機空襲造成 3 名伊朗公民（共 4 人）死亡並誓言「痛苦報復」，伊斯蘭革命衛隊（IRGC）與伊朗官媒 22 日更聲稱在荷姆茲海峽水雷與攻擊行動中**再有四艘油輪起火**，英國海事貿易行動組織（UKMTO）亦證實阿曼蘇哈爾（Sohar）外海及附近海域出現船隻遭不明飛行物與水雷擊中，迫使伊朗改道裏海（Caspian Sea）港口自俄羅斯輸入補給。歐俄戰場同樣毫無聖誕停火跡象：RBC-Ukraine 報導，烏軍 12 月 22 日證實**首度動用國產 FP-7 彈道飛彈**精準打擊俄佔區軍事目標，並以無人機癱瘓連接赫尼切斯克（Henichesk）與克里米亞阿拉伯特沙嘴（Arabat Spit）的關鍵橋樑；俄軍則在單日內對札波羅熱（Zaporizhzhia）地區發動高達 **756 次**飛彈、空襲與無人機攻擊（釀 1 死 36 傷並大停電），更出動無人機擊中基輔高樓與商務中心，並炸毀第聶伯羅河克雷門丘克（Kremenchuk）重要橋樑。",
+        category: "geopolitics",
+        entities: ["川普 12/22 首晤以總理艾森科特，表態「無立即攻伊計畫」並討論美以軍援退場", "艾森科特放棄「伊朗政權更迭」口號、改聚焦納管 440 公斤濃縮鈾與飛彈威脅", "伊朗怒批伊拉克空襲揚言報復，稱 12/22 荷姆茲海峽再有四艘油輪起火", "烏克蘭首度以國產 FP-7 彈道飛彈打擊俄佔區；俄單日猛轟札波羅熱 756 次並襲基輔"],
+        analysis: {
+          longTermImpact: "艾森科特與川普的海湖莊園首晤完成了一次微妙的「美以戰略去風險校準」：雙方共同降溫了不設限的「政權更迭」地面或全面戰爭衝動，轉而押注「海上封鎖＋經濟窒息＋針對性核武談判（440kg 濃縮鈾）」的長線消耗策略。但在華府與耶路撒冷試圖把衝突控管在「非戰非和」區間的同時，伊朗在荷姆茲海峽與阿曼灣的灰色襲船外溢，以及烏克蘭憑國產彈道飛彈 FP-7 取得縱深打擊能力，意味 2027 年全球海運咽喉與歐俄基礎設施的高強度摩擦仍難快速消散。",
+          perspectives: {
+            industry: "荷姆茲海峽襲船範圍擴大至阿曼與阿聯外海的船對船轉運區（STS hubs），意味即使大型油輪嘗試在海峽外轉運仍面臨實質襲擊與戰爭險溢價；同時烏克蘭 FP-7 彈道飛彈投入實戰，象徵東歐本土國防工業在高強度消耗戰下已具備獨立量產中短程彈道武器的能力。",
+            policy: "川普刻意對前任納坦雅胡的國內街頭抗議保持距離，並公開背書艾森科特「夠強硬且可合作」，無疑為僅靠脆弱少數派聯盟執政的艾森科特政府注入急需的外部正當性；然而川普把「終止對以軍援」重新擺上桌面、加上美國參院剛擋下 $1.15 兆 NDAA 導致援烏資金延宕，美國對盟友的「有條件／減量安全承諾」正全面成形。",
+            market: "川普表態「無立即攻打伊朗計畫」在美股盤後略微壓抑了極端全面開戰的尾部恐慌，但由於美國仍維持對伊朗港口的海上封鎖且荷姆茲實質襲船不減，市場正按照美銀（BofA）預測的「2027 年處於非戰非和、偶發停火與突襲交錯的高波動基準情境」定價能源與國防板塊。"
+          }
+        },
+        sources: [
+          { name: "The Times of Israel（12/22 Liveblog：川普與艾森科特海湖莊園會後問答、表態無立即攻伊計畫）", url: "https://www.timesofisrael.com/liveblog-december-22-2026/" },
+          { name: "The Guardian（12/22 川普海湖莊園歡迎艾森科特、討論軍援與收繳 440kg 濃縮鈾目標）", url: "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago" },
+          { name: "ITV News（12/22 伊拉克空襲爭議、荷姆茲海峽油輪觸雷襲擊與加薩最新戰況）", url: "https://www.itv.com/news/2026-12-22/trump-to-meet-eisenkot-in-florida-and-other-mideast-news" },
+          { name: "RBC-Ukraine（12/22 烏克蘭首度動用國產 FP-7 彈道飛彈打擊俄佔區、俄軍轟炸基輔與電網）", url: "https://newsukraine.rbc.ua/war-in-ukraine" },
+          { name: "The Boston Report（12/22 俄軍單日對札波羅熱發動 756 次打擊釀死傷）", url: "https://thebostonreport.com/2026/12/22/zaporizhzhia-756-russian-attacks-1-killed-36-injured/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "台灣 11 月外銷訂單年飆 79.4% 至 1,309.8 億美元再創歷史新高（電子與資通訊佔 82%），惟美出口法案陰霾引爆台韓晶片股逾 2% 賣壓；美股終止四連紅（那指跌 1.08%、10 年債守穩 5%），美 12 月消費者信心驟跌 10.2 點至 92.2",
+        summary: "亞洲實體製造訂單的「核爆級成長」與全球資本市場對「政策管制＋高利率」的擔憂，在過去 24 小時形成極為尖銳的剪刀差。**基本面貿易數據**方面，台灣經濟部統計處 12 月 22 日下午公布 **11 月外銷訂單高達 1,309.8 億美元（US$130.98B）**，不僅遠高於經濟部原先預估的 $115.0B–$118.7B 區間，更創下**連續第五個月刷新單月歷史新高**（年增 **79.4%**、月增 **5.8%**、經季調月增 6.6%），推升 2026 年 1–11 月累計接單突破 **1 兆美元大關至 1 兆 740 億美元（+60.9% YoY）**。細項結構幾乎完全由 AI 與資料中心基礎建設驅動：**電子產品接單 578.4 億美元（+104.9% YoY）**、**資通訊產品 496.2 億美元（+85.1% YoY）**，兩者合計 **1,074.6 億美元**，佔總接單比重高達 **82.0%**、更貢獻了整體年增額的 **90.4%**；其餘如基本金屬（受惠 AI 銅箔與銅箔基板需求，+25.6%）與機械（半導體與自動化設備，+35.0%）同步走強，僅光學器材因面板終端疲弱年減 2.9%。接單地區則高度集中於美國：**來自美國訂單年飆 96.9% 至歷史新高的 560.1 億美元（佔比 42.8%、貢獻當月近九成月增幅）**；反觀剛於 11 月遭美國商務部加設先進晶片與設備許可檢查的東協（ASEAN）雖仍年增 83.9% 至 250.4 億美元，但已出現 **月減 13.0%** 的放緩跡象，中國及香港訂單亦月減 5.7% 至 157.5 億美元，加上經濟部動向調查顯示預期 12 月接單減少的廠商比例（11.1%）高於增加者（7.7%），預告年底出貨恐受美方許可審查遞延。**股債匯與總經數據**方面，儘管台灣交出史詩級訂單，受美眾院全票通過 S.6088 與輝達遭降評衝擊，週二亞股全面拉回：**南韓 KOSPI 重挫 2.21% 收 5,173.41**（外資單日大舉賣超 **1.13 兆韓元**，SK 海力士跌 5.21%、三星電子跌 3.61%）、**台股加權指數（TAIEX）跌 2.16%（-853.20 點）收 38,667.49**（電子零組件類股指數崩跌 5.08%、台積電跌約 2.3%）、**日經 225 跌 0.69% 收 61,013.60**、**滬深 300 跌 0.78% 收 3,956.55**。美股週二亦終止四連紅：**Nasdaq 跌 1.08%（-271.30 點）收 24,745.98**、**S&P 500 跌 0.42%（-31.09 點）收 7,318.07**、**道瓊跌 0.04%（-18.60 點）收 49,781.23**、費半／SMH 跌逾 4%，僅防禦與資安板塊撐盤。同日出爐的**美國經濟評議會（Conference Board）12 月消費者信心指數**自 11 月的 102.4 **大跌 10.2 點至 92.2**（遠遜於道瓊調查預期的 103.3），其中反映未來半年的**預期指數（Expectations Index）下滑 9.2 點至 73.8**（跌破 80 榮枯警戒線），民眾受股市波動、高利率、黏性通膨與就業觀感轉弱影響，幾乎回吐 11 月全部漲幅；英國國家統計局（ONS）同日亦將英國 **Q3 GDP 終值下修 0.1 個百分點至 0.6%**。市場靜待週三（12/23）美國 **11 月 PCE 通膨數據**（聯準會於 12 月稍早升息後，市場預期明年 1 月恐再升一碼至 4.25%–4.50%），**10 年期美債殖利率**持續站穩 **5.01%–5.03%** 高檔，壓抑現貨黃金滑落至 **$3,604–$3,615／盎司**附近，比特幣則於 **$45,000–$45,100** 區間震盪。",
+        category: "macro",
+        entities: ["台灣 11 月外銷訂單 $1,309.8 億（+79.4% YoY 連五創史高 / 電子與資通訊佔 82%、美國佔 42.8%）", "東協訂單月減 13.0% 浮現美國 11 月出口許可新制遞延效應", "亞股週二重挫（KOSPI -2.21% 外資賣 1.13 兆韓元 / 台股 -2.16% 收 38,667.49）", "美股終止四連紅（那指 -1.08% 收 24,745.98 / S&P 500 -0.42% 收 7,318.07）", "美 12 月消費者信心驟降 10.2 點至 92.2 / 10Y 美債殖利率守穩 5.02% 靜待 PCE"],
+        analysis: {
+          longTermImpact: "台灣 11 月外銷訂單單月突破 1,300 億美元且 1–11 月累計跨越 1 兆美元門檻，證明台灣已成為全球 AI 硬體資本支出不可替代的「總帳本」；但同時電子與資通訊佔比高達 82%、美國客戶佔 42.8% 且東協月減 13%，也暴露台灣出口極度單一化與受華府出口許可政策高度牽動的結構脆弱性——一旦美國對新加坡、馬來西亞、泰國等中繼地的許可審查拉長，亞洲 AI 供應鏈的庫存週轉與認列節奏都將出現劇烈季波動。",
+          perspectives: {
+            industry: "對台韓半導體與伺服器ODM廠（台積電、鴻海、廣達、SK 海力士、三星）而言，來自美國雲端巨頭的 $560 億單月訂單代表 2027 Q1 產能依舊滿載，但美商務部 11 月起對東南亞四國實施的許可證要求已令零組件商感受 12 月拉貨遞延（延後出貨而非砍單），跨區生產調度（目前台灣外銷訂單海外生產比為 48.5%）成本將明顯上升。",
+            policy: "美國消費者信心在 12 月驟跌 10.2 點、預期指數跌至 73.8，與 10 年期美債殖利率突破 5% 形成強烈對比——聯準會在「頑固通膨＋近 94 美元油價」逼迫下維持緊縮升息路徑，正在實質擠壓美國家庭消費與中小型企業信心，明年 1 月 FOMC 會議將面臨「抗通膨」與「防景氣失速」的艱難取捨。",
+            market: "過去兩週美股與亞股屢次出現「基本面利多不漲、單一消息重挫 2%–5%」的現象，主因市場正同時對「AI 資本支出增速放緩的估值重估」、「S.6088 出口法制風險」與「5% 無風險利率」進行三重價格發現；若週三公布的 11 月核心 PCE 數據高於月增 0.2% 預期，高本益比科技股在聖誕清淡交投下仍存在下修風險。"
+          }
+        },
+        sources: [
+          { name: "中華民國經濟部統計處（12/22 115年11月外銷訂單統計官方新聞稿：$130.98B 創史高）", url: "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124900" },
+          { name: "VLSI Korea（12/22 台灣 11 月外銷訂單結構拆解：電子＋資通訊佔 82%、美國佔 42.8%）", url: "https://www.vlsi.kr/en/taiwan-export-orders-nov26-mb-en/" },
+          { name: "Digital Sanctuary（12/22 台股收盤、東南亞許可證遞延與 11 月訂單深度摘錄）", url: "https://digitalsanctuary.ai/signal/briefings/2026-12-22-pm" },
+          { name: "CNBC（12/22 美股收盤：那指跌 1.08%、S&P 500 跌 0.42%、SOXX 跌逾 4% 與美債 5% 解析）", url: "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" },
+          { name: "The Edge（12/22 亞股收盤：KOSPI 跌 2.21%、台股跌 2.16%、日經跌 0.69%）", url: "https://edgeconsultancykw.com/asia-market-wrap-22-december-2026" },
+          { name: "The Boston Report（12/22 美國 12 月消費者信心指數大跌 10.2 點至 92.2）", url: "https://thebostonreport.com/2026/12/22/consumer-confidence-december-2026-92-2/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "荷姆茲海峽襲船潮推升布蘭特原油飆 3.6% 收 $93.90（五日累漲 13%）、伊朗因天然氣危機執行冬季第三次全國停擺；中國 2026 能源總產量創 52 億噸標煤新高且太陽能裝機首超煤電；MIT 以 AI 降低綠氫電解槽磨損 60%",
+        summary: "地緣航道風險引爆能源價格飆漲、產油大國竟陷入嚴冬大停電，與中美在清潔能源基礎設施與 AI 降本技術上的快速推進，構成過去 24 小時氣候能源領域的三重主軸。**國際油氣與地緣衝擊**方面，Bloomberg 與 Rigzone 12 月 22 日報導，隨著荷姆茲海峽（Strait of Hormuz）周邊船隻遭襲頻率創單週新高、且戰火外溢至阿曼與阿聯外海的船對船轉運樞紐（伊朗方面宣稱週二再有四艘油輪起火），加上聖誕假期前市場流動性清淡與趨勢追蹤演算法基金（CTA）回補空單，週二國際油價跳漲逾 3%：**2 月布蘭特原油期貨大漲 3.6% 收每桶 $93.90**（近五個交易日累漲約 **13%**、今年以來漲幅逼近 **50%**，創 2021 年以來最大年度漲幅），**2 月 WTI 原油期貨同步勁揚 3.3% 收 $84.34**；與此同時，坐擁全球第二大天然氣儲量的**伊朗**卻因長期基礎設施失修、冬季寒流需求激增及美國海上封鎖斷絕外匯，於 12 月 22 日執行繼 12 月 9 日與 12 日之後的**本月第三次全國性政府機關與學校停班停課**（試圖每日節省 2,000 萬至 3,000 萬立方公尺天然氣，連革命衛隊集會現場都發生突然斷電）。歐洲與亞洲天然氣版圖則出現結構調整：歐洲氣價雖因 LNG 到港暴增單日急挫逾 7%，但儲氣庫存水位仍處 **2012 年以來同期最低**，緊接著明年 1 月歐盟將正式禁止進口俄國 LNG；亞洲方面，**卡達能源（QatarEnergy）**22 日與南韓燃氣公社（**KOGAS**）簽署三年期協議，自 2028 年起每年供應最多 **200 萬公噸（2 MMtpa）** LNG。**中國能源結構里程碑**方面，中國國家能源局（NEA）12 月 22 日藉全國能源工作會議公布最新年度成績單：2026 年中國能源總產量達到創紀錄的 **52 億公噸標準煤**，天然氣日均供應能力攀抵 **17.5 億立方公尺**史高；受電動車充換電用電暴增 **50%** 與網際網路資料服務用電激增 **40%** 帶動，全國總用電量突破 **10.8 兆度（+4%）**；更重要的是，中國新能源總裝機容量突破 **21 億千瓦（2.1 TW）**，**太陽能發電裝機首度超越煤電**躍居全國第一大單一電源，風光合計佔總裝機近 **50%**，再生能源發電量達 **4.2 兆度**（全國每 10 度電有 4 度為綠電），並規劃 2027 年續增 **2 億千瓦以上**風光裝機。**AI 潔淨技術與電力政策**方面，**麻省理工學院（MIT）**工程團隊 12 月 22 日於《Nature Chemical Engineering》發表突破性研究，結合「物理限制電壓預測模型」與「強化學習（RL）」打造雙模型 AI 控制軟體，每 15 分鐘依批發電價與設備劣化模型動態調節陰離子交換膜（AEM）電解槽功率（在電價高昂時維持微弱電流而非頻繁冷啟停），在 200 小時實驗室測試中無需任何硬體改裝即**減少約 60% 電解槽電極磨損劣化**；此外，美國聯邦法官裁定勒令能源部（DOE）恢復先前遭凍結的 12 項清潔能源補助（總額逾 **12.5 億美元**），同時特靈科技（**Trane Technologies**）宣布以 **67.5 億美元**收購資料中心冷卻大廠 Baltimore Aircoil，智利監管機構則因尾礦外洩勒令英美資源集團（Anglo American）旗下大型銅礦 **Los Bronces 停產 10 天**。",
+        category: "climate_energy",
+        entities: ["布蘭特原油 12/22 飆漲 3.6% 收 $93.90（五日累漲 13% / WTI 收 $84.34）", "伊朗因天然氣短缺與輪流停電執行 12 月第三次全國停班停課（日省氣 2–3 千萬方）", "中國 NEA 公布 2026 能源總產量創 52 億噸標煤新高，太陽能裝機首超煤電成最大電源", "MIT 發表 AI 雙模型控制軟體降綠氫電解槽磨損 60% / 美國法院令 DOE 恢復逾 $12.5 億補助"],
+        analysis: {
+          longTermImpact: "過去 24 小時的能源數據揭示了一個核心悖論：儘管中國太陽能裝機首度超越煤電、MIT 用 AI 突破綠氫電解槽壽命瓶頸，但全球真實能源體系並未擺脫地緣脆弱性——荷姆茲海峽襲船令布蘭特原油今年累漲近 50%，歐洲天然氣庫存創 2012 年來新低卻迎來 1 月俄國 LNG 禁令，而 AI 資料中心用電（如中國網際網路數據服務用電暴增 40%）與散熱併購（Trane $67.5 億收購案）正把「能源安全、電網韌性與低成本基載」推升為僅次於晶片算力的戰略競爭主戰場。",
+          perspectives: {
+            industry: "對綠氫與儲能產業而言，MIT 的演算法突破直指再生能源制氫最大痛點——電網批發價劇烈波動（德州電網單週電價震幅可達百倍）導致頻繁啟停、電解槽壽命驟減，純靠軟體每 15 分鐘微調即降磨損 60%，有望大幅降低平準化製氫成本（LCOH）並可直接遷移至大型儲能電池管理系統；同時 Trane 砸 $67.5 億吃下冷卻系統商，顯示 AI 算力熱管理已成工業巨頭搶食的高毛利賽道。",
+            policy: "從伊朗空有全球第二大天然氣儲量卻因制裁封鎖與設施老舊被迫一再全國停擺，對照中國以「52 億噸標煤自給＋1.75B m3 日供氣＋2.1 TW 新能源」構築戰略緩衝墊，以及美法院強制 DOE 恢復 $12.5 億能源補助、歐盟堅持 2027 年 1 月啟動俄國 LNG 禁令，各主要政權在能源政策上已全面將「自主供應鏈與儲備規模」置於單純成本效率之上。",
+            market: "布蘭特原油重返 $93.90 並帶動美國柴油期貨與煉油利差同步走強，在聖誕假期低流動性下極易觸發 CTA 順勢追價並透過汽油／物流成本傳導至通膨預期；另一方面，智利暫停 Los Bronces 銅礦 10 天與中國 AI 銅箔訂單大增形成雙向夾擊，短期工業金屬（銅）與資料中心溫控／公用事業類股將維持高度活躍。"
+          }
+        },
+        sources: [
+          { name: "Rigzone / Bloomberg（12/22 荷姆茲海峽襲船加劇，布蘭特原油收 $93.90、WTI 收 $84.34）", url: "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article" },
+          { name: "Fox News（12/22 伊朗因天然氣危機與停電執行 12 月第三次全國停擺）", url: "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts" },
+          { name: "China Daily / NEA（12/22 中國國家能源局 2026 能源產量 52 億噸標煤、太陽能首超煤電數據）", url: "https://www.chinadaily.com.cn/a/202612/22/WS6b29d246e4b03ebf851a3acf.html" },
+          { name: "MIT News（12/22 MIT 工程師以 AI 雙模型軟體減少綠氫電解槽磨損 60%）", url: "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222" },
+          { name: "Energy Reader（12/22 卡達能源與南韓 KOGAS 簽署 3 年期 2 MMtpa LNG 供應協議）", url: "https://energyreader.io/brief/22050" },
+          { name: "European Energy Times（12/22 歐洲天然氣單日跌逾 7%、庫存創 2012 年來最低與波蘭能源網攻）", url: "https://europeanenergytimes.com/executive-report" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-22-AI",
     weekday: "週二 (X/AI)",
     window: "12/21 – 12/22",
