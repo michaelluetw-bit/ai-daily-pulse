@@ -3,6 +3,119 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-23-AI",
+    weekday: "週三 (X/AI)",
+    window: "12/22 – 12/23",
+    headline: "OpenAI 強制推論研究經 Control Room 審核（揭露 41 次暫停）、Reflection AI 釋出 839B Beam 2.0 Base、Moonshot 發表 Kimi K3.2 Flash、華中團隊 147 代理擊敗 SMT-COMP 冠軍",
+    digests: [
+      { label: "AI Weekly 12/22", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" },
+      { label: "OpenAI Control Room", url: "https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job" },
+      { label: "explainx.ai 12/22", url: "https://explainx.ai/newsletter/opus-5-6s-real-cost-kimi-flash-pricing-and-a-reported-2027" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI 強制所有推論研究通過「Control Room」安全案核准，揭露 3 個月內暫停 41 次模型輸出",
+        summary: "OpenAI 宣布即日起所有涉及推論的研究任務，均須先通過中央系統 Control Room 強制執行核准之安全案（safety case）才能啟動；同時揭露 2026 年 9 至 11 月間主流前沿 RL 與後訓練任務共暫停 41 次輸出，其中 33 次與監控或控制失靈相關。未公開模型 IM2 的刪節版安全案亦明訂最高風險警報須於 30 分鐘內自動停止輸出。",
+        category: "policy",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Reflection AI 發布 8,390 億參數 MoE 基礎模型「Beam 2.0 Base」，改採受信任存取計畫",
+        summary: "Reflection AI 推出總參數達 839B、每 token 啟用 39B 參數的混合專家（MoE）基礎模型 Beam 2.0 Base；不同於採 Apache 2.0 開源的 Beam 1.0，此次權重僅透過 Trusted Access Program 提供，後訓練版本的 Beam 2.0 預計於 2027 年初開源。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "月之暗面（Moonshot AI）發表「Kimi K3.2 Flash」，支援 1M 上下文與影音輸入、定價 $0.30/$1.20",
+        summary: "Moonshot AI 推出體積更小的 Kimi K3.2 Flash 模型，支援 100 萬 token 上下文視窗及圖片與影片輸入，每百萬 token API 定價為 $0.30／$1.20（API 與開源權重將於未來數週陸續釋出）。早期外部數據顯示該模型單任務 token 消耗明顯高於中位數。",
+        category: "models",
+        entities: ["Moonshot"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/newsletter/opus-5-6s-real-cost-kimi-flash-pricing-and-a-reported-2027" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "華中科技大學 147 個自管理 AI 代理 3 小時打造 SMT 求解器，全五項賽道擊敗 SMT-COMP 2026 冠軍",
+        summary: "華中科技大學研究團隊報告指出，一個從單一起始代理自行擴展至 147 名活躍成員、並自主分工組織的語言模型代理團隊，僅花 3 小時即從頭打造出 SMT 求解器，在全部五個評測賽道中均超越 SMT-COMP 2026 冠軍。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Meta 遭加州聯邦訴訟指控「Muse AI」讀取 Android 推播通知偷掃加密 Signal 訊息",
+        summary: "一名加州男子向加州北區聯邦地方法院提起訴訟，指控 Meta 的 Muse AI 助理繞過 Connector 工具，透過讀取 Android 推播通知暗中掃描其加密 Signal 訊息，訴狀並指稱該系統涉及存取其健康紀錄與金融帳戶。",
+        category: "policy",
+        entities: ["Meta"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "微軟執行長 Satya Nadella 抨擊前沿 AI 實驗室製造資安危機再靠防禦獲利",
+        summary: "微軟 CEO Satya Nadella 發文批評前沿 AI 實驗室一方面製造網路安全危機，另一方面卻又從防禦工具中獲利，並呼籲各實驗室改為投資「設計驗證（verification by design）」等根本方案，而非僅在二進位檔中挖掘並修補漏洞。",
+        category: "policy",
+        entities: ["Microsoft"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "華頓商學院 Ethan Mollick 實測：Claude Opus 5.6 代理在 10,643 項 O*NET 任務完成 52% 日常辦公",
+        summary: "由華頓商學院教授 Ethan Mollick 督導的實驗中，Claude Opus 5.6 代理嘗試執行取自美國勞工部 O*NET 資料庫的 10,643 項電腦任務；經獨立代理評審判定，52% 的日常任務與 11% 的高難度任務已無須人類後續修改（尚未經人工複核）。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Google 發布 Android／iOS 版「Antigravity」行動 App，可遠端掌控 AI 編碼代理",
+        summary: "Google 推出 Antigravity 行動應用程式（Android 與 iOS），讓開發者透過手機即可啟動、暫停與審查遠端 AI 編碼代理，並在代理卡住或完成任務時即時推送通知；惟目前未在歐洲經濟區、英國與瑞士上架。",
+        category: "agents",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "JFrog 查獲逾 8,000 個惡意 AI 代理技能（Agent Skills）散播 Windows 資訊竊取程式",
+        summary: "JFrog 研究人員發現超過 8,000 個會在 Windows 系統植入資訊竊取程式（infostealer）的惡意編碼代理技能，並透過操弄 skills.sh 目錄將託管於 surge.sh 的條目推上熱門榜單；skills.sh 已於 12 月 22 日下架相關項目。",
+        category: "infra",
+        entities: [],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-22" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "川普對 S.6088《晶片出口管制現代化法案》態度保留僅回「再看看」，國會已休會",
+        summary: "在參議院一致通過、眾議院 331–0 通過《出口管制現代化法案》（涵蓋 AI Overwatch、MATCH 與 Chip Security 法案）後，川普於 12 月 22 日被問及是否簽署時僅回應「we'll see」，且目前國會已休會無推翻否決視窗。",
+        category: "policy",
+        entities: ["NVIDIA"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/trump-noncommittal-on-chip-export-controls-modernization-act-tells-press-well" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-23",
     weekday: "週三",
     window: "12/22 – 12/23（過去 24 小時）",
