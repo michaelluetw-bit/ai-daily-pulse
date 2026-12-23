@@ -139,11 +139,55 @@
     return "#";
   }
 
-  function highlightText(text, query) {
-    const safe = escapeHtml(text);
-    if (!query.trim()) return safe;
+  function formatInline(text, query) {
+    let html = escapeHtml(text)
+      .replace(/\*\*([^*\n]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>");
+    if (!query || !query.trim()) return html;
     const escaped = query.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    return safe.replace(new RegExp(`(${escaped})`, "gi"), "<mark>$1</mark>");
+    return html.replace(
+      new RegExp(`(<[^>]+>)|(${escaped})`, "gi"),
+      (match, tag, hit) => (tag ? tag : `<mark>${hit}</mark>`)
+    );
+  }
+
+  function splitIntoParagraphs(text) {
+    const raw = String(text || "").trim();
+    if (!raw) return [];
+    const explicit = raw
+      .split(/\n{2,}|\n/)
+      .map((p) => p.trim())
+      .filter(Boolean);
+    if (explicit.length > 1 || raw.length <= 160) return explicit;
+
+    // Auto-split legacy wall-of-text summaries at sentence boundaries
+    const sentences = raw.match(/[^。！？]+[。！？]?/g) || [raw];
+    const paragraphs = [];
+    let current = "";
+    for (const sentence of sentences) {
+      const s = sentence.trim();
+      if (!s) continue;
+      if (current && current.length + s.length > 165) {
+        paragraphs.push(current);
+        current = s;
+      } else {
+        current += s;
+      }
+    }
+    if (current) paragraphs.push(current);
+    return paragraphs;
+  }
+
+  function renderParagraphs(text, query, wrapperClass) {
+    const paragraphs = splitIntoParagraphs(text);
+    if (paragraphs.length === 0) return "";
+    return `<div class="${wrapperClass}">${paragraphs
+      .map((p) => `<p>${formatInline(p, query)}</p>`)
+      .join("")}</div>`;
+  }
+
+  function highlightText(text, query) {
+    return formatInline(text, query);
   }
 
   function getScopeStories() {
@@ -313,7 +357,7 @@
         .join("");
 
       const linksHtml = (ed.overview.crossLinks || [])
-        .map((line) => `<li>${escapeHtml(line)}</li>`)
+        .map((line) => `<li>${formatInline(line, state.query)}</li>`)
         .join("");
 
       els.overviewSection.innerHTML = `
@@ -323,7 +367,7 @@
             <h3>今日全球主軸與跨領域連鎖脈絡</h3>
           </div>
         </div>
-        <p class="overview-summary">${escapeHtml(ed.overview.summary)}</p>
+        ${renderParagraphs(ed.overview.summary, state.query, "overview-summary")}
         ${metricsHtml ? `<div class="metrics-grid">${metricsHtml}</div>` : ""}
         ${
           linksHtml
@@ -363,7 +407,7 @@
             item.analysis.longTermImpact
               ? `<div class="impact-callout">
                   <div class="impact-label">長期重要性與連鎖反應</div>
-                  <p class="impact-text">${highlightText(item.analysis.longTermImpact, state.query)}</p>
+                  ${renderParagraphs(item.analysis.longTermImpact, state.query, "impact-text")}
                 </div>`
               : ""
           }
@@ -372,7 +416,7 @@
               p.industry
                 ? `<div class="perspective-box">
                     <span class="perspective-tag">產業界視角</span>
-                    <p class="perspective-text">${highlightText(p.industry, state.query)}</p>
+                    ${renderParagraphs(p.industry, state.query, "perspective-text")}
                   </div>`
                 : ""
             }
@@ -380,7 +424,7 @@
               p.policy
                 ? `<div class="perspective-box">
                     <span class="perspective-tag">政策面視角</span>
-                    <p class="perspective-text">${highlightText(p.policy, state.query)}</p>
+                    ${renderParagraphs(p.policy, state.query, "perspective-text")}
                   </div>`
                 : ""
             }
@@ -388,7 +432,7 @@
               p.market
                 ? `<div class="perspective-box">
                     <span class="perspective-tag">市場反應</span>
-                    <p class="perspective-text">${highlightText(p.market, state.query)}</p>
+                    ${renderParagraphs(p.market, state.query, "perspective-text")}
                   </div>`
                 : ""
             }
@@ -459,7 +503,7 @@
               </button>
             </div>
             <h3 class="story-title">${highlightText(item.title, state.query)}</h3>
-            <p class="story-summary">${highlightText(item.summary, state.query)}</p>
+            ${renderParagraphs(item.summary, state.query, "story-summary")}
             ${renderAnalysisBlock(item, openByDefault)}
             <div class="card-footer">
               <div class="entity-tags">${entityHtml}</div>
