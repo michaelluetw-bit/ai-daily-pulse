@@ -3,6 +3,119 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-24-AI",
+    weekday: "週四 (X/AI)",
+    window: "12/23 – 12/24",
+    headline: "Sam Altman 提議設聯邦機構設 AI 能力上限、OpenAI 2027 算力帳單飆 $900 億逼出 IPO 壓力、Mistral 5 Flash 不到 $1 拿 IMO 滿分、Anthropic 11 週修補 21,337 個開源漏洞",
+    digests: [
+      { label: "AI Weekly 12/23", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" },
+      { label: "Altman 聯邦機構提案", url: "https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems" },
+      { label: "OpenAI $90B 算力帳單", url: "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Sam Altman 於 X 發文提議設立美國聯邦新機構，對前沿 AI 實驗室設定「能力上限」並要求安全案審查",
+        summary: "OpenAI 執行長 Sam Altman 呼籲美國設立專責聯邦機構，僅監管少數開發具災難性風險前沿 AI 的實驗室，要求跨越能力門檻前提交安全案（safety case）並接受內部開發審查，最終應對 AI 相對於人類的智慧程度設定可隨人類成長調整的上限。",
+        category: "policy",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "OpenAI 2027 年算力帳單飆破 900 億美元（佔預估營收 86%），加劇上半年 IPO 壓力",
+        summary: "The Information 披露，OpenAI 2027 年預計算力支出至少 900 億美元（約佔預估 1,050 億美元營收的 86%），2028 年將達 1,200 至 1,600 億美元；儘管帳上握有 1,300 億美元現金，但 2026 年燒錢規模已達 450 億美元，公司並已機密遞交 SEC S-1 文件準備最快 2027 上半年上市。",
+        category: "biz",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/openai-faces-90b-2027-compute-bill-pressuring-ipo-push" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Anthropic：Claude OSS Scanner 11 週協助開源專案修補 21,337 個漏洞，高危修復率 36%",
+        summary: "Anthropic 公布自 10 月 8 日上線以來，由 Claude 驅動的 OSS Scanner 已向 594 個開源專案寄出 85,077 份漏洞報告；截至 12 月 15 日維護者已修補 21,337 項，整體修補率達 25%，高危與嚴重漏洞修復率更達 36%。",
+        category: "agents",
+        entities: ["Anthropic"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Mistral 成立科學團隊「Mistral Discovery」，422B Mistral 5 Flash 僅花不到 $1 拿下 IMO 滿分 42/42",
+        summary: "Mistral 宣布成立結合領域科學家與 AI 研究員的 Mistral Discovery 團隊，並表示旗下 422B 參數的 Mistral 5 Flash 在 2026 國際數學奧林匹亞（IMO）以不到 1 美元推論成本取得 42/42 滿分，相較之下 Claude Fable 5 據報耗費 51 美元。",
+        category: "models",
+        entities: ["Mistral"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Figure AI 啟用「The Loop」基地：400 台 F.03 人形機器人每 5 分鐘同步強化學習與 OTA 更新",
+        summary: "Figure AI 揭幕大型研究設施 The Loop，集結 400 台 F.03 人形機器人自主執行洗碗機裝載任務，每 5 分鐘將成敗數據回傳中央資料庫，並透過約 5 分鐘一輪的 OTA 更新將優化後策略同步推送至整個機隊。",
+        category: "agents",
+        entities: ["Figure AI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Google DeepMind 部署即時資安監督代理，提示注入攻擊成功率壓低近 3 倍",
+        summary: "Google DeepMind 公布內建資安監督代理的初步評估，該代理會在行動執行前進行審查；在 Gemini 3.8 Flash 的 Gray Swan AI 紅隊測試中，與既有防護並行時可將提示注入（prompt injection）成功率降低近 3 倍，同時維持約 99% 內部正常動作通過率。",
+        category: "agents",
+        entities: ["Google"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "OpenAI 將「GPT-6.3 Astra」導入金融服務版 ChatGPT，投行評測勝 Claude Fable 5.2 且省 70% 成本",
+        summary: "OpenAI 宣布升級 ChatGPT for Financial Services 並換裝 GPT-6.3 Astra，結合 LSEG 共識數據與 Grata 私有資料；在 56 項內部投資銀行任務評測中獲 50.9%（高於 Claude Fable 5.2 的 46.8%），且執行成本降低約 70%。",
+        category: "biz",
+        entities: ["OpenAI"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "作者訴狀指控 Meta 以約 2,000 台 AWS 實例種子回傳 82 TiB 盜版書庫",
+        summary: "加州北區聯邦地方法院最新訴訟文件指控，Meta 曾於 21 個月內在約 2,000 台 Amazon Web Services 實例執行 torrent 客戶端，從 Anna's Archive 與 LibGen 等影子圖書館下載約 333 TiB 書籍，並向其他 BitTorrent 節點回傳做種約 82 TiB。",
+        category: "policy",
+        entities: ["Meta"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Epoch AI：40B 以下開源模型平均落後前沿 11.2 個月，差距擴大至 16.2 個月",
+        summary: "Epoch AI 依 Capabilities Index 評估指出，40B 參數以下最佳開源權重模型平均相當於約 11.2 個月前的前沿模型；且小於 40B 開源模型與當代前沿的差距，已由 2024 年 1 月的 6.3 個月擴大至 2026 年 12 月的 16.2 個月。",
+        category: "models",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "開源桌面代理「MiniSkydive」免訓練奪 OSWorld-Verified 47.5%，步驟減少 18.4%",
+        summary: "MiG Team 發表免訓練開源桌面代理 MiniSkydive，採全雙工架構支援即時人機協作而非回合制提示；在 OSWorld-Verified 基準測試取得 47.5%，且執行步驟較審慎型電腦操作代理減少 18.4%。",
+        category: "agents",
+        entities: ["Open Source"],
+        sources: [
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today/edition/2026-12-23" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-24",
     weekday: "週四",
     window: "12/23 – 12/24（過去 24 小時）",
