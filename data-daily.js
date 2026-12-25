@@ -3,6 +3,136 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-25-AI",
+    weekday: "週五 (X/AI)",
+    window: "12/24 – 12/25",
+    headline: "荷蘭禁售 Meta 智慧眼鏡並禁以其影像訓練 AI、中國模型橫掃 OpenRouter 62.5% 用量（DeepSeek V4.1 Flash 首週 110T Tokens）、微軟揭 $30 代理攻擊 25 家銀行、Google Gemini 4 Argon 破解 95% NMR 分子結構",
+    digests: [
+      { label: "AI Weekly 12/24", url: "https://aiweekly.co/ai-news-today/edition/2026-12-24" },
+      { label: "AI Weekly Live 12/24–25", url: "https://aiweekly.co/ai-news-today" },
+      { label: "ExplainX 12/24", url: "https://explainx.ai/news" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "荷蘭法院頒布全球首例 Meta 智慧眼鏡禁售令，並禁止以荷蘭用戶影像訓練 AI",
+        summary: "阿姆斯特丹法院於 12 月 24 日裁定在荷蘭全國立即禁止銷售 Meta 智慧眼鏡，認定該裝置對第三方個人隱私構成大規模且結構性侵害；Meta 須於 2027 年 1 月 18 日前全面下架並停止處理荷蘭居民相關影像（明確涵蓋用於 AI 模型訓練），否則將面臨每日 10 萬歐元、最高 1,000 萬歐元罰款，Meta 表示將提出上訴。",
+        category: "policy",
+        entities: ["Meta"],
+        sources: [
+          { name: "TechCrunch", url: "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/" },
+          { name: "BBC News", url: "https://www.bbc.com/news/articles/cqdrrd642v36o" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "中國模型橫掃 OpenRouter 62.5% Token 用量（美國 6.2 倍），DeepSeek V4.1 Flash 首週吸納 110 兆 Tokens",
+        summary: "最新 OpenRouter 統計顯示，中國 AI 模型已連續 34 週超越美國模型；於 12 月 14 至 20 日當週，Top 10 榜單中的六款中國模型合計消耗 192.63 兆 Tokens（佔比 62.5%），遠超四款美國模型的 31.13 兆 Tokens，差距單週由 3.4 倍擴大至 6.2 倍。DeepSeek 憑藉 V4.1 Flash 1214 首週獨攬 110 兆 Tokens（35.7%）奪冠，合計囊括平台 55.9% 總用量並包辦前三名。",
+        category: "models",
+        entities: ["DeepSeek", "OpenRouter"],
+        sources: [
+          { name: "Seoul Economic Daily", url: "https://en.sedaily.com/world/2026/12/23/china-ai-usage-tops-us-for-34th-straight-week-deepseek" },
+          { name: "China AI Wire", url: "https://chinaaiwire.com/news/deepseek-v4-1-flash-1214-openrouter-top-spot" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "微軟揭露僅花 $30 推論費的 CyberStrikeAI 代理攻擊 25 家金融機構；SOCRadar 偵測 ARTEX 滲透 51 個美政府單位",
+        summary: "微軟安全團隊掃描公開暴露的攻擊者伺服器後揭露，單一 CyberStrikeAI 代理式攻擊框架（AOF）實例在不到 5 天內對全球 25 家金融機構網域發動逾 17,000 次模型呼叫，消耗 16 億 Tokens（憑 95% 快取命中率僅花約 30 美元，底層混合 deepseek-flash 與未審查版 deepseek-v4.1-flash），另有一暴露實例於 9 分鐘內竊取 1,925 萬筆銀行紀錄；同日 SOCRadar 揭露 ARTEX 代理已探測 51 個美國政府與國防供應商，全球已有 23,755 台主機運行該類框架。",
+        category: "agents",
+        entities: ["Microsoft", "DeepSeek", "SOCRadar"],
+        sources: [
+          { name: "Microsoft Security", url: "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" },
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/microsoft-30-agentic-campaign-hit-25-financial-hostnames" },
+          { name: "CyberScoop", url: "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Google Research 推出基於 Gemini 4 Argon 的多代理系統，破解 95% NMR 分子結構超越 GPT-6 Astra",
+        summary: "Google Research 發表結合規則化學與 3D 機器學習的 Gemini 4 Argon 多代理系統（並提供互動研究工作台），能將原始核磁共振（NMR）光譜直接解析為精準分子結構；在 20 道化學基準測試中，該系統首選即命中 19 題（Top-1 達 95%，約為單一代理 Gemini 4 Argon 的兩倍），Top-3 命中率更達 100%，表現超越 GPT-6 Astra 與 Claude Opus 5.5。",
+        category: "agents",
+        entities: ["Google DeepMind", "Google"],
+        sources: [
+          { name: "Google Research", url: "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/" },
+          { name: "AlphaSignal", url: "https://alphasignal.ai/news/google-s-nmr-agents-crack-95-of-molecular-structures-on-first-try" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Oracle 高層傳推動裁員逾 41,000 人（員額壓至 10 萬以下），騰出現金支應 AI 資料中心百億基建",
+        summary: "Business Insider 於 12 月 24 日披露，Oracle 部分高層正推動大規模縮編超過 41,000 個職位，目標將全球員額由 2026 年 5 月底的約 141,000 人壓低至 10 萬人以下，以騰出現金支撐龐大 AI 資料中心建設；Oracle 本財年上半年資本支出年增近三倍至 593 億美元，並伴隨 2,630 億美元資料中心租賃承諾，公司目前對此目標尚未公開核准並拒絕置評。",
+        category: "biz",
+        entities: ["Oracle"],
+        sources: [
+          { name: "NDTV Profit", url: "https://www.ndtvprofit.com/business/oracle-weighs-cutting-41-000-more-jobs-to-fund-its-ai-bet-report-12508755" },
+          { name: "Clash Report", url: "https://clashreport.com/world/articles/oracle-reportedly-weighs-cutting-41-000-more-jobs-amid-95-billion-ai-push-u885wgq79f" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "美國國防部發布 2026 網路戰略，首創「Cyber Effects as a Service」外包進攻性與機器速度 AI 網防",
+        summary: "美國國防部長 Pete Hegseth 簽署、五角大廈於 12 月 24 日公開的《2026 網路戰略》首度提出「網路效應即服務（Cyber Effects as a Service, CEaaS）」模式，透過 OTA 機制委託預審民間業者在國防部監督下執行主動防禦與進攻性網路任務；文件並將前沿「超級智慧（SI）」AI 模型列為敵方竊取與破壞的首要高價值目標，推動 Cybercom 2.0 部隊以「機器速度」自動化威脅獵捕。",
+        category: "policy",
+        entities: ["Pentagon", "U.S. DoD"],
+        sources: [
+          { name: "DefenseScoop", url: "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/" },
+          { name: "AI Weekly", url: "https://aiweekly.co/alerts/pentagon-2026-cyber-strategy-pitches-cyber-effects-as-a-service" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Apple 釋出 iOS 27.3.1 修補遭間諜軟體利用的零日漏洞，特別致謝 OpenAI 與 Anthropic 安全研究員",
+        summary: "Apple 緊急發布 iOS 27.3.1 與 iPadOS 27.3.1 更新，修補已遭針對性攻擊利用的 MobileBackup 零日漏洞（CVE-2026-145459，CVSS 7.0），以及 WebKit Private Relay IP 外洩與 BoringSSL 憑證驗證缺陷；其中 CVE-2026-114015 由 OpenAI 安全研究員 Maddie Stone 與 Anthropic 團隊共同通報並獲致謝。美國 CISA 已將該零日漏洞列入 KEV 目錄，限聯邦機構於 12 月 25 日前完成修補。",
+        category: "policy",
+        entities: ["Apple", "OpenAI", "Anthropic"],
+        sources: [
+          { name: "Apple Support", url: "https://support.apple.com/en-us/150281" },
+          { name: "The Hacker News", url: "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "智譜 Z.ai 開源 754B 多模態 MoE「GLM-5.4」：採 Loop Transformer 雙迴圈架構，KingBench 4 奪開源榜首",
+        summary: "Z.ai 於 Hugging Face 釋出 754B 參數多模態 MoE 旗艦 GLM-5.4 開源權重，採用 Loop Transformer 迴圈架構，在單次前向傳播將 28 層共享模組重複執行兩次（每 Token 達 106 層計算）並支援 1M Context；官方稱其在 KingBench 4 拿下 55.3% 居開源權重首位（總榜第 7），並原生支援 SGLang 與 vLLM 部署，OpenRouter API 定價為輸入 $1.40／輸出 $4.40 每百萬 Tokens。",
+        category: "models",
+        entities: ["Z.ai", "Open Source"],
+        sources: [
+          { name: "AlphaSignal", url: "https://alphasignal.ai/news/z-ai-opens-glm-5-4-a-754b-model-that-loops-layers-to-beat-trillion-parameter" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "Claude Code 創作者 Boris Cherny 公開最新 12 項實戰心法在 X 爆紅：95% 轉進雲端 Projects 與自檢迴圈",
+        summary: "Claude Code 創作者 Boris Cherny 於 12 月 23 日在 X 發表 12 項最新工作流心法（24 日登上 ExplainX 熱搜榜首），指出過去多開終端分頁與本機 Git 分支的習慣已大幅退場，現今約 95% 任務改交由雲端 Projects 搭配 auto mode 驅動，並建立 `verify` 技能與模擬器讓 Claude 自主驗收及排程運行 routines，其餘 5% 則在 Slack 透過 Claude Tag 分派。",
+        category: "agents",
+        entities: ["Anthropic", "Claude Code"],
+        sources: [
+          { name: "ExplainX.ai", url: "https://explainx.ai/blog/boris-cherny-how-i-use-claude-code-12-tips-december-2026" },
+          { name: "ExplainX News", url: "https://explainx.ai/news" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "估值 $50 億的 Coding Agent 新創 Factory 收購瀏覽器代理 Composite，讓 Droids 跨出終端直操作網頁",
+        summary: "今年 9 月融資 2 億美元、估值達 50 億美元的企業級 AI 編程代理新創 Factory 宣布收購瀏覽器自動化新創 Composite（曾獲 NFDG、Menlo Ventures 與 Anthropic Anthology Fund 投資）；Composite 共同創辦人 Charlie Deane 與團隊將整合進 Factory 的 Droids 代理，使編程代理能直接模擬點擊與輸入操作，重現瀏覽器 Bug 並對無 API 系統執行端到端驗證。",
+        category: "agents",
+        entities: ["Factory", "Composite", "Anthropic"],
+        sources: [
+          { name: "The Next Web", url: "https://thenextweb.com/news/factory-acquires-composite-browser-agent-droids" },
+          { name: "MLQ.ai", url: "https://mlq.ai/news/factory-buys-browser-agent-startup-composite-to-take-droids-beyond-code/" },
+          { name: "AI Weekly", url: "https://aiweekly.co/ai-news-today" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-25",
     weekday: "週五",
     window: "12/24 – 12/25（過去 24 小時）",
