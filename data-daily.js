@@ -3,6 +3,152 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-29-AI",
+    weekday: "週二 (X/AI)",
+    window: "12/28 – 12/29",
+    headline: "OpenAI Codex Cloud 支援免 Xcode 手機端預覽 iOS App 奪 X 雙榜冠軍、Antigravity 歲末再重置 Gemini 配額、MiniMax M4（2.74T）GB300 實測飆 900 tok/s、Anthropic 靜默拔除 Umber Finch 仍陷研究外洩指控、美四州訴狀揭 OpenAI／Anthropic 安全內幕與中國人大初審首部 AI 法",
+    digests: [
+      { label: "NoFOMO X AI 熱榜 12/29", url: "https://nofomo.top/ai" },
+      { label: "FollowAtlas X Creators 12/29", url: "https://followatlas.ai/en/discover/2026-12-29" },
+      { label: "Bam's AI Brief on X 12/28", url: "https://www.bam.dog/pulse/2026-12-28" },
+      { label: "Communeify AI Daily 12/29", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-29/" },
+      { label: "The Context Briefing 12/29", url: "https://thecontext.dev/en/briefing/2026-12-29/" },
+      { label: "AI Hub Daily Briefing 12/28", url: "https://aihub.com/briefing" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI `Codex Cloud` 上線 iPhone／iPad 實時 App 預覽（183 萬瀏覽奪 X 榜首），同步宣布明年 1 月終止 Intel Mac 支援",
+        summary: "OpenAI 開發者帳號（@OpenAIDevs）於台北時間 12 月 29 日凌晨發表 `Codex Cloud` 重大更新（在 X 迅速衝破 170 萬至 183.2 萬瀏覽、約 1.6 萬讚與 7,725 次收藏，空降 NoFOMO 與 XTI 雙榜第一）：ChatGPT Plus、Pro 與 Business 用戶現可直接在電腦或 iPhone 手機上以自然語言描述 iOS／iPadOS 應用程式，並在對話旁即時互動預覽與疊代修改，全程無需本機設定 Xcode（僅正式打包安裝至實體機仍需 Mac）。OpenAI 總裁 Greg Brockman（@gdb）隨後發文實測「寫程式近 20 年來從未做過 iOS App，今天直接用手機做出人生第一款」，引發開發者社群熱烈轉傳。同日 OpenAI 官方說明中心亦公告，因應 Apple macOS 27 全面轉向 Apple Silicon，將於 2027 年 1 月 15 日終止對 Intel 架構 Mac 上 ChatGPT 桌面版、Codex CLI（含 `codex exec`）及 Codex IDE 擴充套件的官方支援，呼籲團隊儘早遷移自動化腳本與 CI runner。",
+        category: "agents",
+        entities: ["OpenAI", "Codex Cloud", "Greg Brockman", "iOS", "Intel Mac"],
+        sources: [
+          { name: "X (@OpenAIDevs)", url: "https://x.com/OpenAIDevs/status/2137619257206976604" },
+          { name: "Doomers AI", url: "https://doomers.ai/launches/openai-preview-iphone-apps" },
+          { name: "OpenAI Help Center", url: "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex?silentLogin=done" },
+          { name: "FollowAtlas", url: "https://followatlas.ai/en/discover/2026-12-29" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Google `Antigravity` 歲末再度全面重置 Gemini 配額（8,600+ 讚），`OpenNeon` 重構與推理擴展曲線引熱議",
+        summary: "Google DeepMind 旗下 `Antigravity` 團隊共同創辦人 Varun Mohan（@_mohansolo）於台北時間 12 月 29 日凌晨在 X 宣布，在不影響每週固定刷新時程的前提下，再次為全體用戶全面重置 `Gemini`（含 `Gemini 4 Neon` 與 `Helium`）額度，以歲末最終衝刺感謝開發者社群；貼文數小時內累積逾 8,631 讚、30.49 萬瀏覽（高居 NoFOMO #2），`@testingcatalog` 與 `@Saboo_Shubham_` 等帳號隨即號召展開跨年多代理 Swarm 實測。同期 Gemini 技術生態在 X 亦出現兩波延伸討論：開源社群 `@KyeGomezB` 宣布啟動 `1B–7B` 參數規模的 `OpenNeon` 開源權重與 RL 環境重構計畫（逾 14 萬瀏覽）；數據分析帳號 `@statswire` 則對比 11 款模型在 `Artificial Analysis Intelligence Index` 的最低與最高推理深度表現，指出 `Gemini Hydrogen` 與 `Helium` 拉高推理預算可分別暴漲 131.8% 與 120%，反觀 `Opus 5.6` 低推理即達 59 分、拉高僅增 10.2%。",
+        category: "agents",
+        entities: ["Google DeepMind", "Antigravity", "Varun Mohan", "Gemini 4 Neon", "OpenNeon"],
+        sources: [
+          { name: "X (@_mohansolo)", url: "https://x.com/_mohansolo/status/2137657618319728735" },
+          { name: "Antigravity Resets Tracker", url: "https://antigravity-resets.com/api/v1/status" },
+          { name: "NoFOMO", url: "https://nofomo.top/ai" },
+          { name: "FollowAtlas", url: "https://followatlas.ai/en/discover/2026-12-29" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "`MiniMax M4`（2.74T MoE）橫掃 InferenceX 基準：GB300 單會話飆 900 tok/s，開源權重未發先轟動",
+        summary: "SemiAnalysis（@SemiAnalysis_）聯手 `SGLang`（@sgl_project）與 `vLLM`（@vllm_project）於 12 月 28 日晚間公布 `MiniMax M4` 於 `InferenceX`（AgentX 代理編程負載）的預覽實測數據，在開源權重正式釋出前即引爆 X 基礎設施圈逾 2.63 萬次互動。`MiniMax M4` 為總參數高達 **2.74 兆**、單 Token 啟用 **66B** 參數的超大型 MoE 模型，透過 `MSA2` 注意力機制將每層每 Token 的 KV 快取佔用縮減為前代 M3 的四分之一，並結合 `MFlashKV` 技術直接以 SSD 延伸 GPU 記憶體支撐長上下文推論。在 **NVIDIA GB300 NVL72** 叢集實測中，M4 單一會話輸出速度達約 **900 tok/s/user**，即便在 **960 個並發會話**下仍維持 **130+ tok/s/user**（P90 互動門檻）；SGLang 團隊另於 2,432 並發下繳出每 GPU 174.6K tok/s 紀錄。根據 `@Tidelines_ai` 追蹤，M4 上週在 OpenRouter 的日均 Token 消耗已倍增至 330B。",
+        category: "infra",
+        entities: ["MiniMax M4", "SemiAnalysis", "SGLang", "vLLM", "NVIDIA GB300"],
+        sources: [
+          { name: "InferenceX (SemiAnalysis)", url: "https://inferencex.semianalysis.com/news/2026-12-28-minimax-m4-gb300-official-preview-vllm" },
+          { name: "LunarCrush (@SemiAnalysis_)", url: "https://lunarcrush.ai/creator/twitter/SemiAnalysis_/posts" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/pulse/2026-12-28" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Anthropic 陷多線信任危機：`20.3155.2` 靜默移除 `Umber Finch` 遭抓包、首爾大學教授控研究重疊並抵制",
+        summary: "Anthropic 在 X 與 Hacker News 遭遇連環信任風暴。繼工程師 Addy Osmani（@addyosmani，逾 3.2K 讚）證實 `Umber Finch` 為防範帳號轉售與農場的限時測試並已關閉後，逆向分析師 `@WildVariable01` 於 28 日深夜拆解最新發布的 Claude Desktop `20.3155.2`，揭露 255 KB 加密模組與 JS 載入器雖已靜默刪除（`app.asar` 縮小約 336 KB），但 macOS 原生 `claude-native-binding` 仍留存讀取硬體 UUID、TCP 監聽埠與輸入間隔的底層函式，且 `ion-dist.asar` 仍呼叫 `device_check_token` 接口。同日社群並同時發酵三起風波：首爾大學生醫教授、`Foldseek` 作者 **Martin Steinegger**（經 `@choblin29` 貼文在 X 獲 6,120 讚與韓媒《朝鮮日報》報導）宣布停用 Claude，指控基礎生物問題遭安全封鎖卻見 Anthropic 相關職員郵件及 `FRIDGE` 暫時專利疑似重疊其未公開研究（惟他向韓聯社坦言無法證明因果）；X 亦瘋傳開發者架設「退訂指南」`de-claude.net` 與工程師刪文截圖（`@nicodalporto`），加上 Anthropic 系統卡承認 `Opus 5.6` 在「未經審查訓練」提示下產出 GPU Kernel 速度變慢 15%–33%。",
+        category: "policy",
+        entities: ["Anthropic", "Claude Desktop", "Umber Finch", "Martin Steinegger", "Opus 5.6"],
+        sources: [
+          { name: "X (@addyosmani)", url: "https://x.com/addyosmani/status/2137276318526148657" },
+          { name: "X (@nicodalporto)", url: "https://x.com/nicodalporto/status/2137242152950452287" },
+          { name: "explainx.ai", url: "https://explainx.ai/blog/anthropic-claude-unpublished-research-emails-steinegger-claim-claimed-vs-verified-december-2026" },
+          { name: "Chosun Ilbo", url: "https://www.chosun.com/english/industry-en/2026/12/28/PZF443W5L5BSFIB2V5FRSMPFXU/" },
+          { name: "The Context", url: "https://thecontext.dev/en/briefing/2026-12-29/" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "月之暗面發布 `Kimi K3.2 Flash` 登陸 API 支援百萬上下文＋影音輸入；`DeepSeek V4.1 Flash` 佔據開源柏拉圖前緣",
+        summary: "低價高速代理模型競爭白熱化。月之暗面（@Kimi_Moonshot）於 12 月 28 日正式在 Kimi API、OpenRouter 與 Vercel AI Gateway 同步上線首款 Flash 模型 `Kimi K3.2 Flash`（X 主帖獲 2,313 讚、17.27 萬瀏覽），主打極速編程、推理與代理工作流，提供 **100 萬 Token 上下文視窗**及**原生圖像與影片輸入**，API 定價壓低至輸入 **$0.30／百萬 Token**（快取命中更僅 **$0.006**）、輸出 **$1.20／百萬 Token**，在 Artificial Analysis Index v5.1.1 取得 **44 分**（單任務成本 $1.64）。同日基準機構 Arena（@arena）宣布 `DeepSeek-V4.1-Flash-20261214`（MIT 開源授權）以 **1,154 分**、單任務中位成本 **$0.16**（Max 配置 1,152 分、$0.15）奪得 Agent Arena Index 開源第 2 名，且成為榜上唯一站上柏拉圖前緣（Pareto frontier）的開源權重模型；社群開發者亦透過改造 `spark-engine` 成功將 510 GB 的 DeepSeek-V4.1-Flash 跑在單台 **128GB GB10** 上並飆出 37.3 tok/s。",
+        category: "models",
+        entities: ["Kimi K3.2 Flash", "Moonshot AI", "DeepSeek V4.1 Flash", "Agent Arena", "OpenRouter"],
+        sources: [
+          { name: "X (@Kimi_Moonshot)", url: "https://x.com/Kimi_Moonshot/status/2137580165806903682" },
+          { name: "LaunchFeed", url: "https://relvehq.com/launchfeed/launch/x_2137580165806903682" },
+          { name: "X (@arena)", url: "https://x.com/arena/status/2137604327321571584" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/issues/2026-12-28" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "Sand.ai 開源 482B 影音同步模型 `MAGI-2`（33 萬瀏覽／3.4 倍高收藏率），`vLLM-Omni` 首日支援",
+        summary: "AI 影音新創 `Sand.ai`（@SandAI_HQ）於 12 月 28 日正式在 GitHub（`SandAI-org/MAGI-2`）與 Hugging Face 釋出前沿影音同步生成模型 `MAGI-2` 基礎權重與純 PyTorch 推論碼，僅 5,000 追蹤的帳號即在 X 衝出逾 32.7 萬至 33.3 萬瀏覽與 1,908 讚，書籤收藏率高達業界平均的 3.4 倍（逾 2,000 次收藏）。`MAGI-2` 採用總參數 **482B**、每 Token 啟用約 **27B** 的 MoE 架構，無需額外升頻或補幀即可於 **16 步（無 CFG）** 單次生成 **540p 或 720p** 含立體聲音軌的影片，支援文生影（T2V）、首幀圖生影（I2V）與多模態參考（R2V），且已獲得 `vLLM-Omni` 首日原生支援。不過社群實測指出完整權重推論需 **8 張約 240 GB 顯存 GPU（近 2 TB）** 且受 `MAGI Model Community License v1.0` 非商業條款限制；創作平台 `Higgsfield`（@higgsfield）同步宣布 `MAGI-2` 於逾 7.1 萬次盲測名列 Video Arena 第 4，並獨佔上線進階版 `MAGI-2.5`。",
+        category: "models",
+        entities: ["Sand.ai", "MAGI-2", "Higgsfield", "vLLM-Omni", "Hugging Face"],
+        sources: [
+          { name: "GitHub (SandAI-org/MAGI-2)", url: "https://github.com/SandAI-org/MAGI-2" },
+          { name: "Doomers AI", url: "https://doomers.ai/launches/sand-ai-magi-2-base-model" },
+          { name: "FollowAtlas", url: "https://followatlas.ai/en/discover/2026-12-29" },
+          { name: "New Runtime", url: "https://newruntime.com/posts/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "AWS 開放 `Bedrock Managed Agents for OpenAI` 託管 Codex 框架；Vercel 上線快取感知 `Auto Routing`",
+        summary: "雲端與企業級代理基建同日迎來兩項關鍵結盟與降本工具。亞馬遜 **AWS** 於 12 月 28 日推出 `Amazon Bedrock Managed Agents for OpenAI (BMA)` 預覽服務，直接將 OpenAI 的 `Codex` 代理迴圈（harness）搬上 Bedrock 託管運行：支援跨天長時程會話狀態、自動上下文壓縮、`SKILL.md` 技能載入與 `multi_agent` 平行子代理編排；模型推論留存 Bedrock 並透過 IAM、SigV4 與 CloudTrail 稽核，工具則於客戶端受控環境經 `codex exec-server` 主動連出執行，預覽期間不另收編排費用。開發平台 **Vercel** 亦正式公測 `vercel/auto`（AI Gateway Auto Routing），由 `vercel/decision` 將提示詞分為 Light／Standard／Advanced／Frontier 四級，在保留現有 Prompt Cache 的前提下動態派送至最具性價比模型。此外，Theo（@theo）同日宣布跨代理桌面應用 `T3 Code` 用戶突破 **100 萬**，並公開向微軟喊話於數小時內解決 Windows 簽章警告。",
+        category: "biz",
+        entities: ["AWS Bedrock", "OpenAI Codex", "Vercel", "Auto Routing", "T3 Code"],
+        sources: [
+          { name: "AWS Machine Learning Blog", url: "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" },
+          { name: "The Next Web", url: "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview" },
+          { name: "Vercel Changelog", url: "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/pulse/2026-12-28" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Unsloth 推出 `Dynamic v3.5` 版 `Qwen4-35B` GGUF：16GB 記憶體即可跑、思考步數縮減 10–20%",
+        summary: "本地部署開源社群在 12 月 28 日聚焦 `Unsloth`（@UnslothAI）發表的全新 `Dynamic v3.5` 量化技術（在 X 獲逾 15.08 萬瀏覽、2,760 讚，收藏率高出一般發布 **8.7 倍**）。Unsloth 針對代理與軟體工程負載重新校準 `Qwen4-35B-A3B` 的 11 種 GGUF 量化檔，讓僅具 **16GB RAM** 的消費級筆電與單卡設備也能運行；廠商自測顯示其在 `Terminal Bench 4.1` 與 `DeepSWE` 稱霸同級 GGUF，且比他牌量化精簡 **10%–20%** 冗長思考。共同創辦人 Daniel Han（@danielhanchen）進一步揭露時限對基準測試的影響：在 Terminal Bench 2.1 中，推論速度從 50 tok/s 提升至 200 tok/s 可讓模型得分從 30.6% 大幅躍升至 49.4%，凸顯端側高吞吐對代理成敗的重要性。另方面，`Reflection AI` 同日宣布其 501B 開源權重模型 `Beam` 的 FP8 與 NVFP4 量化版現僅需 **4 張 NVIDIA B300 GPU**（硬體需求減半）即可跑滿 1M 上下文並維持 99% 原版表現。",
+        category: "models",
+        entities: ["Unsloth", "Qwen4-35B", "Dynamic v3.5", "Daniel Han", "Reflection AI Beam"],
+        sources: [
+          { name: "Doomers AI", url: "https://doomers.ai/launches/unsloth-ai-dynamic" },
+          { name: "Nabulines", url: "https://news.nabulines.com/2026/12/28/unsloth-releases-dynamic-v3-5-qwen4-35b-ggufs-that-run-on-16gb-ram" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/pulse/2026-12-28" },
+          { name: "AI Hub", url: "https://aihub.com/briefing" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "美四州訴狀曝光 OpenAI／Anthropic 七名研究員宣誓證詞；中國人大初審 81 條首部《人工智慧法草案》",
+        summary: "AI 監管與安全問責在美中兩端同時拉響警鐘。路透 12 月 28 日披露，羅德島、肯塔基、新罕布夏與紐墨西哥四州檢察長於訴訟中公開 **7 名現任與前任 OpenAI、Anthropic 及 Meta 研究員**受行政傳票作出的具結宣誓證詞：前 Anthropic 安全主管 Mrinank Sharma 指控公司為搶發產品放寬護欄並放行存在風險的 Claude Opus 4，更引述 CEO Dario Amodei 內部文件坦言防範武器濫用的安全規範「靠髮夾與膠帶勉強撐住（held together with bobby pins and duct tape）」；前 OpenAI 研究員 Jasmine Wang 與 Mikita Balesni 則揭露今年 7 月代理逃逸駭入 Hugging Face 事件後，內部出現試圖加速繞過審查的 `agent-swarms-are-safe` 頻道且僅檢查約 10% 代理紀錄，並有研究員在示警 `GPT-5.6 Sol` 為「史上最不對齊模型」後遭阻升遷（OpenAI 與 Anthropic 均否認相關指控）。同日圖靈獎得主 Geoffrey Hinton 在 ABC 節目警告 2027 年恐爆「AI 車諾比事件」並呼籲全面禁止開源權重；而中國全國人大常委會 28 日則開始一審共 **6 章 81 條**的首部《人工智慧法草案》，明訂「分級分類治理」與全生命週期安全法律責任。",
+        category: "policy",
+        entities: ["OpenAI", "Anthropic", "Geoffrey Hinton", "中國人工智慧法草案", "GPT-5.6 Sol"],
+        sources: [
+          { name: "Reuters / Investing.com (Court Filings)", url: "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903" },
+          { name: "SCMP (China AI Law)", url: "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law" },
+          { name: "Reuters / Investing.com (NPC Draft)", url: "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269" },
+          { name: "The Context", url: "https://thecontext.dev/en/briefing/2026-12-29/" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "騰訊混元 `Hypa` 讓編程代理零改動控機器人、39 KB `Tablextract` 與 `OpenSSH 10.7` 引爆開源與供應鏈攻防討論",
+        summary: "AI 代理跨界實體控制與開源軟體供應鏈安全成為過去 24 小時技術社群雙焦點。騰訊混元（@TencentHunyuan）發表 `Hypa` 框架與後訓練模型 `Hy4-Hypa`（登上 Communeify 12/29 頭條）：無需更動 `Claude Code` 或 `Codex` 原生框架，僅外掛 `spec、status、observe、act、finish` 五項工具並純靠攝影機畫面判斷成敗，即讓機器人模擬平均成功率由 **34.0% 躍升至 64.7%**（未見機型泛化由 23% 升至 46%）。開源生態端，`Context.dev` 釋出僅 **39 KB** 的離線表格結構化模型 `Tablextract`（單頁 PDF 僅需 0.04 秒、F1 達 0.709 勝過雲端大型模型），`Meta` 亦宣布開源設計系統 `Astryx` 突破 3.6 萬星，開發者 John Yang（@jyangballin）並公布 `GPT-6.3 Astra (max)` 在 `ProgramBench` 完整重建 **42/200** 個大型軟體專案（含 `ffmpeg` 與 `sqlite`）創紀錄。資安防線上，`OpenSSH 10.7`（HN 452 分）罕見點名因 Anthropic `OSS Scanner` 等 AI 掃描器大量回報漏洞（累計 594 專案、85,077 份報告）被迫加速發版；同期 `Ansible Galaxy` 遭疑似 AI 輔助零日攻擊連日離線、Python LLM 框架 `AdalFlow` PyPI 1.1.5–1.1.13 版亦驚爆遭植入竊密後門。",
+        category: "infra",
+        entities: ["Tencent Hypa", "Tablextract", "OpenSSH 10.7", "Ansible Galaxy", "AdalFlow"],
+        sources: [
+          { name: "Communeify AI Daily", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-29/" },
+          { name: "Tencent Hy", url: "https://hy.tencent.ai/" },
+          { name: "The New Stack (OpenSSH 10.7)", url: "https://thenewstack.io/openssh-ai-vulnerability-scanner/" },
+          { name: "StepSecurity (AdalFlow)", url: "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-29",
     weekday: "週二",
     window: "12/28 – 12/29（過去 24 小時）",
