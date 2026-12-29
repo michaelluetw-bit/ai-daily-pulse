@@ -1,82 +1,79 @@
 :root {
-  --bg: #faf9f6;
-  --surface: #ffffff;
-  --surface-subtle: #f3f2ec;
-  --surface-hover: #f7f6f1;
-  --text: #111318;
-  --text-secondary: #4a5160;
-  --text-muted: #5f687a;
-  --border: #e5e3db;
-  --border-strong: #d2cfc4;
-  --accent: #2563eb;
-  --accent-soft: #eff6ff;
-  --accent-text: #1d4ed8;
-  --shadow-sm: 0 1px 2px rgba(17, 19, 24, 0.04);
-  --shadow-md: 0 6px 20px rgba(17, 19, 24, 0.06);
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --bg: light-dark(#faf9f6, #0b0d12);
+  --surface: light-dark(#ffffff, #12161f);
+  --surface-subtle: light-dark(#f3f2ec, #191f2c);
+  --surface-hover: light-dark(#f7f6f1, #1c2332);
+  --text: light-dark(#111318, #edf1f8);
+  --text-secondary: light-dark(#4a5160, #c2cbd9);
+  --text-muted: light-dark(#5f687a, #94a1b5);
+  --border: light-dark(#e5e3db, #232b3b);
+  --border-strong: light-dark(#d2cfc4, #323d52);
+  --accent: light-dark(#2563eb, #60a5fa);
+  --accent-soft: light-dark(#eff6ff, rgba(59, 130, 246, 0.14));
+  --accent-text: light-dark(#1d4ed8, #93c5fd);
+  --shadow-sm: 0 1px 2px light-dark(rgba(17, 19, 24, 0.04), rgba(0, 0, 0, 0.3));
+  --shadow-md: 0 8px 24px light-dark(rgba(17, 19, 24, 0.06), rgba(0, 0, 0, 0.35));
   --radius-sm: 0.5rem;
   --radius-md: 0.75rem;
   --radius-lg: 1rem;
 
-  --cat-models-bg: #eef2ff;
-  --cat-models-fg: #3730a3;
-  --cat-agents-bg: #ecfdf5;
-  --cat-agents-fg: #065f46;
-  --cat-infra-bg: #fff7ed;
-  --cat-infra-fg: #9a3412;
-  --cat-policy-bg: #fef2f2;
-  --cat-policy-fg: #991b1b;
-  --cat-biz-bg: #f5f3ff;
-  --cat-biz-fg: #5b21b6;
+  --cat-models-bg: light-dark(#eef2ff, rgba(99, 102, 241, 0.16));
+  --cat-models-fg: light-dark(#3730a3, #a5b4fc);
+  --cat-agents-bg: light-dark(#ecfdf5, rgba(16, 185, 129, 0.16));
+  --cat-agents-fg: light-dark(#065f46, #6ee7b7);
+  --cat-infra-bg: light-dark(#fff7ed, rgba(249, 115, 22, 0.16));
+  --cat-infra-fg: light-dark(#9a3412, #fdba74);
+  --cat-policy-bg: light-dark(#fef2f2, rgba(239, 68, 68, 0.16));
+  --cat-policy-fg: light-dark(#991b1b, #fca5a5);
+  --cat-biz-bg: light-dark(#f5f3ff, rgba(139, 92, 246, 0.16));
+  --cat-biz-fg: light-dark(#5b21b6, #c4b5fd);
 
-  --cat-ai-semi-bg: #e0e7ff;
-  --cat-ai-semi-fg: #312e81;
-  --cat-global-tech-bg: #e0f2fe;
-  --cat-global-tech-fg: #075985;
-  --cat-geopolitics-bg: #fee2e2;
-  --cat-geopolitics-fg: #991b1b;
-  --cat-macro-bg: #fef3c7;
-  --cat-macro-fg: #92400e;
-  --cat-climate-energy-bg: #dcfce7;
-  --cat-climate-energy-fg: #166534;
+  --cat-ai-semi-bg: light-dark(#e0e7ff, rgba(99, 102, 241, 0.2));
+  --cat-ai-semi-fg: light-dark(#312e81, #c7d2fe);
+  --cat-global-tech-bg: light-dark(#e0f2fe, rgba(14, 165, 233, 0.2));
+  --cat-global-tech-fg: light-dark(#075985, #bae6fd);
+  --cat-geopolitics-bg: light-dark(#fee2e2, rgba(239, 68, 68, 0.2));
+  --cat-geopolitics-fg: light-dark(#991b1b, #fecaca);
+  --cat-macro-bg: light-dark(#fef3c7, rgba(245, 158, 11, 0.2));
+  --cat-macro-fg: light-dark(#92400e, #fde68a);
+  --cat-climate-energy-bg: light-dark(#dcfce7, rgba(34, 197, 94, 0.2));
+  --cat-climate-energy-fg: light-dark(#166534, #bbf7d0);
 }
 
-[data-theme="dark"] {
-  --bg: #0b0d12;
-  --surface: #12161f;
-  --surface-subtle: #191f2c;
-  --surface-hover: #1c2332;
-  --text: #edf1f8;
-  --text-secondary: #c2cbd9;
-  --text-muted: #94a1b5;
-  --border: #232b3b;
-  --border-strong: #323d52;
-  --accent: #60a5fa;
-  --accent-soft: rgba(59, 130, 246, 0.14);
-  --accent-text: #93c5fd;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+#sunIcon {
+  display: none;
+}
 
-  --cat-models-bg: rgba(99, 102, 241, 0.16);
-  --cat-models-fg: #a5b4fc;
-  --cat-agents-bg: rgba(16, 185, 129, 0.16);
-  --cat-agents-fg: #6ee7b7;
-  --cat-infra-bg: rgba(249, 115, 22, 0.16);
-  --cat-infra-fg: #fdba74;
-  --cat-policy-bg: rgba(239, 68, 68, 0.16);
-  --cat-policy-fg: #fca5a5;
-  --cat-biz-bg: rgba(139, 92, 246, 0.16);
-  --cat-biz-fg: #c4b5fd;
+#moonIcon {
+  display: block;
+}
 
-  --cat-ai-semi-bg: rgba(99, 102, 241, 0.2);
-  --cat-ai-semi-fg: #c7d2fe;
-  --cat-global-tech-bg: rgba(14, 165, 233, 0.2);
-  --cat-global-tech-fg: #bae6fd;
-  --cat-geopolitics-bg: rgba(239, 68, 68, 0.2);
-  --cat-geopolitics-fg: #fecaca;
-  --cat-macro-bg: rgba(245, 158, 11, 0.2);
-  --cat-macro-fg: #fde68a;
-  --cat-climate-energy-bg: rgba(34, 197, 94, 0.2);
-  --cat-climate-energy-fg: #bbf7d0;
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) #sunIcon {
+    display: block;
+  }
+
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) #moonIcon {
+    display: none;
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) #sunIcon {
+  display: block;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) #moonIcon {
+  display: none;
 }
 
 * {

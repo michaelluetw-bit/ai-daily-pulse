@@ -40,6 +40,15 @@
     ALL_CATEGORIES.filter((c) => c.key !== "all").map((c) => [c.key, c.label])
   );
 
+  function readStoredTheme() {
+    try {
+      const saved = localStorage.getItem("ai_pulse_theme");
+      return saved === "light" || saved === "dark" ? saved : null;
+    } catch {
+      return null;
+    }
+  }
+
   const state = {
     edition: EDITIONS[0]?.date || "all",
     category: "all",
@@ -47,7 +56,7 @@
     query: "",
     savedOnly: false,
     view: localStorage.getItem("ai_pulse_view") || "grid",
-    theme: localStorage.getItem("ai_pulse_theme") || "light",
+    theme: readStoredTheme(),
     fontScale: localStorage.getItem("ai_pulse_font_scale") || "md",
     savedIds: new Set(JSON.parse(localStorage.getItem("ai_pulse_saved") || "[]"))
   };
@@ -74,8 +83,7 @@
     viewGridBtn: document.getElementById("viewGridBtn"),
     viewListBtn: document.getElementById("viewListBtn"),
     themeToggleBtn: document.getElementById("themeToggleBtn"),
-    sunIcon: document.getElementById("sunIcon"),
-    moonIcon: document.getElementById("moonIcon"),
+    colorSchemeMeta: document.querySelector('meta[name="color-scheme"]'),
     fontScaleBtns: document.querySelectorAll("[data-font-scale]")
   };
 
@@ -86,10 +94,19 @@
   }
 
   function applyTheme() {
-    document.documentElement.setAttribute("data-theme", state.theme);
-    els.sunIcon.classList.toggle("hidden", state.theme !== "dark");
-    els.moonIcon.classList.toggle("hidden", state.theme === "dark");
-    localStorage.setItem("ai_pulse_theme", state.theme);
+    const scheme = state.theme === "light" || state.theme === "dark" ? state.theme : "light dark";
+    if (els.colorSchemeMeta) {
+      els.colorSchemeMeta.content = scheme;
+    }
+    try {
+      if (state.theme) {
+        localStorage.setItem("ai_pulse_theme", state.theme);
+      } else {
+        localStorage.removeItem("ai_pulse_theme");
+      }
+    } catch {
+      // Ignore storage errors when site data is restricted
+    }
   }
 
   function applyFontScale() {
@@ -309,7 +326,7 @@
         </div>
       `;
       els.overviewSection.classList.add("hidden");
-      els.overviewSection.innerHTML = "";
+      els.overviewSection.replaceChildren();
       return;
     }
 
@@ -321,7 +338,7 @@
         </div>
       `;
       els.overviewSection.classList.add("hidden");
-      els.overviewSection.innerHTML = "";
+      els.overviewSection.replaceChildren();
       return;
     }
 
@@ -381,7 +398,7 @@
       els.overviewSection.classList.remove("hidden");
     } else {
       els.overviewSection.classList.add("hidden");
-      els.overviewSection.innerHTML = "";
+      els.overviewSection.replaceChildren();
     }
   }
 
@@ -452,7 +469,7 @@
     els.feedSectionHeader.classList.toggle("hidden", stories.length === 0 || !hasAnyAnalysis);
 
     if (stories.length === 0) {
-      els.newsFeed.innerHTML = "";
+      els.newsFeed.replaceChildren();
       els.emptyState.classList.remove("hidden");
       syncToggleAllButton();
       return;
@@ -625,8 +642,18 @@
   });
 
   els.themeToggleBtn.addEventListener("click", () => {
-    state.theme = state.theme === "dark" ? "light" : "dark";
+    const systemScheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    const renderedScheme = state.theme || systemScheme;
+    const targetScheme = renderedScheme === "dark" ? "light" : "dark";
+    state.theme = targetScheme === systemScheme ? null : targetScheme;
     applyTheme();
+  });
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === "ai_pulse_theme") {
+      state.theme = readStoredTheme();
+      applyTheme();
+    }
   });
 
   els.fontScaleBtns.forEach((btn) => {
