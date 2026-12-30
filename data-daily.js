@@ -3,6 +3,155 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2026-12-30-AI",
+    weekday: "週三 (X/AI)",
+    window: "12/29 – 12/30",
+    headline: "Google 向 SEC 揭露 Gemini 4 程式碼遭竊引爆權重疑雲、Anthropic Umber Finch 致歉與 185 項監控逆向延燒、Alexandr Wang 外流錄音道歉衝榜首、匿名 1,816 萬行 Lean 朗蘭茲證明震驚學界、Telegram TinyASR 轉 Apache 2.0 登頂 Hugging Face、SpaceX SI 揭 6.7 萬平行代理戰果",
+    digests: [
+      { label: "NoFOMO X AI 熱榜 12/30", url: "https://nofomo.top/ai" },
+      { label: "FollowAtlas X Creators 12/30", url: "https://followatlas.ai/en/discover/2026-12-30" },
+      { label: "Communeify AI Daily 12/30", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-30/" },
+      { label: "The Context Briefing 12/30", url: "https://thecontext.dev/en/briefing/2026-12-30/" },
+      { label: "Bam's AI Brief on X 12/29", url: "https://www.bam.dog/pulse/2026-12-29" },
+      { label: "explainx.ai 12/29", url: "https://explainx.ai/news" },
+      { label: "GeekXiao AI 日報 12/30", url: "https://geekxiao.com/ai-daily-report-2026-12-30/cn" },
+      { label: "CloudflareOS Grok X 熱榜 12/30", url: "https://cloudflareos.jp/en/news/" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "Google 首度向 SEC 申報 `Gemini 4 Hydrogen／Carbon` 程式碼聖誕夜遭竊，「權重是否外洩」引爆 X 熱議",
+        summary: "Google 安全工程副總裁 Heather Adkins 與 Google Cloud 資安長 Chris Betz 於 12 月 29 日發表公告，母公司 Alphabet 亦向美國 SEC 遞交首份重大資安事件 Form 8-K，證實駭客於 12 月 24 至 25 日利用員工憑證漏洞潛入獨立雲端測試環境，取得 `Gemini 4 Hydrogen` 與專精網路安全的 `Gemini 4 Carbon` 模型程式碼複本；Google 表示已封鎖存取，未見模型竄改、內部人員涉案或客戶／訓練資料外洩。該事件衝上 Hacker News 榜首（1,320 分）、GeekXiao 頭條（98.3 分）及 NoFOMO #2（Heat 89，@taker_of_whizz 貼文逾 85.2 萬瀏覽）。X 社群如 `@kimmonismus`、`@AndrewCurran_` 與 `@dotey` 普遍聚焦公告與 8-K 文件皆僅寫「程式碼複本」而未明言模型權重是否安全，社群一度流傳逾 4 TB 的種子下載假截圖（已遭 `@AndrewCurran_` 闢謠）；Hugging Face 執行長 `@ClementDelangue` 則借此警示閉源前沿模型集中帶來的系統性安全風險。",
+        category: "policy",
+        entities: ["Google", "Gemini 4 Hydrogen", "Gemini 4 Carbon", "SEC Form 8-K", "Clement Delangue"],
+        sources: [
+          { name: "Google Security Blog", url: "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" },
+          { name: "CNBC", url: "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" },
+          { name: "X (@unusual_whales)", url: "https://x.com/unusual_whales/status/2137945383317979537" },
+          { name: "FollowAtlas", url: "https://followatlas.ai/en/discover/2026-12-30" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Anthropic `Umber Finch` 隱私風暴 Day 2：Addy Osmani 公開致歉（310 萬瀏覽）、185 項能力遭逆向、`Opus 5.6` 停預設 ZDR",
+        summary: "Anthropic 裝置指紋模組 `Umber Finch` 在過去 24 小時引發第二波全面反彈。工程師 Addy Osmani（`@addyosmani`）在 X 發文致歉（逾 5,524 讚、310 萬瀏覽），坦承測試缺乏透明度且蒐集範圍過廣；Anthropic 說明中心隨後宣布已在桌面版、iOS 與 Android 停用該防帳號轉售測試（12 月 15–27 日觸及不到 10% 個人帳號，蒐集裝置識別碼、TPM 公鑰雜湊、硬體規格與 VPN 狀態），並承諾刪除資料。資安機構 Symbolic Software（`@symbolicsoft`，41.4 萬瀏覽）則將其逆向繪製成 185 項監控能力互動地圖，本地檢測腳本 `umber-finch-check` 衝上 HN 第一（1,123 分）；開發者 `@dennisivy11` 抱怨因版權提示詞遭拒、笑稱「跟 Claude 對話需要律師陪同」的貼文亦獲 220 萬瀏覽與 1.8 萬讚，OpenAI Codex 負責人 `@thsottiaux` 更發推調侃「原本考慮發間諜軟體，但我們還是照劇本重置 Codex 額度」（420 萬瀏覽、6.3 萬讚）。同日 Anthropic 取消 `Claude Opus 5.6` API 預設零資料保留（ZDR）、改為強制留存 30 天安全日誌，再遭 `day.ai` 與 `Twin Sun` 等軟體夥伴公開抵制。",
+        category: "policy",
+        entities: ["Anthropic", "Umber Finch", "Addy Osmani", "Symbolic Software", "Claude Opus 5.6"],
+        sources: [
+          { name: "Symbolic Software", url: "https://symbolic.software/blog/2026-12-29-umber-finch/" },
+          { name: "X (@axios)", url: "https://x.com/axios/status/2137856374167994495" },
+          { name: "X (@thsottiaux)", url: "https://x.com/thsottiaux/status/2137338978378641753" },
+          { name: "The Context", url: "https://thecontext.dev/en/briefing/2026-12-30/" },
+          { name: "Benzinga", url: "https://www.benzinga.com/content/64495544/anthropic-s-new-data-policy-opus-model-sparks-backlash" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Meta AI 首席官 `Alexandr Wang` 外流錄音道歉衝 NoFOMO 榜首；灣區吸金 `4,040 億`、Anthropic 揭 `74%` 營收集中大客",
+        summary: "《紐約時報》曝光 Meta 超級智慧實驗室首席 AI 官 Alexandr Wang（`@alexandr_wang`）今夏在 Greenoaks 閉門創辦人聚會的錄音，他於會中直言「人類很愚蠢（stupid）」、「AI 必定比人類更會賺錢並取代創辦人與企業」。Wang 隨即在 X 發文致歉（1 小時衝破 39.8 萬瀏覽、3,924 讚，登上 NoFOMO 熱榜 #1 Heat 100），稱用詞「愚蠢且錯誤」並指《紐時》將極端假設辯論斷章取義。資本與商業面同日在 X（`@FinanceYF5`）亦出現兩組震撼數據：2026 年舊金山灣區新創共募資 `4,040 億美元`（超越全球其餘前 20 城市總和），光是 OpenAI 與 Anthropic 便占 `2,280 億`；另份投資人簡報揭露 Anthropic Q3 約 4,000 萬用戶中，年消費破 10 萬美元的前 `0.03%`（約 11,900 家企業，平均年支出 200 萬美元）貢獻高達 `74%` 營收。務實落地案例則見 Gumroad 創辦人 Sahil Lavingia（`@shl`）分享用 AI 結合 `Beancount` 自動化每日記帳、年省 `20 萬美元`，並開源代理框架 `slavingia/mote`。",
+        category: "biz",
+        entities: ["Alexandr Wang", "Meta AI", "Anthropic", "Gumroad mote", "San Francisco VC"],
+        sources: [
+          { name: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" },
+          { name: "Engadget", url: "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/" },
+          { name: "Communeify AI Daily", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-30/" },
+          { name: "GitHub (slavingia/mote)", url: "https://github.com/slavingia/mote" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "匿名 GitHub 釋出 `1,816 萬行`（99.7 GB）AI 輔助 Lean 證明，宣稱推進朗蘭茲互反律與廣義黎曼猜想",
+        summary: "一個剛註冊約 12 小時的匿名 GitHub 帳號 `constantterm/gln` 於 12 月 29 日丟出涵蓋 129,496 個 Lean 檔、共 `18,164,373 行`（99.7 GB 匯出檔、Apache 2.0 授權）的龐大形式化數學庫，README 僅簡短署名為「anonymous」並刻上「12/25/66–12/25/26」紀念朗蘭茲提出綱領 60 週年，宣稱證明數體上一般線性群 `GL_n` 的朗蘭茲互反律、廣義黎曼猜想（GRH）與拉馬努金－塞爾伯格猜想等核心難題。MIT 數學家 Andrew Sutherland 隨即在隔離機台執行 8 項獨立核驗（`math.mit.edu/~drew/gln/`），截至 29 日 15:31 UTC 已有 `5 項通過`（含 Lean paranoid 與 nanoda 核心）、1 項比對中、2 項因檔案過大無法裁決，暫無任何項目遭駁回；不過 Sutherland 明確提醒，檢查僅驗證證明符合挑戰檔 `Challenge.lean` 定義，這些 3.77 萬行定義是否真切對應數學界公認命題仍待人工審視。X 上 `@deedydas`、`@scaling01` 與 `@jack______m` 比對約 4,400–5,150 個檔案及註解 `Alpöge–Anonymous–Claude` 推測其與 Anthropic 數學家 Levent Alpöge 風格高度相似，惟官方尚未證實。",
+        category: "models",
+        entities: ["Langlands Program", "constantterm/gln", "Andrew Sutherland", "Levent Alpöge", "Lean 4"],
+        sources: [
+          { name: "MIT Verification Page", url: "https://math.mit.edu/~drew/gln/" },
+          { name: "Scientific American", url: "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/" },
+          { name: "MLQ.ai", url: "https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/" },
+          { name: "Radixical", url: "https://radixical.com/anonymous-langlands-lean-proof" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Telegram 75 語離線語音模型 `TinyASR` 轉 Apache 2.0 登 Hugging Face 總榜第一；Meta 開源 `Stem Fission` 音樂分軌",
+        summary: "開源端側影音模型在過去 24 小時大放異彩。Telegram 於 12 月 29 日將端側語音轉文字模型 `TinyASR` 由 GPL-3.0 正式改為 `Apache 2.0` 授權（允許閉源商業 App 免費內嵌），執行長 Pavel Durov（`@durov`）發文宣布其已登頂 Hugging Face 全類別熱榜第 1（NoFOMO 開源榜 #1，逾 1.09 萬讚、42.1 萬瀏覽）。`TinyASR` 採輕量 Rust 引擎與 38 個僅 `30–38 MB` 的語言包，支援 75 種語言完全離線轉錄且在 Apple M5 Pro 達 155 倍即時速，據 Telegram 基準測試平均字錯率 12.3%，於 74/80 項測試勝過 Google ML Kit、108/114 項勝過 Apple Dictation（FLEURS 測試 7.8% 對 Apple 7.4%，體積僅約五分之一）。同日 Meta（`facebookresearch/stem-fission`）開源 MIT 授權音樂源分離模型 `Stem Fission`，可將歌曲拆解為人聲、鼓、貝斯與伴奏並附帶去混響模型，444M 輕量版僅需 4 GB 顯存即能本地運行、速度比大版快 40 倍，人類盲測評分與錄音室原軌相當。",
+        category: "models",
+        entities: ["Telegram TinyASR", "Pavel Durov", "Apache 2.0", "Meta Stem Fission", "Hugging Face"],
+        sources: [
+          { name: "X (@durov)", url: "https://x.com/durov/status/2137949554876313742" },
+          { name: "Radixical", url: "https://radixical.com/telegram-tinyasr-apache-license" },
+          { name: "GitHub (facebookresearch/stem-fission)", url: "https://github.com/facebookresearch/stem-fission" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/pulse/2026-12-29" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "SpaceX SI 工程師 `@poteto` 揭 `Grok Build` 七天實戰：動員 `67,223` 平行雲端代理、免 PR 直推 `main` 4,654 次",
+        summary: "SpaceX Super Intelligence（原 Cursor 團隊）工程師 Lauren（`@poteto`）在 X 揭露過去七天以 `Grok Build` 運作全自動化開發管線的驚人指標，引發開發者社群逾 230 萬次互動討論（登 GeekXiao X #4 與 Communeify 焦點）：一週內團隊共啟動 `67,223` 個平行雲端代理（日均 9,918 個、單日峰值 14,121 個），在無須傳統 Pull Request 流程下直接合併 `4,654` 次提交至 `main` 分支且僅發生 1 次回滾（潔淨合併率達 `99.98%`），累計關閉 1,232 個 issue（含 952 項錯誤與安全修復、399 項效能優化），並將冷啟動延遲大降 10.2 倍（15.81 秒降至 1.55 秒）、驗證記憶體減少 67%。其核心保障仰賴「四模型盲審」（兩名盲建構代理＋兩名盲審查代理）、序列化合併佇列與三系統 VM 雜湊門禁。`@poteto` 更預測 2027 年高自主代理只需三個基礎技能（`/design-principles`、`/project-goals`、`/empirical-research`），社群隨即傳出將月合併 PR 從 809 推升至 10,926 的仿效配置。",
+        category: "agents",
+        entities: ["Grok Build", "SpaceX SI", "@poteto", "Multi-Agent Pipeline", "Blind Review"],
+        sources: [
+          { name: "LunarCrush (@poteto)", url: "https://lunarcrush.ai/creator/twitter/poteto/posts" },
+          { name: "Communeify AI Daily", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-30/" },
+          { name: "GeekXiao AI 日報", url: "https://geekxiao.com/ai-daily-report-2026-12-30/cn" },
+          { name: "NoFOMO", url: "https://nofomo.top/" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "OpenAI 推 `Codex`＋`GPT-6.3 Astra` 3D 空間音效工作流；Perplexity 編程用量破 `4 兆` Token、代理刷機 ESP32 造遊戲",
+        summary: "AI 編程代理持續往「多模態創作」與「實體硬體操控」外溢。OpenAI 開發者帳號（`@OpenAIDevs`）於 12 月 29–30 日發表最新工程指南，展示在 ChatGPT 與 `Codex` 中結合 `GPT-6.3 Astra` 與新音訊生成模型，為無重力泳池、國際太空站復刻與阿爾卑斯翼裝飛行遊戲自動編排空間聲學與同步立體聲效（LunarCrush 互動逾 12 萬、FollowAtlas 熱榜前六）。同時，Perplexity 執行長 `@AravSrinivas` 宣布其 Mac／Windows 原生應用與 CLI 編程用量已突破 `4 兆（4T）Token` 且保持單日 33% 成長，並展示 `Perplexity Computer` 取得樹莓派 5 root 權限後，指揮 `GPT-6.3 Astra` 與 `Claude Opus 5.6` 代理群從零手寫雙核 C++ 軟體渲染器、將僅 `750 KB` 的 3D 賽博龐克駕駛遊戲直接刷入 ESP32-S3 微控制器執行。同日 X 亦熱議 ChatGPT Mac 控屏功能 `Skydive` 實測、Sam Altman 拋出「全民基本算力（Universal Basic Compute）」構想，以及 `@theo` 警示 `T3 Code` 因 App Store 描述提及 Claude 面臨下架風險。",
+        category: "agents",
+        entities: ["GPT-6.3 Astra", "OpenAI Codex", "Perplexity Computer", "Aravind Srinivas", "T3 Code"],
+        sources: [
+          { name: "OpenAI Developers Blog", url: "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better" },
+          { name: "LunarCrush (@OpenAIDevs)", url: "https://lunarcrush.ai/creator/twitter/OpenAIDevs/posts" },
+          { name: "LunarCrush (@AravSrinivas)", url: "https://lunarcrush.ai/creator/twitter/AravSrinivas/posts" },
+          { name: "Communeify AI Daily", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-30/" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "Google `Antigravity` 上線遠端對話分叉與網頁版 `MCP Apps` 等四項更新；Google Research 開源 `Agile Deliberation`",
+        summary: "Google DeepMind 旗下代理開發平台 `Antigravity`（`@antigravity`）於過去 24 小時在網頁端與桌面端同步推出四項重要更新（經 `@testingcatalog` 與 GeekXiao 轉發引發開發者熱議）：一、網頁端支援「遠端對話分叉（remote chat forking）」，可將運行中的遠端會話複製進新沙盒，讓兩組代理平行探索方案；二、遠端網頁對話內直接支援互動式 `MCP Apps` 儀表板與工具介面；三、桌面端與網頁端市場外掛自動同步；四、桌面端強化遠端代理的檔案檢視器，可直接預覽 HTML、圖表、表格與筆記本。研究面，Google AI（`@GoogleAI`）同日於 CVPR 2026 脈絡下開源人機協作主觀分類框架 `Agile Deliberation`，改以雙向灰色地帶邊緣案例對話（如定義「健康食物」）取代僵化事前標註，顯著減輕提示詞工程負擔；此外，開發者平台創辦人 `@bindureddy` 盛讚 `Google Neon` 在複雜數據分析中「一擊解決」先前用 Opus 與 Fable 卡關近 50 輪的難題，推動 Gemini 生態口碑回升。",
+        category: "agents",
+        entities: ["Google Antigravity", "MCP Apps", "Agile Deliberation", "Google AI", "Gemini 4 Neon"],
+        sources: [
+          { name: "X (@antigravity)", url: "https://x.com/antigravity/status/2138005673271075090" },
+          { name: "AIDaily 台灣總覽", url: "https://aidaily.chiba.tw/" },
+          { name: "CloudflareOS X 熱榜", url: "https://cloudflareos.jp/en/news/" },
+          { name: "FollowAtlas", url: "https://followatlas.ai/en/discover/2026-12-30" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "ByteDance 發表可編程 4D 世界模型 `SeedWorld 1.0 Preview`；開源代理 `UI-TARS` 爆 CVSS 10.0 漏洞遭野外攻擊",
+        summary: "字節跳動過去 24 小時在模型研發與開源供應鏈呈現兩極動態。研發面上，ByteDance Seed 團隊於 12 月 29 日發表可編程 4D 世界模型 `SeedWorld 1.0 Preview`（登上 Communeify 30 日重點新模型榜首），支援從文字、圖片、影片、草圖或 3D 幾何構建具物理邏輯與同步原生音效的互動世界，並允許透過鍵盤、滑鼠或自然語言精準拖曳物件軌跡、視角與事件規則，實測在其中進行強化學習可顯著提升實體機器人 VLA 策略成功率（目前開放受邀企業夥伴候補）。但資安面上，資安公司 Pluto Security 揭露擁有近 4 萬星的字節跳動開源 GUI 電腦代理 `UI-TARS-desktop` 存在滿分 `CVSS 10.0` 零驗證遠端程式碼執行漏洞（`CVE-2026-81735`）與 DNS 重綁定漏洞（`GHSA-h392-jwjc-v348`，CVSS 9.6）——官方雖於 7 月在 GitHub 修補並於 11 月封存專案，卻未同步更新 `npm` 上三個套件（8–12 月累計逾 2.4 萬次下載），目前已遭駭客實戰利用並列入已知被利用漏洞，引爆 X 資安圈（`@TheHackersNews`、`@sysxplore`）警示 MCP 連接器供應鏈斷層。",
+        category: "infra",
+        entities: ["ByteDance SeedWorld", "UI-TARS", "CVE-2026-81735", "MCP Security", "VLA Robotics"],
+        sources: [
+          { name: "ByteDance Seed Blog", url: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch" },
+          { name: "The Hacker News", url: "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" },
+          { name: "BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/" },
+          { name: "Bam's AI Brief", url: "https://www.bam.dog/pulse/2026-12-29" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "摩爾線程揭 `96GB` 桌機顯卡 `MTT S180` 引爆本地部署討論；騰訊雲揭 `10 億個` RL 沙盒、Chollet 再掀架構論戰",
+        summary: "AI 算力與架構演進成為 X 技術圈壓軸熱話。中國 GPU 廠摩爾線程（Moore Threads）12 月 29 日於北京 MUSA 開發者大會發表配備 `96GB` 顯存的桌機顯卡 `MTT S180`（768-bit 匯流排、920 GB/s 頻寬、920 TFLOPS 稠密 AI 算力）及傳 192GB 的專業卡 `MTT X500`，容量達 RTX 5090（32GB）三倍，引發本地大模型玩家在 X 熱烈轉發（`@crazyMLguy` 逾 2,250 讚、`@superalesha` 逾 1,180 讚，explainx.ai 評為當日第一熱聞）；惟 `explainx.ai` 查核指出其宣稱「7 倍加速」僅為對比 16GB `5X80` 的預填充（prefill）簡報數據，價格與 TDP 尚無公開實測。雲端基建端，騰訊雲（`@shao__meng`）首度揭露為 `MiniMax M2.5–M4` 調度逾 `10 億個` 隔離 RL 沙盒 VM（單日峰值破 1,000 萬台、啟動壓縮至 60 ms 並支援中途狀態分叉）。架構思辨方面，Keras 之父 François Chollet（`@fchollet`）在 X 斷言「假以時日深度學習與所有梯度參數學習終將消亡，符號學習（symbolic learning）將取而代之」單日湧入 21.4 萬次互動；同時 Hugging Face CEO `@ClementDelangue` 亦揭露 7 月遭駭調查時因 Claude 過度拒絕而改用開源的 `GLM 5.2`，並呼籲受益於開源的美國雲端大廠回饋社群。",
+        category: "infra",
+        entities: ["Moore Threads MTT S180", "Tencent Cloud RL Sandbox", "François Chollet", "MiniMax M4", "GLM 5.2"],
+        sources: [
+          { name: "explainx.ai", url: "https://explainx.ai/blog/moore-threads-mtt-s180-96gb-gpu-mtt-x500-192gb-claimed-vs-verified-december-2026" },
+          { name: "Communeify AI Daily", url: "https://www.communeify.com/en/blog/ai-daily-2026-12-30/" },
+          { name: "LunarCrush (@fchollet)", url: "https://lunarcrush.ai/creator/twitter/fchollet/posts" },
+          { name: "GeekXiao AI 日報", url: "https://geekxiao.com/ai-daily-report-2026-12-30/cn" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2026-12-30",
     weekday: "週三",
     window: "12/29 – 12/30（過去 24 小時）",
