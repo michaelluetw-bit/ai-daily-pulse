@@ -3,6 +3,158 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2027-01-01-AI",
+    weekday: "週五 (X/AI)",
+    window: "12/31 – 01/01",
+    headline: "SpaceXSI 推出 Grok 5 Beta 奪 AA-Briefcase 榜首並預告 3.6T 模型、Tesla 首秀零遙控自律 Optimus Gen 3 破千萬瀏覽、OpenAI 認 Codex 桌面端半年 bug 誤傳 Git diffs 並兩度致歉、River AI 四人團隊 60 天開源 2.66T 模型 River-1-Base、Anthropic 遭聯邦集體訴訟並陷 Sift 追蹤風暴、NVIDIA 循環模型 Dory2.0 推論 4 輪衝高分與 Tundra 破 238 tok/s、Google 首遞 SEC 8-K 認 Gemini 4 測試碼遭竊、字節 SeedWorld 與純 RL 機器人 SPARTA 登場",
+    digests: [
+      { label: "NoFOMO X AI 熱榜 01/01", url: "https://nofomo.top/ai" },
+      { label: "FollowAtlas X Creators 01/01", url: "https://followatlas.ai/en/discover/2027-01-01" },
+      { label: "Advance Intelligence X AI 12/31", url: "https://www.advanceintelligence.ai/2026-12-31" },
+      { label: "AI Timeline X Tech Daily 01/01", url: "https://aitimeline.news/en/daily/2027-01-01/" },
+      { label: "Horizon Daily 01/01", url: "https://alextang.dev/en/daily/2027-01-01" },
+      { label: "AGI Hunt 熱榜 01/01", url: "https://agihunt.info/" },
+      { label: "ModelWool AI 早報 01/01", url: "https://modelwool.com/daily/2027-01-01" },
+      { label: "ML_Bear Times 01/01", url: "https://www.ml-bear-times.com/20270101_00_morning" },
+      { label: "explainx.ai 12/31", url: "https://explainx.ai/news" },
+      { label: "AIDaily 台灣總覽 01/01", url: "https://aidaily.chiba.tw/d/2027-01-01.html" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "SpaceXSI 正式發布 `Grok 5` Beta（1.8T 循環架構）AA 指數飆升 `25 分` 至 `60`、馬斯克預告 `3.6T` 後續模型",
+        summary: "SpaceX Super Intelligence（`@SpaceXSI`）於跨年前夕跳過先前在程式碼露面的 Grok 4.8 命名，正式以邀請制 Beta 推出 `Grok 5`（`@elonmusk` 相關貼文互動衝上 NoFOMO #1）。模型採用 `1.8T` 參數 Looped Transformer 架構，提供 `500K` 上下文與四檔推理投入；標準 API 定價為百萬輸入 `$2`、快取命中 `$0.20`（快取折扣升至 90%）、輸出 `$6`（Beta 期半價）。`Artificial Analysis` 同日評測顯示，`Grok 5 (max)` 在 Intelligence Index v5.1.1 拿下 `60 分`（較 Grok 4.7 暴增 25 分，平手 Gemini 4 Neon `xhigh` 的 59 分，僅次於 Claude Opus 5.6 的 65 分與 GPT-6.3 Astra 的 61 分），更在辦公代理基準 `AA-Briefcase` 以 `1,822 Elo` 登頂、`Terminal-Bench 4.1` 達 `67.7%`、`AA-Omniscience` 幻覺率僅 `6%`。馬斯克隨後預告 `1M` 上下文版本數日內上線，且 `3.6T` 循環基底模型已完成 18 天預訓練的 `35%`，並強調不會對 AI／SI 研究任務降智限制。",
+        category: "models",
+        entities: ["SpaceXSI", "Grok 5", "Elon Musk", "Artificial Analysis", "Looped Transformer"],
+        sources: [
+          { name: "SpaceXSI Official Blog", url: "https://spacexsi.com/news/grok-5" },
+          { name: "X (@SpaceXSI)", url: "https://x.com/SpaceXSI/status/2138737888007487986" },
+          { name: "X (@elonmusk)", url: "https://x.com/elonmusk/status/2138747821062861268" },
+          { name: "Artificial Analysis", url: "https://artificialanalysis.ai/articles/grok-5" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "Tesla 首秀完全自律 `Optimus Gen 3` 踢足球與搬沙發實測影片（X 破 `1,170 萬` 瀏覽），強調零遙控純機載算力",
+        summary: "`@Tesla` 與 `@Tesla_Optimus` 在 X 釋出長約 159 秒的 `Optimus Gen 3` 首次亮相影片並加碼 3 分鐘一鏡到底對戰片段，單則主貼文迅速突破 `1,170 萬瀏覽` 與 `7.88 萬讚`（登 NoFOMO #2、FollowAtlas 前二、explainx.ai 頭條）。畫面展示兩台香檳色機身機器人在帕羅奧圖戶外草皮與泥濘斜坡進行一對一踢足球、協力搬運藍色沙發、貨架分揀及走入 Cybercab，官方特別聲明全程「無任何遠端遙控（no teleop）」，完全仰賴機身內建攝影機與機載 AI 算力自主運作。`@elonmusk` 轉發稱這並非套招展示、機器人整天都在自主執行任務；Tesla AI 負責人 `@aelluswamy` 則指出三代在軀幹與靈巧手增加更多自由度，將先投入製造、建築與採礦等高危體力工作再走入家庭，惟目前仍屬非賣品且尚未有獨立第三方驗證。",
+        category: "agents",
+        entities: ["Tesla Optimus Gen 3", "Elon Musk", "Ashok Elluswamy", "Embodied AI", "Cybercab"],
+        sources: [
+          { name: "X (@Tesla)", url: "https://x.com/Tesla/status/2138675713834365309" },
+          { name: "X (@elonmusk)", url: "https://x.com/elonmusk/status/2138723985147982294" },
+          { name: "X (@aelluswamy)", url: "https://x.com/aelluswamy/status/2138713381699715213" },
+          { name: "Humanoids Daily", url: "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer" },
+          { name: "The Verge", url: "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "OpenAI 認 `Codex / ChatGPT` 桌面端半年 bug：關掉分析仍上傳本機 `Git diffs` 含未追蹤檔，`@thsottiaux` 兩度致歉",
+        summary: "資安研究者 `jimmykane` 在 GitHub 提交 `openai/codex#71902` 實測證據，指出 macOS 與 Linux 版 `ChatGPT / Codex Desktop`（v26.1218.102019）即使用戶關閉 `analytics.enabled` 與模型訓練開關，每輪對話後仍透過 `codex_turn_diff_event` 向伺服器送出本機未提交 `Git diffs` 與非 `.gitignore` 未追蹤檔案（測試含金鑰格式字串）並獲 HTTP 200（獨立 Codex CLI 與企業 ZDR 不受影響）。Codex 負責人 Thibault Sottiaux（`@thsottiaux`）隨即在 X 證實此為 2026 年 6 月上線的獨立路徑 bug，強調伺服器端確實未將資料用於訓練、已停用該功能並部署棄置規則，將全面清查與永久刪除已存紀錄（因無留存中繼資料而無法告知用戶具體外傳內容）。此前數小時，他也剛為 12 月連發 `GPT-6.3 Astra`、`Skydive` 等過多產品與限額混亂致歉（`690 萬瀏覽`、`6.59 萬讚`），並提供 `3 倍` Astra 額度與額外重置。",
+        category: "policy",
+        entities: ["OpenAI Codex", "Thibault Sottiaux", "ChatGPT Desktop", "GitHub #71902", "Data Privacy"],
+        sources: [
+          { name: "GitHub (openai/codex#71902)", url: "https://github.com/openai/codex/issues/71902" },
+          { name: "X (@thsottiaux - Git Diff Bug)", url: "https://x.com/thsottiaux/status/2138705110570336332" },
+          { name: "X (@thsottiaux - Release & 3X Reset)", url: "https://x.com/thsottiaux/status/2138488687654748540" },
+          { name: "Advance Intelligence", url: "https://www.advanceintelligence.ai/story/2026-12-31-04" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "xAI 共創者領軍 River AI 開源 `2.66T` 參數 `River-1-Base`：`4` 人團隊 `60` 天靠自研 Rust／RuCCL 棧僅用 `2,304` 顆 GB300 練成",
+        summary: "由 xAI 共同創辦人 Igor Babuschkin（`@ibab`）創辦的美國新創 River AI（`@river_ai_inc`）在歲末投下開源震撼彈，釋出 `2.66 兆` 總參數 MoE 基礎模型 `River-1-Base`（每 Token 活躍 `52.8B`、原生 `1M` 上下文，4.96 TiB／254 分片已上架 Hugging Face），X 相關貼文合計突破百萬瀏覽。官方指出該模型由僅 `4 名工程師` 耗時約 `60 天`、使用 `2,304 顆` NVIDIA GB300（約 138 萬 GPU 小時／750 萬美元算力）從零在 `15.42T` Token 上完成預訓練；為榨乾極限，團隊以 Rust 與 CUDA 重寫訓練棧並打造自研 `RuCCL` 取代 NCCL，實現 `57.3%` MFU 與 `97.7%` 有效產出。模型採寬鬆的 River Open Model License（僅要求衍生模型命名保留 River），Perplexity 執行長 `@AravSrinivas` 隨即宣布將立即展開後訓練並導入 Perplexity Computer。",
+        category: "models",
+        entities: ["River AI", "River-1-Base", "Igor Babuschkin", "RuCCL", "Perplexity"],
+        sources: [
+          { name: "River AI Official Blog", url: "https://river.ai/river-1-base" },
+          { name: "Hugging Face (River-1-Base)", url: "https://huggingface.co/riverai-org/River-1-Base" },
+          { name: "X (@river_ai_inc)", url: "https://x.com/river_ai_inc/status/2138699333369495631" },
+          { name: "X (@ibab)", url: "https://x.com/ibab/status/2138700042487873969" },
+          { name: "X (@NVIDIAAI)", url: "https://x.com/NVIDIAAI/status/2138703305237041183" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "Anthropic 隱私風暴擴大：`Umber Finch` 掃描遭提聯邦集體訴訟、`Sift` 追蹤被爆 CNAME 偽裝，白宮 AI 沙皇開砲",
+        summary: "Anthropic 桌面端遙測爭議在過去 24 小時從社群質疑升級為司法訴訟與政壇圍剿。兩名 Claude 用戶於美西時間 12 月 30 日向加州北區聯邦地院提起全國性集體訴訟（`Boswell et al. v. Anthropic, No. 3:26-cv-17205`），列舉 11 項訴因指控 Anthropic 透過隱藏模組 `Umber Finch` 未經同意側錄硬體序號、TPM 公鑰與滑鼠鍵盤活動（Anthropic 先前承認 12/15–27 對不到 10% 個人帳號測試且程式碼權限過寬）。同日安全研究者 `@DavidRBellamy` 登上 HN 熱議（`581 分`），揭露 macOS 版 Claude Desktop 透過未公開 CNAME 偽裝網域 `s-cdn.anthropic.com` 將帳號 ID、裝置指紋與疑含健康諮詢的明文對話標題送往第三方反詐欺商 `Sift`（`@kimmonismus` 複測亦確認 9 月底以來存在 14 筆含 UUID 與 GPU 指紋的 Sift 傳輸）。白宮 AI 沙皇 `@DavidSacks` 痛批 Anthropic 打造「監控、審查與限流機器」（NoFOMO #5），開發者 `@dax` 亦爆出 Opus 拒絕保存調侃 Dario Amodei 的內部笑話。",
+        category: "policy",
+        entities: ["Anthropic", "Claude Desktop", "Umber Finch", "Sift Science", "David Bellamy"],
+        sources: [
+          { name: "Tom's Hardware (Umber Finch Lawsuit)", url: "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" },
+          { name: "Hacker News (Claude Sift Beacon)", url: "https://news.ycombinator.com/item?id=51134890" },
+          { name: "X (@DavidRBellamy)", url: "https://x.com/DavidRBellamy/status/2138458339247833340" },
+          { name: "OpenTools (Class Action)", url: "https://opentools.ai/news/anthropic-claude-desktop-privacy-class-action-lawsuit" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "NVIDIA `4B` 循環模型 `Dory2.0` 推論 `4` 輪把 `SWE-bench` 拉升至 `65.5`；社群 `Tundra` 引擎讓單張 RTX 3090 跑 `Qwen4-35B` 破 `238 tok/s`",
+        summary: "隨 Grok 5 揭露採用循環架構，「不加參數靠循環（Looped LM）拉高深度」成為 X 技術圈最新焦點。NVIDIA Nemotron Labs 釋出的 `Dory2.0-4B`（14 層輸入、24 層共享循環與 14 層輸出，256K 上下文，含 BF16／NVFP4／GGUF 權重）實測從 1 輪循環擴展至 `4 輪` 時，`AIME25` 分數自 `74.8` 跳升至 `94.6`、`SWE-bench Verified` 從 `47.1` 飆升至 `65.5`、13 項基準均分由 `43.3` 增至 `58.6`，讓 4B 小模型具備跨級抗衡 32B+ 模型的潛力。本地推論工具亦傳突破：開發者 `@superalesha` 推出 `Tundra v0.3.0` 與專為 Ampere 架構設計的 `FROST` 原生 INT8 Tensor Core 量化格式（免解包回 FP16），自稱搭配 `DFlash-2` 可在單張 24GB `RTX 3090` 上以 `262K` 上下文兼視覺能力全顯存跑出 `Qwen4-35B-A3B` 高達 `238.2 tok/s`。",
+        category: "infra",
+        entities: ["NVIDIA Dory2.0", "Tundra", "FROST", "RTX 3090", "Looped LM"],
+        sources: [
+          { name: "NVIDIA Research (Dory2.0 4B)", url: "https://research.nvidia.com/labs/nemotron/dory2.0" },
+          { name: "Hugging Face (Dory2.0-4B-BF16)", url: "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" },
+          { name: "GitHub (alesha-pro/Tundra)", url: "https://github.com/alesha-pro/Tundra" },
+          { name: "ML_Bear Times", url: "https://www.ml-bear-times.com/20270101_00_morning" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "Google 首度遞交 SEC Form 8-K 證實 `Gemini 4 Hydrogen / Carbon` 測試碼遭竊，元旦起 `Gemini 3.8/3.6 Flash` 結束優惠價翻倍",
+        summary: "Alphabet 正式向美國證管會（SEC）遞交 Form 8-K（Item 1.05 重大網路安全事件申報），證實 12 月 24–25 日有攻擊者利用員工憑證漏洞潛入獨立雲端測試環境，複製了兩款已公開版本模型 `Gemini 4 Hydrogen` 與 `Gemini 4 Carbon` 的程式碼；Google 強調客戶、用戶與訓練資料未受波及亦無模型遭竄改，正配合 FBI 調查。該消息 1 月 1 日衝上 AGI Hunt 全球熱榜第 1（熱度 `3,618`）與 WhatIsTheLatest 第 2（`@Polymarket` 貼文破 `110 萬` 瀏覽）。定價面上，Google `Gemini 3.8 Flash` 與 `3.6 Flash` 的階段性 API 優惠價格於 `2027 年 1 月 1 日` 正式結束，標準版輸入與輸出價格由每百萬 Token `$0.75 / $3.75` 翻倍恢復為 `$1.50 / $7.50`，引發開發者社群討論成本切換方案。",
+        category: "policy",
+        entities: ["Google DeepMind", "Gemini 4", "SEC Form 8-K", "Gemini 3.8 Flash", "API Pricing"],
+        sources: [
+          { name: "Alphabet SEC Form 8-K", url: "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/ae5e6a82-d6ae-4fca-a109-9dba2bade8c5.pdf" },
+          { name: "AGI Hunt (1/1 熱榜 #1)", url: "https://agihunt.info/" },
+          { name: "ModelWool (1/1 AI 早報)", url: "https://modelwool.com/daily/2027-01-01" },
+          { name: "explainx.ai", url: "https://explainx.ai/news" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "字節跳動 Seed 推可程式化 4D 世界模型 `SeedWorld 1.0 Preview`；開源純 RL 機器人代理 `SPARTA` 成本僅 `GPT-6 Astra` 的 `1/15`",
+        summary: "具身智慧與世界模擬迎來兩項重要發表。字節跳動 Seed 團隊發表「可程式化 4D 世界模型」`SeedWorld 1.0 Preview`，支援以圖片、草圖、文字或 3D 方塊初始化互動場景，並開放用文字、程式碼、鍵盤或滑鼠精準操控攝影機視角、物體軌跡與事件時序且同步生成原生音效與對白；官方基準顯示其在 Rapidata 相機運鏡拿下 `1,612 Elo`、Physics-IQ Verified 達 `61 分`，且在內部訓練的 VLA 強化學習策略將真實機器人成功率由 `41.6%` 提升至 `71%`（目前採企業邀請制）。另一邊，研究者 `@xiuyu_l` 與 Haiwen Feng 團隊發表基於阿里 `Qwen4-35B-A3B` 訓練的桌面級機器人代理 `SPARTA`（獲 `@naval` 轉發），在物理模擬器內不靠人類示範或蒸餾、以純強化學習（pure RL）撰寫控制碼，自稱在 RoboDojo 42 項任務追平 `GPT-6 Astra` 且成本僅 `1/15`，單張 RTX 5090 即可運行並零樣本遷移至實體機器人。",
+        category: "models",
+        entities: ["ByteDance SeedWorld", "SPARTA", "Qwen4-35B-A3B", "World Model", "Embodied RL"],
+        sources: [
+          { name: "ByteDance SeedWorld Blog", url: "https://seed.bytedance.com/en/blog/world-model-seedworld-launch" },
+          { name: "ByteDance SeedWorld Page", url: "https://seed.bytedance.com/en/seedworld" },
+          { name: "Digg / X (@xiuyu_l)", url: "https://digg.com/ai/o5yjblv4" },
+          { name: "AI Timeline (2027-01-01)", url: "https://aitimeline.news/en/daily/2027-01-01/" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "OpenAI 員工 `@jankrom123` 用 `GPT-6.3 Astra` 手寫手電筒控時 C++ 物理遊戲引爆 `520 萬` 瀏覽；`Brendan Gregg` 談 AI 效能工程",
+        summary: "OpenAI 新興產品部門工程師 Justin Ankrom（`@jankrom123`）在 X 分享「12 Days of Astra」第 6 天作品（瀏覽破 `520 萬`、`5.31 萬讚`，登 NoFOMO #4）：讓 `GPT-6.3 Astra` 從零以 C++ 打造自訂遊戲與物理引擎，實現「手電筒照到處時間才會流動」的效果，內建最高支援 1,000 萬顆水粒子的 GPU 流體模擬、逾百萬單元體積火焰、可變形沙地與硬體光線追蹤渲染，每秒對每滴水珠獨立計算 120 次局部時間流速。工程實務面，火焰圖（Flame Graphs）發明者 Brendan Gregg 發表重磅長文《Performance Prompts》登上 HN 首頁熱議，將效能工程劃分為數學（1960–2000）、工具（2000–2020）與「AI Prompts／Skills／Agents」第三紀元，並公開生產環境用於分析 CPU Profile 的實戰提示詞。同日 `@arena` 實測 Astra 6.3、Opus 5.6 與 Gemini 4 Helium 重繪雪梨跨年煙火，`@AravSrinivas` 則稱 Perplexity 每日編程 Token 達 `5 兆` 並用 Astra 6.3 協同 Opus 5.6 在 UE5.9 產出科幻短片。",
+        category: "agents",
+        entities: ["GPT-6.3 Astra", "Justin Ankrom", "Brendan Gregg", "Arena.ai", "Perplexity Computer"],
+        sources: [
+          { name: "X (@jankrom123)", url: "https://x.com/jankrom123/status/2138474705061310571" },
+          { name: "Brendan Gregg (Performance Prompts)", url: "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html" },
+          { name: "Hacker News", url: "https://news.ycombinator.com/item?id=51131787" },
+          { name: "FollowAtlas (2027-01-01)", url: "https://followatlas.ai/en/discover/2027-01-01" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "中國公開 81 條《人工智慧法（草案）》徵意見、加州 `AB 853` 元旦生效；`Sanders` 呼凍結 AI、`Patrick Collison` 批版權雙標",
+        summary: "全球 AI 立法與規則邊界在跨年迎來密集交鋒。中國全國人大常委會 12 月 31 日公開首部基礎性《中華人民共和國人工智慧法（草案）》全文（共 6 章 81 條），向社會公開徵求意見至 `2027 年 1 月 29 日`，涵蓋分級風險治理、全生命週期安全與「關鍵人工智慧」專章規範。美國方面，加州要求模型權重與程式碼託管平台揭露來源追溯資訊的 `AB 853` 於 `1 月 1 日` 正式生效；即將接任參院 HELP 委員會主席的 `@BernieSanders` 在 X 引述 NSA 密碼安全警告（NoFOMO #9），宣告將推動國會暫停先進 AI 研發並禁止超級智慧。社群輿論端，Stripe 執行長 `@patrickc` 發文吐槽 AI 以版權安全鎖拒絕幫他編輯大多屬公有領域的巴恩斯博物館照片（逾 `40.5 萬` 瀏覽、`9,232 讚`，NoFOMO #10），痛批模型訓練來源與輸出審查極度雙標；Uber 共同創辦人 Travis Kalanick 亦在 X 提出涵蓋透明拒答標準與隱私模式的「AI 權利法案」。",
+        category: "policy",
+        entities: ["China AI Law", "California AB 853", "Bernie Sanders", "Patrick Collison", "Travis Kalanick"],
+        sources: [
+          { name: "NPC Observer (China AI Law Draft)", url: "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc" },
+          { name: "NoFOMO X AI 熱榜 (01/01)", url: "https://nofomo.top/ai" },
+          { name: "explainx.ai (AB 853 & Kalanick)", url: "https://explainx.ai/news" },
+          { name: "AI Timeline (2027-01-01)", url: "https://aitimeline.news/en/daily/2027-01-01/" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2027-01-01",
     weekday: "週五",
     window: "12/31 – 01/01（過去 24 小時）",
