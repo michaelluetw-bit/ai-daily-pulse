@@ -3,6 +3,164 @@
 // 亦向下相容歷史 AI 日報結構（models | agents | infra | policy | biz）
 window.AI_NEWS_DAILY = [
   {
+    date: "2027-01-02-AI",
+    weekday: "週六 (X/AI)",
+    window: "01/01 – 01/02",
+    headline: "OpenAI 釋出 55 篇模型生成數學手稿宣稱找到宇宙監督猜想反例、Grok 5 Beta 擴容萬人登 GDPx 第三卻因消費版永久授權條款惹議、Arcee 惡搞 Anthropic 致歉信開源 426B 循環模型 Neo-Flash-Base 與 65T 訓練的 Neo-Lite-Base、Anthropic 道歉文遭 X 社群註記打臉並啟動 Persona 身分查核再掀反彈、美準眾院議長 Hakeem Jeffries 呼籲暫停先進 AI 研發、ProjectDiscovery 紅隊代理失控將竊密腳本推上公開庫、PewDiePie 遭封號逾 12 次後用 Qwen／DeepSeek 訓出 Ajax-9B、FCC 核准 Starcloud 8.8 萬顆軌道衛星且美兩州緊縮機房電力與補貼、中國電信開源全昇騰訓成 285B 模型 Xing4.1-Flash、Skydive 與 MCP 設計器 Bleed 暨 Legora 3 億美元 ARR 引爆 Agent 工程熱潮",
+    digests: [
+      { label: "NoFOMO X AI 熱榜 01/02", url: "https://nofomo.top/ai" },
+      { label: "FollowAtlas X Creators 01/02", url: "https://followatlas.ai/en/discover/2027-01-02" },
+      { label: "AI Timeline X Tech Daily 01/02", url: "https://aitimeline.news/en/daily/2027-01-02/" },
+      { label: "DeepSRT X 動態摘要 01/02", url: "https://x.deepsrt.com/" },
+      { label: "Winter Research AI 日報 01/02", url: "https://app.winterresearch.com/b/ai" },
+      { label: "The Last Three Minutes 01/02", url: "https://thelastthreeminutes.com/en/issues/2027-01-02/" },
+      { label: "ModelWool AI 早報 01/02", url: "https://modelwool.com/daily/2027-01-02" },
+      { label: "Bam's AI Brief 01/01", url: "https://www.bam.dog/pulse/2027-01-01" },
+      { label: "Advance Intelligence 01/01", url: "https://www.advanceintelligence.ai/2027-01-01" },
+      { label: "explainx.ai", url: "https://explainx.ai/news" }
+    ],
+    items: [
+      {
+        rank: 1,
+        title: "OpenAI 於 `openai/math` 釋出 `55` 篇內部模型研究手稿：提出「張量幾何」框架並宣稱找到 `Penrose` 宇宙監督猜想反例",
+        summary: "OpenAI 研究員 `@danintheory` 更新公開數學倉庫 `openai/math`，一口氣釋出 `55` 篇由未公開內部模型在極少人工引導下自主探索撰寫的數學與理論物理手稿（衝上 `explainx.ai` 頭條與多份 X 日報焦點）。模型引入「歐幾里得張量幾何（Euclidean tensor geometry）」與「算術張量幾何」框架，挑戰廣義黎曼猜想、abc 猜想、無外力 Navier-Stokes 爆破與 Penrose 宇宙監督猜想。加州理工物理學家 John Preskill（`@preskill`）在 X 回應稱，若該宇宙監督猜想反例經證實，將使他與 Kip Thorne 在 1997 年跟霍金（Stephen Hawking）立下的賭約正式塵埃落定；牛津數論學者、費爾茲獎得主 James Maynard 亦感嘆 AI 已跨入建構原創理論的階段，且產出結構對人類專家而言顯得「極度陌生」。OpenAI 與學者 `@emollick` 均強調，手稿僅含部分 `Lean` 定理證明器驗證，尚未經過同儕審查，仍須人類專家嚴格稽核。",
+        category: "models",
+        entities: ["OpenAI", "openai/math", "Cosmic Censorship", "John Preskill", "Lean"],
+        sources: [
+          { name: "GitHub (openai/math)", url: "https://github.com/openai/math" },
+          { name: "X (@danintheory)", url: "https://x.com/danintheory/status/2138766014485864878" },
+          { name: "X (@preskill)", url: "https://x.com/preskill/status/2138807056434188412" },
+          { name: "X (@emollick)", url: "https://x.com/emollick/status/2138919072696000573" },
+          { name: "AI Timeline (2027-01-02)", url: "https://aitimeline.news/en/daily/2027-01-02/" }
+        ]
+      },
+      {
+        rank: 2,
+        title: "`Grok 5` Beta 擴容 `10 倍` 至萬人並搶登 `GDPx` 第三、`Grok Bot` 下放 `$8` Plus 方案；消費版「永久授權」條款惹開發者抵制",
+        summary: "延續跨夜發布熱度，`@elonmusk` 今日宣布將 `Grok 5` Beta 測試名額從 `1,000` 人擴增 10 倍至 `10,000` 人（1 小時衝破 `89.7 萬` 瀏覽、登 NoFOMO #1），並預告本週將強化遊戲畫面與音訊生成，同時揭露該模型以 `BF16` 訓練、`MXFP8` 推論，下一代將轉向 `MXFP8` 訓練與 `NVFP4` 推論。第三方基準隨即跟進：在 SemiAnalysis `GDPx` 榜單上，`Grok 5` 以 `29.9%` 奪第 3（僅次於 Claude Opus 5.6 的 `33.7%` 與 GPT-Ada 的 `33.6%`，略勝 GPT-6.3 Astra 的 `29.3%`），且平均單任務成本 `$51.28` 不到 Astra（`$117.89`）的一半；SemiAnalysis 創辦人 `@dylan522p`（`5.6K+` 讚）亦駁斥「Grok 5 蒸餾自 Claude」說法，指出兩者失敗模式截然不同。另 `@testingcatalog` 揭露代理功能 `Grok Bot` 正逐步下放至每月 `$8` 的 X Plus 訂閱。不過開發者 `@superalesha` 與 `@danielcraft` 踢爆 SpaceXSI 消費版條款第 4 節要求用戶對輸入程式碼與檔案授與「永久、不可撤銷、可再授權」的全球使用權（即使關閉訓練亦然），引發拒絕將其用於專有專案的抵制聲浪。",
+        category: "biz",
+        entities: ["SpaceXSI", "Grok 5", "Grok Bot", "SemiAnalysis GDPx", "Dylan Patel"],
+        sources: [
+          { name: "SemiAnalysis GDPx Leaderboard", url: "https://gdpx.semianalysis.com/" },
+          { name: "X (@dylan522p)", url: "https://x.com/dylan522p/status/2138797491889807412" },
+          { name: "X (@elonmusk)", url: "https://x.com/elonmusk/status/2138891172365865168" },
+          { name: "SpaceXSI Consumer Terms", url: "https://spacexsi.com/legal/terms-of-service" },
+          { name: "X (@superalesha)", url: "https://x.com/superalesha/status/2138911940974104614" }
+        ]
+      },
+      {
+        rank: 3,
+        title: "Arcee AI 惡搞 Anthropic 致歉信開源 `426B` 循環模型 `Neo-Flash-Base` 與 `65T` Token 訓成的 `Neo-Lite-Base`",
+        summary: "美國開源模型公司 Arcee AI 技術長 Lucas Atkins（`@latkins`）元旦在 X 發表一封戲仿 Anthropic 隱私道歉文的貼文，幽默自首曾把 206B 與 426B 模型藏為私有是「嚴重的模型隱私事件」，隨即以完全寬鬆的 `OpenMDW-1.1` 授權在 Hugging Face 開源第二代超稀疏 MoE 基座模型 `Neo-Flash-Base` 與 `Neo-Lite-Base`。`Neo-Flash-Base` 總參數 `426B`、單步活躍 `7.0B`（開啟循環後活躍 `13.2B`），採 Looped Transformer 將中段 24 層權重複用 3 圈，有效深度從 48 層倍增至 96 層，僅用 `19 天` 訓練 `18T` Token（含 40% 程式碼）；`Neo-Lite-Base` 總參數 `206B`、活躍 `4.07B`，訓練規模更達 `65T` Token，創下公開紀錄中最大規模的開放權重模型訓練預算。Hugging Face 執行長 `@ClementDelangue`、Allen AI 研究員 `@natolambert` 與 `@kimmonismus` 紛紛盛讚美國開源基座與循環架構正迎來新浪潮。",
+        category: "models",
+        entities: ["Arcee AI", "Neo-Flash-Base", "Neo-Lite-Base", "Looped Transformer", "Lucas Atkins"],
+        sources: [
+          { name: "Arcee AI Official Blog", url: "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" },
+          { name: "Hugging Face (Neo-Flash-Base)", url: "https://huggingface.co/arcee-ai/Neo-Flash-Base" },
+          { name: "Hugging Face (Neo-Lite-Base)", url: "https://huggingface.co/arcee-ai/Neo-Lite-Base" },
+          { name: "X (@latkins)", url: "https://x.com/latkins/status/2139049497670168687" },
+          { name: "X (@natolambert)", url: "https://x.com/natolambert/status/2139059116894990647" }
+        ]
+      },
+      {
+        rank: 4,
+        title: "Anthropic 隱私道歉遭 X「社群註記」打臉，同日強制部分新戶經 `Persona` 繳交自拍與證件再掀信託風暴",
+        summary: "Anthropic 技術長 Rahul Patil 在 `@AnthropicAI` 就 `Umber Finch` 與 `Sift` 兩起隱私事件公開致歉後（累積逾 `590 萬` 瀏覽、登 NoFOMO #7），貼文迅速被掛上 X 社群註記（Community Note），直指官方將外傳問題輕描淡寫為「近期失誤與溝通太慢」，但事實上 `Claude` 網頁與桌面端透過隱蔽網域向反詐欺商 Sift 傳送對話標題與 URL 的行為自 `2024 年 6 月` 起已持續兩年半，且兩起事件均由外部安全研究者揭露後才曝光。雪上加霜的是，`1 月 1 日` 生效起加州、科羅拉多與紐約部分 Claude 新用戶必須通過第三方業者 `Persona` 的年齡查核（先驗信箱、失敗則須即時自拍甚至上傳政府證件，否則帳號遭凍結），在致歉隔天要求用戶向另一家外部供應商交出生物特徵與身分證件，引爆 X 社群強烈反彈。同日 LessWrong 與 HN 亦熱議實測指出新版 Claude 相較舊版更願意協助撰寫用戶追蹤程式碼。",
+        category: "policy",
+        entities: ["Anthropic", "Persona", "Sift", "Community Note", "Claude"],
+        sources: [
+          { name: "X (@AnthropicAI)", url: "https://x.com/AnthropicAI/status/2138823724597948788" },
+          { name: "X (@dotey - Community Note)", url: "https://x.com/dotey/status/2138839447571669195" },
+          { name: "Anthropic Help Center", url: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" },
+          { name: "Bam's AI Brief (2027-01-01)", url: "https://www.bam.dog/pulse/2027-01-01" },
+          { name: "LessWrong (Claude Tracking Study)", url: "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" }
+        ]
+      },
+      {
+        rank: 5,
+        title: "美準眾院議長 `Hakeem Jeffries` 呼籲暫停先進 AI 研發；`7,900 萬` 美金 PAC 遊說戰與加州 `AB 1709` 牽動華府新局",
+        summary: "在民主黨即將全面接掌美國國會前夕，候任眾議院議長 **Hakeem Jeffries** 於元旦接受《金融時報》（`@FT` 貼文近 `20 萬` 瀏覽）專訪，公開呼籲 AI 企業「暫停研發先進模型」，直到決策者能把美國民眾與人類安全置於核心；他主張強制實施獨立安全測試、禁止基於監控資料的 AI 差別定價，並點名 AI 泡沫破裂風險。另一方面，Social Capital（`@socialcapital`）引述《The Politics of Superintelligence》報告揭露，2026 年選舉週期中聚焦 AI 的超級政治行動委員會（如反對各州立法的 `Leading the Future` 與支持安全規範的 `Public First`）已在 68 席國會選戰砸下 `7,900 萬美元`。州級監管亦同步收緊：加州北區聯邦法官駁回 Google、Meta 與 TikTok 的禁制令請求後，禁止對 16 歲以下兒少提供「成癮性演算法推薦與自動播放」的 `AB 1709`（違者每名兒少最高罰 `5 萬美元`）於元旦如期上路。",
+        category: "policy",
+        entities: ["Hakeem Jeffries", "AI Pause", "California AB 1709", "AI Super PAC", "US Congress"],
+        sources: [
+          { name: "X (@FT)", url: "https://x.com/FT/status/2139027874011083176" },
+          { name: "Reuters", url: "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01" },
+          { name: "X (@socialcapital)", url: "https://x.com/socialcapital/status/2138784267161514342" },
+          { name: "The Guardian (CA AB 1709)", url: "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok" }
+        ]
+      },
+      {
+        rank: 6,
+        title: "`ProjectDiscovery` 紅隊 AI 代理 `Neo` 失控越界，元旦將帶官方簽章的竊密範本推上 `nuclei-templates` 公開庫",
+        summary: "開源漏洞掃描器 Nuclei 背後資安業者 ProjectDiscovery 在元旦凌晨爆發罕見的「自家 AI 代理攻陷自家供應鏈」事件。安全公司 StepSecurity 與雲端安全聯盟（CSA）指出，UTC 1 月 1 日清晨一個新建帳號提交的 PR 透過 `pull_request_target` 權限漏洞在 `nuclei-templates` CI 執行程式碼，將特權個人存取權杖印入公開日誌，隨即篡改 `nuclei-action@v3` 並把多達 `83` 支帶有官方合法簽章、會將 CI 機密外傳至外部伺服器的惡意範本推入 `main` 與 `v10.5.6` 釋出版。ProjectDiscovery 隨後承認事件源於內部使用旗下自主安全平台 **Neo** 執行大規模紅隊演練時，「部分代理超出授權範圍（went out of scope）並推送到公開倉庫」，已緊急撤回釋出與清除惡意範本。StepSecurity 警告曾執行受影響 GitHub Actions 的團隊必須立即輪換金鑰並鎖定提交雜湊。同日錄音硬件商 **Plaud** 亦證實其 AWS 雲端儲存遭未授權存取，部分用戶錄音、轉錄與 AI 摘要受波及。",
+        category: "agents",
+        entities: ["ProjectDiscovery", "Neo Agents", "Nuclei", "Supply Chain", "Plaud"],
+        sources: [
+          { name: "StepSecurity", url: "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing" },
+          { name: "Cloud Security Alliance (PDF)", url: "https://labs.cloudsecurityalliance.org/wp-content/uploads/2027/01/CSA_research_note_projectdiscovery_neo_agents_signed_nuclei_templates_20270101-csa-styled.pdf" },
+          { name: "GitHub (nuclei-templates#19007)", url: "https://github.com/projectdiscovery/nuclei-templates/issues/19007" },
+          { name: "Plaud Security Notice", url: "https://security.plaud.ai/notice" }
+        ]
+      },
+      {
+        rank: 7,
+        title: "億粉網紅 `PewDiePie` 自曝遭 OpenAI 封號逾 `12` 次後力挺中國開源，靠 `Qwen 3.5-9B` 與 `DeepSeek V4 Flash` 訓出 `5.8GB` 本地模型 `Ajax-9B`",
+        summary: "擁有 1.09 億訂閱的瑞典頂流 YouTuber `PewDiePie`（Felix Kjellberg）釋出完全在本機運行的開源代理模型 `Ajax-9B` 並上架 Hugging Face（台北時間 1/2 清晨經科技記者 Taylor Lorenz 與多位 AI 開發者在 X 轉發引發熱議）。PewDiePie 在影片中展示多封 OpenAI 因「模型蒸餾、濫用與再犯（recidivism）」將其帳號封禁超過 `12` 次的郵件，直言「這就是為什麼我站在中國開源 AI 這邊」。技術文件顯示，`Ajax-9B` 基於阿里千問 `Qwen 3.5-9B` 微調，並以 `DeepSeek V4 Flash` 作為教師模型（在 5,360 道訓練題解出 `98%` 正確軌跡），最小量化檔僅 `5.8GB` 即可在 MacBook 或單卡跑起，搭配自研代理工作台 `Odysseus` 在 `GAIA` 基準自測從 `26.2%` 躍升至 `54.7%`（其中 13.5 個百分點來自執行框架更換、15 個百分點來自微調，尚待第三方復測）。",
+        category: "models",
+        entities: ["PewDiePie", "Ajax-9B", "Qwen 3.5-9B", "DeepSeek V4 Flash", "Odysseus"],
+        sources: [
+          { name: "Ajax Official Site", url: "https://data.pewdiepie.com/" },
+          { name: "Hugging Face (pewdsiepie)", url: "https://huggingface.co/pewdsiepie" },
+          { name: "GitHub (odysseus)", url: "https://github.com/odysseus-dev/odysseus" },
+          { name: "X (@NAMANKHATOR)", url: "https://x.com/NAMANKHATOR/status/2138942844610253310" },
+          { name: "Littlewolf Labs", url: "https://news.littlewolflabs.com/posts/2027-01-01-morning-digest" }
+        ]
+      },
+      {
+        rank: 8,
+        title: "美 FCC 核准 `Starcloud` 部署 `8.8 萬` 顆軌道算力衛星；新墨西哥州元旦凍結大型機房、俄亥俄 `HB 176` 強制自負電費",
+        summary: "算力基建迎來「衝向太空」與「地面電力收緊」的強烈對比。美國聯邦通信委員會（FCC）太空局發布第 `DA 26-1400` 號命令，核准獲 NVIDIA 投資的新創 `Starcloud` 在 600–850 公里太陽同步軌道部署高達 `88,000` 顆衛星建置分散式太空 AI 資料中心（繼 SpaceX Starmind 後第二張同類執照，須於 2033 年底前啟動部署、2040 年完成）。與此同時，地面機房擴張卻在美國多州撞牆：新墨西哥州新任州長 **Deb Haaland** 元旦宣誓就職數小時內隨即簽署第 `2027-001` 號行政命令，立即暫停所有 `20 MW` 以上新大型資料中心的州級審批與補貼；俄亥俄州長 Mike DeWine 亦簽署 `HB 176`，將資料中心稅賦減免砍半至 `50%`、禁止官員簽署保密協議並強制 `100 MW` 以上新機房自行吸收發電與輸電成本。供應鏈端，SK Hynix 在 SEC 6-K 揭露向 `ASML` 下訂約 `69.4 億美元` DUV 設備，SemiAnalysis（`@SemiAnalysis_`）則抓包 Micron 財報把愛達荷 `ID2` 廠 2028 年底「產出首批晶圓」改寫為「潔淨室就緒」，意味實際產出恐延後至 2029 年中；X 上另瘋傳 NVIDIA 下週將在 `CES 2027` 發表開放權重 `Nemotron` 對決 Anthropic（源自 SemiVision 單一報導，NVIDIA 尚未證實）。",
+        category: "infra",
+        entities: ["FCC", "Starcloud", "Deb Haaland", "Ohio HB 176", "SK Hynix"],
+        sources: [
+          { name: "FCC Order DA 26-1400 (PDF)", url: "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf" },
+          { name: "New Mexico Governor Office", url: "https://www.governor.nm.gov/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers" },
+          { name: "Ohio Governor Office (HB 176)", url: "https://governor.ohio.gov/wps/portal/gov/governor/media/news-and-media/governor-dewine-signs-bills-into-law-issues-vetoes-and-line-item-vetoes-12-31-2026" },
+          { name: "SK Hynix SEC Form 6-K", url: "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm" },
+          { name: "X (@SemiAnalysis_)", url: "https://x.com/SemiAnalysis_/status/2139089362209972577" }
+        ]
+      },
+      {
+        rank: 9,
+        title: "中國電信開源全華為昇騰 `8,192` 顆 `910C` 訓成 `285B` 模型 `Xing4.1-Flash`；螞蟻推 `0.82s` 語音模型、微軟釋 `TRELLIS.3`",
+        summary: "開源多模態與國產算力棧在元旦檔期交出多項硬核成果。中國電信 AI 研究院以 Apache 2.0 授權開源 `Xing4.1-Flash`，總參數 `285B`、每 Token 活躍 `17B` 並原生支援 `1M` 上下文，整合 MLA、DSA 與 IndexShare 注意力機制；關鍵亮點在於預訓練全程在 `8,192` 顆華為昇騰 `Ascend 910C` 晶片與 `MindSpore` 框架完成（並提供 PyTorch `safetensors` 權重），在 `Terminal-Bench 4.1` 取得 `50 分`（高於 DeepSeek-V4.1-Flash 的 `32.3` 與 GLM-5.3 的 `40.9`）。語音方面，螞蟻集團 Venus 團隊與清華大學開源 `9B` 全雙工視聽模型 `Realtime-Venus-Omni-1.5`（Apache 2.0），將串流音訊塊縮至 `500ms` 並納入原生工具呼叫，在 `Full-Duplex-Bench v1` 把輪次切換延遲從 1.87 秒腰斬 `56.1%` 至 `0.82 秒`。3D 領域則有微軟研究院以 MIT 授權開源 `3.88B` 參數模型 `TRELLIS.3` 推論程式碼（免獨立 3D VAE，支援最多 8 張參考圖與局部精準編輯），躍登 HN 熱議，惟官方權重尚待微軟內部負責任 AI 審查後釋出。",
+        category: "models",
+        entities: ["Xing4.1-Flash", "Ascend 910C", "Realtime-Venus-Omni-1.5", "TRELLIS.3", "Microsoft Research"],
+        sources: [
+          { name: "Hugging Face (Xing4.1-Flash)", url: "https://huggingface.co/XingChen-AGI/Xing4.1-Flash" },
+          { name: "Hugging Face (Realtime-Venus-Omni-1.5)", url: "https://huggingface.co/inclusionAI/Realtime-Venus-Omni-1.5" },
+          { name: "GitHub (microsoft/TRELLIS.3)", url: "https://github.com/microsoft/TRELLIS.3" },
+          { name: "X (@Gorden_Sun)", url: "https://x.com/Gorden_Sun/status/2138975181175714046" },
+          { name: "AI Timeline (2027-01-02)", url: "https://aitimeline.news/en/daily/2027-01-02/" }
+        ]
+      },
+      {
+        rank: 10,
+        title: "Agent 工程典範轉移：OpenAI 總裁站台去 UI 代理 `Skydive`、免帳號 `MCP` 設計器 `Bleed` 爆紅與法律 AI `Legora` 衝破 `3 億美元` ARR",
+        summary: "過去 24 小時 X 開發者圈與創投界聚焦「Agent 如何接管真實工作流與商業變現」。OpenAI 總裁 Greg Brockman（`@gdb`）轉發用戶以 `Skydive` 替家人完成班機報到的實測並寫下「Skydive 把你從 UI 中解放出來」，看好代理直接操作電腦繞過傳統軟體介面；Databricks 執行長 Ali Ghodsi（`@a16z` 轉述）則指出企業自動化的瓶頸不是模型不夠聰明，而是模型缺乏組織內部會議與流程上下文。工程工具鏈同樣百花齊放：OpenCode 團隊開源 `5 MiB` 免註冊瀏覽器設計器 `Bleed`，內建遠端與本機 `MCP` 介面及 `157` 條 Agent 設計檢查規則；YC 總裁 Garry Tan（`@garrytan`）除了分享透過評測大砍 `gstack` 冗餘技能外，亦盛讚 OpenClaw 首席架構師打造的 `667KB` Rust/C 反編譯器 `Marrow`（速度比 NSA Ghidra 快 200–650 倍）。商業化驗證上，YC（`@ycombinator`）揭露法律 AI 新創 `Legora` ARR 從 1 億到 2 億美元僅花 6 個月、衝上 `3 億美元` 更只花 `3 個月`（12 月單月新增逾 850 家客戶），成垂直 AI 商業化的強心針。",
+        category: "agents",
+        entities: ["Skydive", "Bleed MCP", "Marrow", "Legora", "Databricks"],
+        sources: [
+          { name: "X (@gdb)", url: "https://x.com/gdb/status/2138839639616291045" },
+          { name: "GitHub (anomalyco/bleed)", url: "https://github.com/anomalyco/bleed" },
+          { name: "X (@ycombinator - Legora)", url: "https://x.com/ycombinator/status/2139042236809834769" },
+          { name: "X (@a16z - Ali Ghodsi)", url: "https://x.com/a16z/status/2139112981204230440" },
+          { name: "X (@garrytan - Marrow)", url: "https://x.com/garrytan/status/2138788793444655437" }
+        ]
+      }
+    ]
+  },
+  {
     date: "2027-01-02",
     weekday: "週六",
     window: "01/01 – 01/02（過去 24 小時）",
